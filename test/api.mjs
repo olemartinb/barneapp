@@ -1,0 +1,23 @@
+// Testar lagringa mot ein lokal Worker. Start først: npx wrangler dev --port 8787 --test-scheduled. Køyr: node test/api.mjs [adresse]
+const U=(process.argv[2]||'http://localhost:8787')+'/api/';let feil=0;
+const ok=(c,m)=>{if(!c)feil++;console.log(c?'ok  ':'FEIL',m)};
+const api=async(m,p,k,b)=>{const r=await fetch(U+p,{method:m,headers:k?{authorization:'Bearer '+k}:{},body:b&&(typeof b=='string'?b:JSON.stringify(b))});return{s:r.status,...await r.json()}};
+const D={tr:2,sp:'nn',fig:'engelsk',sist:20000,st:{'sum-2':3},rep:{'2|sum|5|+|3':[20001,0],'0|v-flagg|no':[20001,0]},kan:{no:3,se:1},svar:{'2|sum':[1,5,6]},feil:{'2|sum|5|+|3':[1,0,20000,'9']},dag:{d:20000,tr:2,p:['sum','read','eng-2-1'],n:1}};
+let r=await api('POST','brukar',0,{data:{...D,namn:'Kari',epost:'x@y.z',st:{...D.st,'<b>-2':3,'sum-9':3,'x-2':7},feil:{...D.feil,'2|sum|<b>':[1,0,1,'']}}});const k=r.k;
+ok(r.s==201&&/^[0-9A-HJKMNP-TV-Z]{12}$/.test(k),'ny brukar får kode');
+r=await api('GET','brukar',k);ok(r.v==1&&JSON.stringify(r.data)==JSON.stringify({tr:2,sp:'nn',fig:'engelsk',sist:20000,st:D.st,rep:D.rep,kan:D.kan,svar:D.svar,feil:D.feil,dag:D.dag}),'berre kjende felt blir lagra, ikkje namn');
+r=await api('PUT','brukar',k,{v:1,data:{...D,tr:3}});ok(r.s==200&&r.v==2,'lagra');
+r=await api('PUT','brukar',k,{v:1,data:D});ok(r.s==409&&r.v==2&&r.data.tr==3,'gamal versjon skriv ikkje over');
+ok((await api('GET','brukar')).s==401&&(await api('GET','brukar','000000000000')).s==404&&(await api('GET','brukar',"x' OR 1=1")).s==401,'feil kode slepp ikkje inn');
+ok((await api('PUT','brukar',k,'{')).s==400&&(await api('PUT','brukar',k,{v:2,data:{tr:9}})).s==400&&(await api('PUT','brukar',k,{v:2,data:D,x:'a'.repeat(7e4)})).s==413,'ugyldig og for stort blir avvist');
+ok((await api('DELETE','brukar',k)).s==200&&(await api('GET','brukar',k)).s==404,'sletta');
+r=await api('POST','klasse',0,{n:3});const l=r.k;ok(r.s==201&&l.length==16,'ny klasse');
+r=await api('GET','klasse',l);const e=r.elevar;ok(e.length==3&&new Set(e.map(x=>x.k)).size==3&&e.every(x=>x.data===null),'tre elevkodar');
+r=await api('GET','brukar',e[1].k);ok(r.s==200&&r.klasse&&r.v==0&&r.data===null,'elevkoden verkar');
+await api('PUT','brukar',e[1].k,{v:0,data:D});r=await api('GET','klasse',l);ok(r.elevar[1].data.svar['2|sum'][1]==5&&!r.elevar[0].data,'læraren ser framgangen');
+ok((await api('GET','klasse',e[1].k)).s==404&&(await api('DELETE','brukar',e[1].k)).s==403,'eleven kjem ikkje inn i klassen');
+await api('PUT','klasse',l,{til:2});await api('DELETE','klasse?elev=1',l);r=await api('GET','klasse',l);ok(r.elevar.map(x=>x.nr).join()=='2,3,4,5'&&r.elevar[0].k==e[1].k,'legg til og fjern elev, kodane står fast');
+ok((await api('PUT','klasse',l,{til:37})).s==400&&(await api('POST','klasse',0,{n:41})).s==400,'høgst 40 elevar');
+ok((await api('DELETE','klasse',l)).s==200&&(await api('GET','brukar',e[1].k)).s==404,'klassen er sletta med alle elevane');
+ok((await api('GET','tull')).s==404&&(await api('PATCH','brukar','000000000000')).s==405,'ukjent adresse og metode');
+console.log(feil,'feil');process.exit(feil?1:0);

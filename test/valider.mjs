@@ -16,4 +16,6 @@ for(let n=1;n<8;n++){const f=`${dir}/trinn-${n}.json`;if(!fs.existsSync(f)){cons
    else if(q.type=='par'){q.par.flat().forEach(x=>tekst(x,m,w));ulike(q.par.map(p=>p[0]),w);ulike(q.par.map(p=>p[1]),w)}
    else if(q.type=='rorsle'){if(!q.ikon||q.sekund&&!(q.sekund>=5&&q.sekund<=60))e(w,'rorsle')}
    else e(w,'ukjent type',q.type)}}}
-console.log(tal,'oppgåver,',feil,'feil');process.exit(feil?1:0);
+const land=JSON.parse(fs.readFileSync(`${dir}/land.json`));if(land.length!=196||new Set(land.map(x=>x[0])).size!=196)e('land.json skal ha 196 ulike land');
+for(const x of land)if(x.length!=6||!['eu','as','af','na','sa','oc'].includes(x[1])||!x[2]||!x[3]||x[5]&&!x[4]||!fs.existsSync(`${dir}/../flagg/${x[0]}.svg`))e('land',x);
+console.log(tal,'oppgåver,',land.length,'land,',feil,'feil');process.exit(feil?1:0);
