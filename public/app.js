@@ -24,35 +24,15 @@ const P={
 };
 const pic=id=>`<svg viewBox="0 0 100 100" aria-hidden="true">${P[id]}</svg>`;
 const ico=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-const I={back:ico('<path d="M14 5 7 12l7 7"/>'),ear:ico('<path d="M4 9.5v5h4l5 4v-13l-5 4zM16.5 9a4.5 4.5 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/>'),off:ico('<path d="M4 9.5v5h4l5 4v-13l-5 4zM17 9.5l5 5M22 9.5l-5 5"/>')};
-const star=on=>`<svg viewBox="0 0 24 24" class="${on?'on':''}"><path d="m12 2 3 6.6 7.200.8-5.400 4.800 1.500 7.100L12 17.700l-6.300 3.600 1.500-7.100L1.800 9.400 9 8.600z"/></svg>`;
-const stars=n=>`<span class="stars" role="img" aria-label="${T().stars(n)}">${[1,2,3].map(i=>star(i<=n)).join('')}</span>`;
-
-/* Lunden, med n fiskar i nebbet */
-const birdG=(n=0,fresh)=>`<ellipse cx="96" cy="232" rx="62" ry="7" fill="#0003"/>
-<path d="M76 214v14M112 214v14" stroke="#ff6a2b" stroke-width="9"/><path d="M58 232q18-14 34 0zM94 232q18-14 36 0z" fill="#ff6a2b"/>
-<path d="M94 62c52 0 62 60 56 104-5 38-28 56-56 56-34 0-62-24-62-66C32 104 50 62 94 62z" fill="#1c2529"/>
-<path d="M118 92c26 8 34 44 28 78-5 32-24 48-46 48-16 0-28-26-26-58 2-36 16-74 44-68z" fill="#fffaf0"/>
-<path d="M100 218c22 0 41-16 46-48 2-12 2-23 1-34-10 40-30 66-58 74 3 5 7 8 11 8z" fill="#dcd6c6"/>
-<path d="M34 128c14-26 36-28 48-12 8 34-8 72-46 88-10-22-12-52-2-76z" fill="#2f3c42"/>
-<circle cx="112" cy="56" r="42" fill="#1c2529"/>
-<path d="M92 58c0-22 18-31 34-28 14 3 24 14 24 30 0 20-14 32-30 32S92 78 92 58z" fill="#fffaf0"/>
-<path d="M126 45l12 12h-24z" fill="#54707a"/><circle cx="126" cy="54" r="7" fill="#10292e"/><circle cx="128.500" cy="51.500" r="2.300" fill="#fff"/><circle cx="104" cy="74" r="7" fill="#ffb59a"/>
-<path d="M144 36c26 2 44 18 50 42-16 8-34 10-50 8-6-14-6-36 0-50z" fill="#ff6a2b"/><path d="M144 36l12 2c-5 16-5 34 0 49l-12-1c-6-14-6-36 0-50z" fill="#54707a"/><path d="M156 38l7 2c-5 15-5 32 0 46l-7 1c-5-15-5-33 0-49z" fill="#ffd166"/><path d="M144 72q28 6 50 6-16 8-34 9l-16-1z" fill="#c9441a"/>
-${[...Array(n)].map((_,i)=>`<g class="fish ${fresh&&i==n-1?'new':''}"><g transform="translate(${148+i*8} ${84-i*.8}) rotate(${98-i*7})"><path d="M-4 0C6-9 26-8 36 0 26 8 6 9-4 0z" fill="${i%2?'#48a9c9':'#8fd0e0'}" stroke="#0b5560" stroke-width="1.500"/><path d="m34 0 11-7v14z" fill="#2b7fa3"/><circle cx="4" cy="-1" r="1.700" fill="#10292e"/></g></g>`).join('')}`;
-const kidG='<ellipse cx="60" cy="122" rx="40" ry="5" fill="#0003"/><path d="M40 120q8-9 16 0zM64 120q8-9 16 0z" fill="#54707a"/><path d="M60 14c24 0 28 20 32 44 5 34-8 60-32 60S23 92 28 58c4-24 8-44 32-44z" fill="#6c7f87"/><path d="M66 56c18 4 22 58-6 60-24-2-22-60 6-60z" fill="#fffaf0"/><path d="M50 40c2-14 28-16 32 0 1 14-8 20-17 20S49 52 50 40z" fill="#b9c6ca"/><circle cx="66" cy="37" r="5" fill="#10292e"/><circle cx="68" cy="35" r="1.700" fill="#fff"/><path d="M80 32q18 4 22 13l-21 2z" fill="#33424a"/><path d="M81 49l17 2q-8 7-17 4z" fill="#54707a"/>';
-const bird=(n,f)=>`<svg viewBox="22 6 184 234" aria-hidden="true">${birdG(n,f)}</svg>`;
-const kid=`<svg viewBox="16 8 92 120" aria-hidden="true">${kidG}</svg>`;
-const SCENE=`<svg viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a93a0"/><stop offset="1" stop-color="#0b5560"/></linearGradient></defs>
-<circle cx="800" cy="318" r="74" fill="#fff1c4" opacity=".5"/><circle cx="800" cy="318" r="52" fill="#fff6d8"/>
-<path d="M0 340 90 250l70 50 120-120 110 110 80-50 130 100 170-10 120-96 90 60 110-80 110 90v80H0z" fill="#f08f7d"/>
-<path d="M0 370c80-70 130-60 190-110 60 40 100 80 180 100l250 10 260-6c60-60 120-70 170-90 60 30 100 50 150 40v60H0z" fill="#b8667a"/>
-<path d="M0 362h1200v158H0z" fill="url(#s)"/><g stroke="#ffe6b0" stroke-width="5" stroke-linecap="round" opacity=".8"><path d="M752 376h96M770 394h84M744 414h60M790 434h70M768 458h40"/></g>
-<g fill="none" stroke="#fffaf0" stroke-width="5" stroke-linecap="round"><path d="M690 200q12-14 22 0 12-14 24 0M880 170q9-11 17 0 9-11 18 0M640 260q8-9 14 0 8-9 15 0"/></g>
-<path d="M0 520V392c120-30 210-6 330 0 110-6 210-10 290 14 34 12 36 40 60 58 20 18 20 40 26 56z" fill="#33505a"/><path d="M0 520v-60c160 30 380 0 600 10 40 10 70 30 80 50z" fill="#243c45"/>
-<path d="M0 420V372c130-34 220-8 330-4 110-8 210-10 296 28 14 12 4 26-14 24-30-6-46 14-74 6-40-10-60 14-104 4-50-10-80 12-130 2C200 420 90 440 0 420z" fill="#5f9e4a"/><path d="M0 420v-20c200 20 420-6 634 10-2 8-10 12-22 10-30-6-46 14-74 6-40-10-60 14-104 4-50-10-80 12-130 2C200 420 90 440 0 420z" fill="#447a34"/>
-<g fill="#ffd9e2"><circle cx="330" cy="384" r="6"/><circle cx="346" cy="392" r="6"/><circle cx="592" cy="398" r="6"/><circle cx="578" cy="404" r="5"/><circle cx="240" cy="380" r="6"/></g>
-<g transform="translate(436 178) scale(.95)">${birdG(3)}</g><g transform="translate(350 290) scale(.85)">${kidG}</g></svg>`;
+const I={back:ico('<path d="M14 5 7 12l7 7"/>'),del:ico('<path d="M9 5h12v14H9l-6-7zM12 9.5l5 5M17 9.5l-5 5"/>')};
+const blocks=n=>`<span class="bl" role="img" aria-label="${T().stars(n)}">${[1,2,3].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</span>`;
+/* Kvart fag si form. y er høgda på auga. */
+const FAG={norsk:{d:'M5 75A45 45 0 0 1 95 75z',y:56},matematikk:{d:'M10 10H90V90H10z',y:45},engelsk:{d:'M50 5A45 45 0 1 1 49.9 5z',y:46},samfunnsfag:{d:'M50 8L96 90H4z',y:66},naturfag:{d:'M10 90V45A35 35 0 0 1 45 10H90V55A35 35 0 0 1 55 90z',y:48}};
+const shape=(f,eyes,c='')=>`<svg class="${c}" viewBox="0 0 100 100" aria-hidden="true"><path d="${FAG[f].d}" fill="var(--on)"/>${eyes?`<g transform="translate(50 ${FAG[f].y})"><circle cx="-13" r="9" fill="#fff"/><circle cx="13" r="9" fill="#fff"/><circle cx="-11" cy="2" r="4.5" fill="#15171C"/><circle cx="15" cy="2" r="4.5" fill="#15171C"/></g>`:''}</svg>`;
+/* Slottet som barnet byggjer, kloss for kloss nedanfrå */
+const B='#2447D8',Y='#FFC400',RD='#D93A20',PK='#F7A8CB',GR='#0B7A55';
+const CASTLE=[['M10 92h40v20H10z',B],['M150 92h40v20h-40z',B],['M50 92h32v20H50zM118 92h32v20h-32z',Y],['M10 72h40v20H10z',B],['M150 72h40v20h-40z',B],['M50 72h32v20H50zM118 72h32v20h-32z',Y],['M82 72h36v26a18 18 0 0 0-36 0z',Y],['M10 72l20-34 20 34z',RD],['M150 72l20-34 20 34z',RD],['M70 52h60v20H70z',PK],['M70 32h60v20H70z',PK],['M70 32a30 30 0 0 1 60 0z',GR]];
+const castle=(n,from=n)=>`<svg class="castle" viewBox="0 0 200 112" role="img" aria-label="${T().castle(n,CASTLE.length)}">${CASTLE.map(([d,c],i)=>i<n?`<path d="${d}" fill="${c}" stroke="#15171C" stroke-width="1.5" ${i>=from?`class="np" style="animation-delay:${.3+(i-from)*.35}s"`:''}/>`:`<path d="${d}" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 4"/>`).join('')}</svg>`;
 
 /* ---------- Oppgåver ---------- */
 const T=()=>TEXT[S.sp],W=id=>WORDS[id][S.sp];
@@ -65,31 +45,29 @@ const MAKE={
  tel:l=>mix(l?range(9,20):range(2,10)).slice(0,N).map(n=>({t:T().qTel,v:{k:'items',n,p:pick(['fisk','eple','egg','ball','sopp','sau'])},o:near(n,3+l,1),a:String(n)})),
  sum:l=>{const seen=new Set,r=[];while(r.length<N){const m=r.length%2,x=[rnd(3,10),rnd(8,20),rnd(20,100),rnd(100,1000)][l],y=l==0?rnd(1,x-1):l==1?rnd(2,Math.min(9,x-1)):rnd(5,x-5);
   const q=m?[x,y]:[x-y,y],k=q+'|'+m;if(seen.has(k))continue;seen.add(k);const a=m?x-y:x;
-  r.push({t:T().qSum,s:`${q[0]} ${m?T().minus:T().plus} ${q[1]}`,v:{k:'sum',a:q[0],b:q[1],op:m?'−':'+',help:!l,dots:l<2},...(l<2?{o:near(a,3+l)}:{k:'tal'}),a:String(a)})}return r},
+  r.push({t:T().qSum,v:{k:'sum',a:q[0],b:q[1],op:m?'−':'+',help:!l,dots:l<2},...(l<2?{o:near(a,3+l)}:{k:'tal'}),a:String(a)})}return r},
  gonge:l=>{const seen=new Set,r=[];while(r.length<N){const d=l>2&&r.length%2,a=l>2?rnd(2,10):pick([2,3,4,5,10]),b=rnd(2,10),k=[a,b,d]+'';if(seen.has(k))continue;seen.add(k);
-  r.push({t:T().qSum,s:d?`${a*b} ${T().delt} ${a}`:`${a} ${T().gong} ${b}`,v:{k:'sum',a:d?a*b:a,b:d?a:b,op:d?':':'·'},k:'tal',a:String(d?b:a*b)})}return r},
+  r.push({t:T().qSum,v:{k:'sum',a:d?a*b:a,b:d?a:b,op:d?':':'·'},k:'tal',a:String(d?b:a*b)})}return r},
  max:l=>range(1,N).map(i=>{let o;if(l){const d=rnd(1,8),e=rnd(d+1,9);o=[d*10+e,e*10+d];while(o.length<4){const x=rnd(11,99);o.includes(x)||o.push(x)}}else o=mix(range(1,20)).slice(0,3);
   const lo=i%2==0;return{t:lo?T().qMin:T().qMax,v:{k:'none'},o:mix(o).map(String),a:String(Math[lo?'min':'max'](...o))}}),
  first:l=>mix(Object.keys(WORDS).filter(w=>!SILENT[S.sp].includes(w))).slice(0,N).map(w=>{const a=W(w)[0];
-  return{t:T().qFirst,s:W(w),w,v:{k:'pic',p:w},o:mix([a,...mix([...'abefhikmnoprstå'].filter(x=>x!=a)).slice(0,2+l)]).map(x=>cs(x,l)),a:cs(a,l)}}),
+  return{t:T().qFirst,w,v:{k:'pic',p:w},o:mix([a,...mix([...'abefhikmnoprstå'].filter(x=>x!=a)).slice(0,2+l)]).map(x=>cs(x,l)),a:cs(a,l)}}),
  build:l=>mix(Object.keys(WORDS).filter(w=>l?W(w).length>3:W(w).length<5)).slice(0,N).map(w=>{const a=cs(W(w),l),x=l?[pick([...'aeimnorst'].filter(c=>!a.includes(c)))]:[];
-  let o;do o=mix([...a,...x]);while(o.join('').startsWith(a));return{t:T().qBuild,s:W(w),v:{k:'pic',p:w},b:1,o,a}}),
- read:l=>mix(Object.keys(WORDS)).slice(0,N).map(w=>{const a=W(w),sc=x=>(x[0]==a[0]?-2:0)+Math.abs(x.length-a.length)+Math.random()*2.500;
+  let o;do o=mix([...a,...x]);while(o.join('').startsWith(a));return{t:T().qBuild,v:{k:'pic',p:w},b:1,o,a}}),
+ read:l=>mix(Object.keys(WORDS)).slice(0,N).map(w=>{const a=W(w),sc=x=>(x[0]==a[0]?-2:0)+Math.abs(x.length-a.length)+Math.random()*2.5;
   const c=Object.keys(WORDS).filter(x=>x!=w).map(x=>[sc(W(x)),W(x)]).sort((p,q)=>p[0]-q[0]).slice(0,2+l).map(x=>x[1]);
   return{t:T().qRead,v:{k:'pic',p:w},o:mix([a,...c]).map(x=>cs(x,l)),a:cs(a,l)}})
 };
 /* Spel som appen lagar sjølv, med kva trinn dei gjeld for */
 const GAMES=[['tel','matematikk',1,2,pic('eple')],['sum','matematikk',1,4,'<span>+ −</span>'],['max','matematikk',1,2,'<span>3 &lt; 8</span>'],['gonge','matematikk',3,5,'<span>3 · 4</span>'],
  ['first','norsk',1,2,'<span>Aa</span>'],['build','norsk',1,2,'<span>s-o-l</span>'],['read','norsk',1,2,pic('bok')]];
-const FAG=['matematikk','norsk','engelsk','samfunnsfag','naturfag'],FAGPIC={matematikk:'eple',norsk:'bok',engelsk:'ball',samfunnsfag:'hus',naturfag:'tre'};
-
 /* ---------- Innhald frå filer: innhald/trinn-1.json til trinn-7.json ---------- */
 const DATA={};
 const load=n=>DATA[n]??=fetch(`innhald/trinn-${n}.json`).then(r=>r.ok?r.json():Promise.reject()).then(d=>d.sett||[]).catch(()=>{delete DATA[n];return[]});
 const tx=x=>typeof x=='string'?x:x?.[S.sp]??x?.nn??'';
 const usable=s=>s.oppgaver.filter(q=>!q.maal||q.maal==S.sp);
 const fromSet=s=>mix(usable(s)).slice(0,N).map(q=>{
- const r={t:tx(q.sporsmal),les:q.les,f:tx(q.forklaring),v:{k:'none'}};
+ const r={t:tx(q.sporsmal),f:tx(q.forklaring),v:{k:'none'}};
  if(q.type=='val'){const a=q.alternativ.map(tx);return{...r,o:mix(a),a:a[q.fasit]}}
  if(q.type=='tal')return{...r,k:'tal',a:String(q.fasit).replace('.',',').replace('-','−'),e:tx(q.eining)};
  if(q.type=='rekkjefolgje'){const a=q.element.map(tx);let o;do o=mix(a);while(a.length>1&&o.join('|')==a.join('|'));return{...r,k:'rekk',o,a}}
@@ -103,69 +81,72 @@ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const app=document.getElementById('app'),live=document.getElementById('live'),dlg=document.getElementById('adult'),$=q=>app.querySelector(q);
 
 /* ---------- Lyd ---------- */
-const syn=window.speechSynthesis;let ac;
-const voiceFor=l=>{const v=syn?.getVoices()||[],f=r=>v.find(x=>r.test(x.lang));return l=='en'?f(/^en.GB/i)||f(/^en/i):l=='nn'?f(/^nn/i)||f(/^(nb|no)/i):f(/^(nb|no)/i)||f(/^nn/i)};
-const canSay=()=>{const q=g?.qs[g.i];return!!voiceFor(q?.les?.sprak||S.sp)};
-syn?.addEventListener?.('voiceschanged',()=>{const b=document.getElementById('say');if(b&&g)b.hidden=!canSay();const l=document.getElementById('lesT');if(l&&g)l.hidden=canSay()});
-const speak=(s,l=S.sp)=>{const v=voiceFor(l);if(!v)return;syn.cancel();const u=new SpeechSynthesisUtterance(s);u.voice=v;u.lang=v.lang;u.rate=.85;syn.speak(u)};
-const hush=()=>syn?.cancel();
+let ac;
 const tone=(fs,d=.13)=>{if(!S.snd)return;try{ac??=new(window.AudioContext||window.webkitAudioContext);ac.resume();fs.forEach((f,i)=>{const o=ac.createOscillator(),v=ac.createGain(),t=ac.currentTime+i*d;o.type='triangle';o.frequency.value=f;v.gain.setValueAtTime(.16,t);v.gain.exponentialRampToValueAtTime(.001,t+d*2);o.connect(v).connect(ac.destination);o.start(t);o.stop(t+d*2)})}catch{}};
-const sayQ=()=>{const q=g.qs[g.i];if(q.les)speak(q.les.tekst,q.les.sprak);else speak(q.t+(q.s?' … '+q.s:''))};
-const sndBtn=()=>`<button class="round" id="snd" aria-label="${S.snd?T().soundOn:T().soundOff}">${S.snd?I.ear:I.off}</button>`;
-const bindSnd=()=>$('#snd').onclick=()=>{S.snd=!S.snd;save();if(!S.snd)hush();$('#snd').outerHTML=sndBtn();bindSnd();$('#snd').focus()};
-
 /* ---------- Skjermar ---------- */
-const seg=(id,label,a,on)=>`<div class="lv ${id}" role="group" aria-label="${label}">${a.map(([k,x])=>`<button id="${id}${k}" aria-pressed="${k==on}">${x}</button>`).join('')}</div>`;
 let sets=[];
-async function home(){
- const tr=S.tr;draw();const d=await load(tr);
- if(!g&&tr==S.tr&&d!==sets){sets=d;draw()}
+const young=()=>S.tr<=3,size=()=>young()?'liten':'stor';
+/* Alle aktivitetane på trinnet: spela appen lagar sjølv, og oppgåvesetta frå filene */
+const acts=()=>[...GAMES.filter(x=>S.tr>=x[2]&&S.tr<=x[3]).map(x=>({id:x[0],fag:x[1],ic:x[4],name:T()[x[0]]})),...sets.filter(s=>usable(s).length).map(s=>({id:s.id,fag:s.fag,ic:'',name:tx(s.tittel)}))].map(a=>({...a,st:S.st[a.id+'-'+S.tr]||0}));
+const built=()=>{const a=acts();return a.length?Math.ceil(a.reduce((n,x)=>n+x.st,0)/(a.length*3)*CASTLE.length):0};
+const inFag=f=>acts().filter(a=>a.fag==f);
+const target=f=>{const a=inFag(f);return a.length==1?a[0].id:'fag-'+f};
+const parent=f=>inFag(f).length>1?'fag-'+f:'';
+const go=h=>{if(location.hash.slice(1)==h)route();else location.hash=h};
+function home(){
+ const all=acts(),fag=Object.keys(FAG).filter(f=>all.some(a=>a.fag==f));
+ const top=`<header class="top"><button class="trb" id="tr">${S.tr}. trinn</button><div class="sp" role="group" aria-label="${T().lang}">${[['nn','Nynorsk'],['nb','Bokmål']].map(([k,x])=>`<button id="sp${k}" aria-pressed="${k==S.sp}">${x}</button>`).join('')}</div></header>`;
+ const foot=`<div class="build"><p>${T().yours}<small>${S.tr}. trinn</small></p>${castle(built())}</div><button class="adult" id="ad">${T().adult}</button>`;
+ const next=[...all].sort((a,b)=>a.st-b.st)[0];
+ app.innerHTML=young()?`<div class="page liten"><h1 class="sr">${T().title}</h1>${top}<div class="fag">${fag.map(f=>`<button class="ft ${f}" data-f="${f}">${shape(f,1)}${f=='samfunnsfag'?T().samfunn:T()[f]}</button>`).join('')}</div>${foot}</div>`
+ :`<div class="page stor">${top}<div class="in" style="flex:1"><h1 style="font-size:32px;margin:14px 0 18px">${T().what}</h1><div class="rows">${fag.map(f=>{const a=inFag(f),n=[...a].sort((x,y)=>x.st-y.st)[0],sum=a.reduce((m,x)=>m+x.st,0);
+  return`<button class="row ${f}" data-f="${f}"><span style="display:contents">${shape(f)}</span><span><b>${T()[f]}</b><small>${esc(n.name)}</small><span class="bl" role="img" aria-label="${T().blocks(sum,a.length*3)}">${range(1,a.length*3).map(i=>`<i class="${i<=sum?'on':''}"></i>`).join('')}</span></span></button>`}).join('')}</div>
+  ${next?`<button class="go" id="go" style="width:100%;margin:14px 0 20px">${T().cont} ${esc(next.name)}</button>`:''}</div>${foot}</div>`;
+ app.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>go(target(b.dataset.f)));
+ $('#tr').onclick=pickTr;$('#ad').onclick=adult;if($('#go'))$('#go').onclick=()=>go(next.id);
+ ['nn','nb'].forEach(l=>$('#sp'+l).onclick=()=>{S.sp=l;save();setLang();home();$('#sp'+l).focus()});
 }
-function draw(){
- const f=document.activeElement?.id,tile=(id,ic,cls)=>`<button class="tile ${cls}" id="t-${esc(id)}"><span class="ic" aria-hidden="true">${ic}</span><b></b>${stars(S.st[id+'-'+S.tr]||0)}</button>`;
- const here=sets.filter(s=>usable(s).length);
- const secs=FAG.map(fag=>[fag,GAMES.filter(x=>x[1]==fag&&S.tr>=x[2]&&S.tr<=x[3]),here.filter(s=>s.fag==fag)]).filter(x=>x[1].length+x[2].length);
- app.innerHTML=`<header class="scene">${SCENE}<div class="top"><div><h1>${T().title}</h1><p>${T().tag}</p></div>${sndBtn()}</div></header>
- <div class="home"><div class="picks"><div class="pk"><span>${T().level}</span>${seg('tr',T().level,[1,2,3,4,5,6,7].map(x=>[x,x]),S.tr)}</div>${seg('sp',T().lang,[['nn','Nynorsk'],['nb','Bokmål']],S.sp)}</div>
- <div class="subj">${secs.map(([fag,a,b])=>`<section class="${a.length?'wide':''}"><h2>${T()[fag]}</h2><div class="tiles">${a.map(x=>tile(x[0],x[4],'')).join('')}${b.map(s=>tile(s.id,pic(FAGPIC[fag]),'set')).join('')}</div></section>`).join('')}</div>
- ${here.length?'':`<p class="soon">${T().soon}</p>`}
- <button class="adult" id="ad">${T().adult}</button></div>`;
- app.querySelectorAll('.tile').forEach(b=>{const id=b.id.slice(2);b.querySelector('b').textContent=GAMES.some(x=>x[0]==id)?T()[id]:tx(here.find(s=>s.id==id).tittel);b.onclick=()=>location.hash=id});
- [1,2,3,4,5,6,7].forEach(i=>$('#tr'+i).onclick=()=>{S.tr=i;sets=[];save();home()});
- ['nn','nb'].forEach(l=>$('#sp'+l).onclick=()=>{S.sp=l;save();setLang();draw()});
- $('#ad').onclick=adult;bindSnd();if(f)document.getElementById(f)?.focus({preventScroll:true});
+function fagPage(f){
+ app.innerHTML=`<div class="page fagbg ${size()} ${f}"><header class="top"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button></header><div class="in"><div class="fh">${shape(f,young())}<h1>${T()[f]}</h1></div>
+ <div class="acts">${inFag(f).map(a=>`<button class="act" id="t-${esc(a.id)}"><span class="ic" aria-hidden="true">${a.ic||pic({matematikk:'ball',norsk:'bok',engelsk:'bil',samfunnsfag:'hus',naturfag:'tre'}[f])}</span><span><b>${esc(a.name)}</b>${blocks(a.st)}</span></button>`).join('')}</div></div></div>`;
+ $('#bk').onclick=()=>go('');app.querySelectorAll('.act').forEach(b=>b.onclick=()=>go(b.id.slice(2)));
+}
+const TRF=['norsk','matematikk','engelsk','samfunnsfag','naturfag','norsk','matematikk'];
+function pickTr(){
+ dlg.innerHTML=`<h2 id="ah">${T().pickTr}</h2><div class="trs">${TRF.map((f,i)=>`<button class="${f}" aria-label="${i+1}. trinn" aria-pressed="${S.tr==i+1}">${i+1}</button>`).join('')}</div>`;
+ dlg.querySelectorAll('.trs button').forEach((b,i)=>b.onclick=()=>{S.tr=i+1;save();dlg.close();route()});dlg.showModal();
 }
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const setLang=()=>document.documentElement.lang=S.sp;
 function adult(){
- dlg.innerHTML=`<h2 id="ah">${T().adult}</h2>${T().adultT.map(x=>`<p>${x}</p>`).join('')}${voiceFor(S.sp)?'':`<p>${T().noVoice}</p>`}<div class="row"><button class="btn" id="rs">${T().reset}</button><button class="btn main" id="cl">${T().close}</button></div>`;
+ dlg.innerHTML=`<h2 id="ah">${T().adult}</h2>${T().adultT.map(x=>`<p>${x}</p>`).join('')}<div class="btns"><button class="btn alt" id="sn">${S.snd?T().soundOn:T().soundOff}</button><button class="btn alt" id="rs">${T().reset}</button><button class="btn" id="cl">${T().close}</button></div>`;
  dlg.querySelector('#rs').onclick=e=>{S.st={};save();e.target.textContent=T().resetDone;home()};
+ dlg.querySelector('#sn').onclick=e=>{S.snd=!S.snd;save();e.target.textContent=S.snd?T().soundOn:T().soundOff};
  dlg.querySelector('#cl').onclick=()=>dlg.close();dlg.showModal();
 }
 function visual(v){
- if(v.k=='pic')return`<div class="pic">${pic(v.p)}</div>`;
- if(v.k=='items')return`<div class="items">${range(1,v.n).map(i=>`<button class="${i>5&&i<11&&v.n>10?'ten':''}" aria-label="${i}">${pic(v.p)}</button>`).join('')}</div>`;
- if(v.k=='sum')return`<div class="sum">${v.a} ${v.op} ${v.b}</div>${v.dots?`<div class="grp" id="help" ${v.help?'':'hidden'} aria-hidden="true">${v.op!='+'?range(1,v.a).map(i=>`<span class="${i>v.a-v.b?'gone':''}">${pic('fisk')}</span>`).join(''):pic('fisk').repeat(v.a)+'<span>+</span>'+pic('fisk').repeat(v.b)}</div>`:''}`;
- return'';
+ if(v.k=='pic')return`<div class="card pic">${pic(v.p)}</div>`;
+ if(v.k=='items')return`<div class="card items">${range(1,v.n).map(i=>`<button class="${i>5&&i<11&&v.n>10?'ten':''}" aria-label="${i}">${pic(v.p)}</button>`).join('')}</div>`;
+ if(v.k=='sum')return`<div class="sum">${v.a} ${v.op} ${v.b}</div>${v.dots?`<div class="card grp" id="help" ${v.help?'':'hidden'} aria-hidden="true">${v.op!='+'?range(1,v.a).map(i=>`<span class="${i>v.a-v.b?'gone':''}">${pic('fisk')}</span>`).join(''):pic('fisk').repeat(v.a)+'<span>+</span>'+pic('fisk').repeat(v.b)}</div>`:''}`;
+ return young()?shape(g.fag,1,'fig'):'';
 }
 const HINT={rekk:'hRekk',par:'hPar'};
 function play(){
  const q=g.qs[g.i],btn=(x,c='')=>`<button class="opt ${c}">${esc(x)}</button>`,long=q.o?.some(x=>[...x].length>7);
- const body=q.k=='tal'?`<div class="num"><output id="num"></output><span>${esc(q.e||'')}</span></div><div class="pad">${[1,2,3,4,5,6,7,8,9,/^−/.test(q.a)?'−':'',0,/,/.test(q.a)||q.e!=null?',':''].map(x=>x===''?'<i></i>':`<button class="opt" data-n="${x}">${x}</button>`).join('')}<button class="opt del" data-n="del" aria-label="${T().del}">⌫</button><button class="opt ok" data-n="ok">OK</button></div>`
+ const body=q.k=='tal'?`<div class="num"><output id="num"></output><span>${esc(q.e||'')}</span></div><div class="pad">${[1,2,3,4,5,6,7,8,9,0,...(/^−/.test(q.a)?['−']:[]),...(/,/.test(q.a)||q.e?[',']:[])].map(x=>`<button class="opt" data-n="${x}">${x}</button>`).join('')}<button class="opt del ${/^−/.test(q.a)||/,/.test(q.a)||q.e?'':'w'}" data-n="del" aria-label="${T().del}">${I.del}</button><button class="opt ok" data-n="ok">OK</button></div>`
   :q.k=='par'?`<div class="pairs"><div>${q.l.map(x=>btn(x,'L')).join('')}</div><div>${q.o.map(x=>btn(x,'R')).join('')}</div></div>`
-  :`${q.b?'<div class="slots"></div>':''}<div class="opts ${q.b?'build':q.k=='rekk'||long?'text':''}">${q.o.map(x=>btn(x)).join('')}</div>`;
- app.innerHTML=`<div class="game"><div class="bar"><button class="round" id="bk" aria-label="${T().back}">${I.back}</button><h2>${esc(g.name)}</h2>${sndBtn()}</div>
- <section class="play"><div class="ask"><h3 tabindex="-1" class="${q.t.length>45?'lg':''}">${esc(q.t)}</h3><button class="round" id="say" aria-label="${T().listen}" ${canSay()?'':'hidden'}>${I.ear}</button></div>
- ${q.les?`<p id="lesT" class="hint" lang="${esc(q.les.sprak)}" ${canSay()?'hidden':''}>${esc(q.les.tekst)}</p>`:''}${HINT[q.k]?`<p class="hint">${T()[HINT[q.k]]}</p>`:''}
- ${visual(q.v)}${body}<p class="msg"></p></section>
- <div class="perch"><svg class="rock" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V26Q100 2 210 12t190 10v38z" fill="#5f9e4a"/><path d="M0 60V44q200-20 400-4v20z" fill="#447a34"/></svg><div class="bird">${bird(g.i)}</div></div></div>`;
- $('#bk').onclick=()=>location.hash='';$('#say').onclick=sayQ;bindSnd();
+  :`<div class="opts ${q.b?'let':q.k=='rekk'||long?'text':''}">${q.o.map(x=>btn(x)).join('')}</div>`;
+ app.innerHTML=`<div class="page fagbg ${size()} ${g.fag}"><header class="bar"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button><div>${young()?'':`<span>${esc(g.name)}</span>`}<div class="pbs" role="img" aria-label="${T().step(g.i+1,g.qs.length)}">${g.qs.map((_,i)=>`<i class="${i<g.i?'done':i==g.i?'now':''}"></i>`).join('')}</div></div><span class="ib gap"></span></header>
+ <section class="q">${visual(q.v)}<h3 tabindex="-1" class="${q.t.length>45?'lg':''}">${esc(q.t)}</h3>
+ ${HINT[q.k]?`<p class="hint">${T()[HINT[q.k]]}</p>`:''}${q.b?'<div class="slots"></div>':''}<p class="msg"></p></section>
+ <section class="panel">${body}</section></div>`;
+ $('#bk').onclick=()=>go(parent(g.fag));
  app.querySelectorAll('.items button').forEach(b=>b.onclick=()=>b.classList.toggle('hit'));
  app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>q.k=='tal'?key(b.dataset.n):q.k=='par'?match(b,q):answer(b,q));
  if(q.b)slots(q);
- scrollTo(0,0);$('.ask h3').focus({preventScroll:true});if(S.snd)sayQ();
+ scrollTo(0,0);$('.q h3').focus({preventScroll:true});
 }
-const slots=q=>$('.slots').innerHTML=[...q.a].map((c,i)=>`<span class="${i==g.pos?'now':''}">${i<g.pos?c:''}</span>`).join('');
+const slots=q=>$('.slots').innerHTML=[...q.a].map((c,i)=>`<span class="${i==g.pos?'now':i<g.pos?'f':''}">${i<g.pos?c:''}</span>`).join('');
 const tell=s=>{$('.msg').textContent=s;live.textContent=s};
 function wrong(b){
  if(!g.miss){g.miss=1;g.err++}
@@ -173,11 +154,11 @@ function wrong(b){
  const h=$('#help');if(h)h.hidden=false;tell(pick(T().no));
 }
 function right(q,x){
- g.lock=1;hush();tone([523,659,784]);tell(pick(T().ok)+(q.w?' '+x+' – '+cs(W(q.w),S.tr-1):''));
- const p=$('.bird');p.innerHTML=bird(g.i+1,1);p.classList.add('hop');
+ g.lock=1;tone([523,659,784]);tell(pick(T().ok)+(q.w?' '+x+' – '+cs(W(q.w),S.tr-1):''));
+ $('.pbs .now').className='done new';
  if(!q.f){timer=setTimeout(next,1600);return}
- const e=document.createElement('p'),n=document.createElement('button');e.className='why';e.textContent=q.f;n.className='btn main';n.id='nx';n.textContent=T().next;n.onclick=next;
- $('.play').append(e,n);n.focus({preventScroll:true});n.scrollIntoView({block:'nearest'});
+ const e=document.createElement('p'),n=document.createElement('button');e.className='why';e.textContent=q.f;n.className='btn';n.id='nx';n.textContent=T().next;n.onclick=next;
+ $('.panel').append(e,n);n.focus({preventScroll:true});n.scrollIntoView({block:'nearest'});
 }
 function answer(b,q){
  if(g.lock||b.classList.contains('no')||b.classList.contains('used')||b.classList.contains('yes'))return;
@@ -212,24 +193,28 @@ addEventListener('keydown',e=>{if(!document.getElementById('num')||dlg.open||e.c
 function next(){
  clearTimeout(timer);g.i++;g.pos=g.miss=g.lock=0;
  if(g.i<g.qs.length)return play();
- g.done=g.err<2?3:g.err<4?2:1;const k=g.id+'-'+g.tr;S.st[k]=Math.max(S.st[k]||0,g.done);save();end();
+ g.done=g.err<2?3:g.err<4?2:1;const k=g.id+'-'+g.tr;g.from=built();S.st[k]=Math.max(S.st[k]||0,g.done);save();end();
 }
 function end(){
- app.innerHTML=`<section class="end"><h2 tabindex="-1">${T().endH}</h2><div class="fam"><div class="kid">${kid}</div><div class="hop">${bird(6)}</div></div>${stars(g.done)}<p>${T().endP}</p><div class="row"><button class="btn main" id="ag">${T().again}</button><button class="btn" id="hm">${T().home}</button></div></section>`;
- $('#ag').onclick=()=>start(g.id);$('#hm').onclick=()=>location.hash='';
- scrollTo(0,0);$('.end h2').focus({preventScroll:true});tone([523,659,784,1047],.16);if(S.snd)speak(T().endH+' '+T().endP);
+ const n=built();
+ app.innerHTML=`<section class="page end fagbg ${size()} ${g.fag}"><h2 tabindex="-1">${n==CASTLE.length?T().endAll:T().endH}</h2>${castle(n,g.from)}<div>${blocks(g.done)}</div><p>${T().round(g.done)}</p><div class="btns"><button class="btn" id="ag">${T().again}</button><button class="btn alt" id="hm">${T().home}</button></div></section>`;
+ $('#ag').onclick=()=>start(g.id);$('#hm').onclick=()=>go(parent(g.fag));
+ scrollTo(0,0);$('.end h2').focus({preventScroll:true});tone([523,659,784,1047],.16);
 }
-async function start(id){
- clearTimeout(timer);const game=GAMES.some(x=>x[0]==id&&S.tr>=x[2]&&S.tr<=x[3]),set=game?null:(await load(S.tr)).find(s=>s.id==id);
- if(location.hash.slice(1)!=id)return;
- const qs=game?MAKE[id](S.tr-1):set?fromSet(set):[];
- if(!qs.length){location.hash='';g=null;home();return}
- g={id,tr:S.tr,sp:S.sp,name:game?T()[id]:tx(set.tittel),qs,i:0,pos:0,miss:0,err:0,lock:0};play()}
-function route(){clearTimeout(timer);hush();if(dlg.open)dlg.close();const id=location.hash.slice(1);if(id)start(id);else{g=null;home();scrollTo(0,0)}}
+function start(id){
+ clearTimeout(timer);const a=acts().find(x=>x.id==id),set=sets.find(s=>s.id==id);
+ const qs=!a?[]:set?fromSet(set):MAKE[id](S.tr-1);
+ if(!qs.length){go('');return}
+ g={id,fag:a.fag,tr:S.tr,sp:S.sp,name:a.name,qs,i:0,pos:0,miss:0,err:0,lock:0};play()}
+async function route(){
+ clearTimeout(timer);if(dlg.open)dlg.close();g=null;
+ const id=location.hash.slice(1),tr=S.tr,d=await load(tr);if(tr!=S.tr||id!=location.hash.slice(1))return;
+ sets=d;const f=id.slice(4);scrollTo(0,0);
+ if(!id)home();else if(id.startsWith('fag-')&&Object.hasOwn(FAG,f)&&inFag(f).length)fagPage(f);else start(id)}
 addEventListener('hashchange',route);
 const hot=window.claude?.hot;
 hot?.snapshot?.(()=>({g}));
-const boot=d=>{if(d?.g?.qs&&d.g.id==location.hash.slice(1)){g=d.g;S.tr=g.tr;S.sp=g.sp;g.pos=0;if(g.done)end();else if(g.lock)next();else play()}else route()};
+const boot=async d=>{if(d?.g?.qs&&d.g.id==location.hash.slice(1)){g=d.g;S.tr=g.tr;S.sp=g.sp;setLang();g.pos=0;sets=await load(g.tr);if(g.done)end();else if(g.lock)next();else play()}else route()};
 setLang();
 hot?.ready?hot.ready(boot):boot(hot?.data);
 if('serviceWorker'in navigator&&!window.claude&&location.protocol=='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
