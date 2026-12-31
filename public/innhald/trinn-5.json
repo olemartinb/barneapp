@@ -1,0 +1,949 @@
+{
+ "trinn": 5,
+ "sett": [
+  {
+   "id": "mat-5-1",
+   "fag": "matematikk",
+   "tittel": {
+    "nn": "Brøk og sannsyn",
+    "nb": "Brøk og sannsynlighet"
+   },
+   "kompetansemaal": {
+    "kode": "MAT01-06",
+    "etterTrinn": 5,
+    "tekst": "Brøk, desimaltal og prosent, sannsyn, likningar, tid og personleg økonomi"
+   },
+   "oppgaver": [
+    {
+     "id": "mat-5-1-1",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva er like mykje?",
+      "nb": "Hva er like mye?"
+     },
+     "par": [
+      [
+       {
+        "nn": "1/2",
+        "nb": "1/2"
+       },
+       {
+        "nn": "50 %",
+        "nb": "50 %"
+       }
+      ],
+      [
+       {
+        "nn": "1/4",
+        "nb": "1/4"
+       },
+       {
+        "nn": "25 %",
+        "nb": "25 %"
+       }
+      ],
+      [
+       {
+        "nn": "1/10",
+        "nb": "1/10"
+       },
+       {
+        "nn": "10 %",
+        "nb": "10 %"
+       }
+      ],
+      [
+       {
+        "nn": "3/4",
+        "nb": "3/4"
+       },
+       {
+        "nn": "75 %",
+        "nb": "75 %"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "mat-5-1-2",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Kva er 1/3 av 18?",
+      "nb": "Hva er 1/3 av 18?"
+     },
+     "fasit": 6,
+     "forklaring": {
+      "nn": "18 : 3 = 6",
+      "nb": "18 : 3 = 6"
+     }
+    },
+    {
+     "id": "mat-5-1-3",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Set brøkane i rekkjefølgje. Minst først.",
+      "nb": "Sett brøkene i rekkefølge. Minst først."
+     },
+     "element": [
+      {
+       "nn": "1/8",
+       "nb": "1/8"
+      },
+      {
+       "nn": "1/4",
+       "nb": "1/4"
+      },
+      {
+       "nn": "1/2",
+       "nb": "1/2"
+      },
+      {
+       "nn": "3/4",
+       "nb": "3/4"
+      }
+     ]
+    },
+    {
+     "id": "mat-5-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kor stor er sjansen for å få 6 på ein vanleg terning?",
+      "nb": "Hvor stor er sjansen for å få 6 på en vanlig terning?"
+     },
+     "alternativ": [
+      {
+       "nn": "1/6",
+       "nb": "1/6"
+      },
+      {
+       "nn": "1/2",
+       "nb": "1/2"
+      },
+      {
+       "nn": "6/1",
+       "nb": "6/1"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "mat-5-1-5",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Løys likninga: x + 9 = 21. Kva er x?",
+      "nb": "Løs likningen: x + 9 = 21. Hva er x?"
+     },
+     "fasit": 12
+    },
+    {
+     "id": "mat-5-1-6",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Filmen startar 17.45 og varer i 90 minutt. Kor mange minutt over 19 er han ferdig?",
+      "nb": "Filmen starter 17.45 og varer i 90 minutter. Hvor mange minutter over 19 er den ferdig?"
+     },
+     "fasit": 15,
+     "eining": {
+      "nn": "minutt",
+      "nb": "minutter"
+     },
+     "forklaring": {
+      "nn": "17.45 + 1 time og 30 minutt = 19.15",
+      "nb": "17.45 + 1 time og 30 minutter = 19.15"
+     }
+    },
+    {
+     "id": "mat-5-1-7",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Du får 80 kroner i veka og sparer halvparten. Kor mykje har du spart etter 6 veker?",
+      "nb": "Du får 80 kroner i uka og sparer halvparten. Hvor mye har du spart etter 6 uker?"
+     },
+     "fasit": 240,
+     "eining": {
+      "nn": "kroner",
+      "nb": "kroner"
+     },
+     "forklaring": {
+      "nn": "40 · 6 = 240",
+      "nb": "40 · 6 = 240"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nor-5-1",
+   "fag": "norsk",
+   "tittel": {
+    "nn": "Verkemiddel og sjangrar",
+    "nb": "Virkemidler og sjangre"
+   },
+   "kompetansemaal": {
+    "kode": "NOR01-08",
+    "etterTrinn": 7,
+    "tekst": "Språklege verkemiddel, sjangrar, ordklassar, teiknsetjing og nabospråk"
+   },
+   "oppgaver": [
+    {
+     "id": "nor-5-1-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "«Han er sterk som ein bjørn.» Kva er dette?",
+      "nb": "«Han er sterk som en bjørn.» Hva er dette?"
+     },
+     "alternativ": [
+      {
+       "nn": "eit rim",
+       "nb": "et rim"
+      },
+      {
+       "nn": "ei samanlikning",
+       "nb": "en sammenligning"
+      },
+      {
+       "nn": "ei overskrift",
+       "nb": "en overskrift"
+      }
+     ],
+     "fasit": 1,
+     "forklaring": {
+      "nn": "Ordet «som» viser at to ting blir samanlikna.",
+      "nb": "Ordet «som» viser at to ting blir sammenlignet."
+     }
+    },
+    {
+     "id": "nor-5-1-2",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva sjanger er det?",
+      "nb": "Hvilken sjanger er det?"
+     },
+     "par": [
+      [
+       {
+        "nn": "Det var ein gong",
+        "nb": "Det var en gang"
+       },
+       {
+        "nn": "eventyr",
+        "nb": "eventyr"
+       }
+      ],
+      [
+       {
+        "nn": "Steik løken i smør",
+        "nb": "Stek løken i smør"
+       },
+       {
+        "nn": "oppskrift",
+        "nb": "oppskrift"
+       }
+      ],
+      [
+       {
+        "nn": "Kjære dagbok",
+        "nb": "Kjære dagbok"
+       },
+       {
+        "nn": "dagbok",
+        "nb": "dagbok"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "nor-5-1-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva setning har rett komma?",
+      "nb": "Hvilken setning har riktig komma?"
+     },
+     "alternativ": [
+      {
+       "nn": "Når, eg kjem heim et eg.",
+       "nb": "Når, jeg kommer hjem spiser jeg."
+      },
+      {
+       "nn": "Når eg kjem heim, et eg.",
+       "nb": "Når jeg kommer hjem, spiser jeg."
+      },
+      {
+       "nn": "Når eg, kjem heim et eg.",
+       "nb": "Når jeg, kommer hjem spiser jeg."
+      }
+     ],
+     "fasit": 1,
+     "forklaring": {
+      "nn": "Ei leddsetning først i setninga får komma etter seg.",
+      "nb": "En leddsetning først i setningen får komma etter seg."
+     }
+    },
+    {
+     "id": "nor-5-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva ordklasse er «under» i «Katten ligg under bordet»?",
+      "nb": "Hvilken ordklasse er «under» i «Katten ligger under bordet»?"
+     },
+     "alternativ": [
+      {
+       "nn": "preposisjon",
+       "nb": "preposisjon"
+      },
+      {
+       "nn": "adjektiv",
+       "nb": "adjektiv"
+      },
+      {
+       "nn": "verb",
+       "nb": "verb"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "nor-5-1-5",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva tyder dei svenske orda?",
+      "nb": "Hva betyr de svenske ordene?"
+     },
+     "par": [
+      [
+       {
+        "nn": "flicka",
+        "nb": "flicka"
+       },
+       {
+        "nn": "jente",
+        "nb": "jente"
+       }
+      ],
+      [
+       {
+        "nn": "glass",
+        "nb": "glass"
+       },
+       {
+        "nn": "is",
+        "nb": "is"
+       }
+      ],
+      [
+       {
+        "nn": "rolig",
+        "nb": "rolig"
+       },
+       {
+        "nn": "morosam",
+        "nb": "morsom"
+       }
+      ],
+      [
+       {
+        "nn": "fråga",
+        "nb": "fråga"
+       },
+       {
+        "nn": "spørsmål",
+        "nb": "spørsmål"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "nor-5-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er det viktigaste i ei argumenterande tekst?",
+      "nb": "Hva er det viktigste i en argumenterende tekst?"
+     },
+     "alternativ": [
+      {
+       "nn": "Å rime",
+       "nb": "Å rime"
+      },
+      {
+       "nn": "Å grunngi det du meiner",
+       "nb": "Å begrunne det du mener"
+      },
+      {
+       "nn": "Å skrive lengst mogleg",
+       "nb": "Å skrive lengst mulig"
+      }
+     ],
+     "fasit": 1
+    }
+   ]
+  },
+  {
+   "id": "eng-5-1",
+   "fag": "engelsk",
+   "tittel": {
+    "nn": "Fortid og spørsmål",
+    "nb": "Fortid og spørsmål"
+   },
+   "kompetansemaal": {
+    "kode": "ENG01-06",
+    "etterTrinn": 7,
+    "tekst": "Bøye verb, substantiv og adjektiv, og føre enkle samtalar"
+   },
+   "oppgaver": [
+    {
+     "id": "eng-5-1-1",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Finn fortidsforma.",
+      "nb": "Finn fortidsformen."
+     },
+     "par": [
+      [
+       {
+        "nn": "go",
+        "nb": "go"
+       },
+       {
+        "nn": "went",
+        "nb": "went"
+       }
+      ],
+      [
+       {
+        "nn": "see",
+        "nb": "see"
+       },
+       {
+        "nn": "saw",
+        "nb": "saw"
+       }
+      ],
+      [
+       {
+        "nn": "eat",
+        "nb": "eat"
+       },
+       {
+        "nn": "ate",
+        "nb": "ate"
+       }
+      ],
+      [
+       {
+        "nn": "have",
+        "nb": "have"
+       },
+       {
+        "nn": "had",
+        "nb": "had"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "eng-5-1-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Fyll inn: Yesterday I ___ football.",
+      "nb": "Fyll inn: Yesterday I ___ football."
+     },
+     "alternativ": [
+      {
+       "nn": "played",
+       "nb": "played"
+      },
+      {
+       "nn": "plays",
+       "nb": "plays"
+      },
+      {
+       "nn": "play",
+       "nb": "play"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "eng-5-1-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er fleirtal av «child»?",
+      "nb": "Hva er flertall av «child»?"
+     },
+     "alternativ": [
+      {
+       "nn": "children",
+       "nb": "children"
+      },
+      {
+       "nn": "childrens",
+       "nb": "childrens"
+      },
+      {
+       "nn": "childs",
+       "nb": "childs"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "eng-5-1-4",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Bøy adjektivet.",
+      "nb": "Bøy adjektivet."
+     },
+     "element": [
+      {
+       "nn": "good",
+       "nb": "good"
+      },
+      {
+       "nn": "better",
+       "nb": "better"
+      },
+      {
+       "nn": "best",
+       "nb": "best"
+      }
+     ]
+    },
+    {
+     "id": "eng-5-1-5",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Lag eit spørsmål.",
+      "nb": "Lag et spørsmål."
+     },
+     "element": [
+      {
+       "nn": "Where",
+       "nb": "Where"
+      },
+      {
+       "nn": "do",
+       "nb": "do"
+      },
+      {
+       "nn": "you",
+       "nb": "you"
+      },
+      {
+       "nn": "live",
+       "nb": "live"
+      },
+      {
+       "nn": "?",
+       "nb": "?"
+      }
+     ]
+    },
+    {
+     "id": "eng-5-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er mest høfleg?",
+      "nb": "Hva er mest høflig?"
+     },
+     "alternativ": [
+      {
+       "nn": "I want water.",
+       "nb": "I want water."
+      },
+      {
+       "nn": "Could I have some water, please?",
+       "nb": "Could I have some water, please?"
+      },
+      {
+       "nn": "Give me water!",
+       "nb": "Give me water!"
+      }
+     ],
+     "fasit": 1
+    }
+   ]
+  },
+  {
+   "id": "sam-5-1",
+   "fag": "samfunnsfag",
+   "tittel": {
+    "nn": "Verda og levekår før",
+    "nb": "Verden og levekår før"
+   },
+   "kompetansemaal": {
+    "kode": "SAF01-05",
+    "etterTrinn": 7,
+    "tekst": "Geografi, korleis folk levde før, fakta og reklame, og reglar i samfunnet"
+   },
+   "oppgaver": [
+    {
+     "id": "sam-5-1-1",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva verdsdel ligg landet i?",
+      "nb": "Hvilken verdensdel ligger landet i?"
+     },
+     "par": [
+      [
+       {
+        "nn": "Kenya",
+        "nb": "Kenya"
+       },
+       {
+        "nn": "Afrika",
+        "nb": "Afrika"
+       }
+      ],
+      [
+       {
+        "nn": "Japan",
+        "nb": "Japan"
+       },
+       {
+        "nn": "Asia",
+        "nb": "Asia"
+       }
+      ],
+      [
+       {
+        "nn": "Brasil",
+        "nb": "Brasil"
+       },
+       {
+        "nn": "Sør-Amerika",
+        "nb": "Sør-Amerika"
+       }
+      ],
+      [
+       {
+        "nn": "Frankrike",
+        "nb": "Frankrike"
+       },
+       {
+        "nn": "Europa",
+        "nb": "Europa"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "sam-5-1-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er det største verdshavet?",
+      "nb": "Hva er det største verdenshavet?"
+     },
+     "alternativ": [
+      {
+       "nn": "Indiahavet",
+       "nb": "Indiahavet"
+      },
+      {
+       "nn": "Atlanterhavet",
+       "nb": "Atlanterhavet"
+      },
+      {
+       "nn": "Stillehavet",
+       "nb": "Stillehavet"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "sam-5-1-3",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Set periodane i rekkjefølgje. Eldst først.",
+      "nb": "Sett periodene i rekkefølge. Eldst først."
+     },
+     "element": [
+      {
+       "nn": "steinalderen",
+       "nb": "steinalderen"
+      },
+      {
+       "nn": "bronsealderen",
+       "nb": "bronsealderen"
+      },
+      {
+       "nn": "jernalderen",
+       "nb": "jernalderen"
+      },
+      {
+       "nn": "vikingtida",
+       "nb": "vikingtiden"
+      }
+     ]
+    },
+    {
+     "id": "sam-5-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva endra livet då folk byrja med jordbruk?",
+      "nb": "Hva endret livet da folk begynte med jordbruk?"
+     },
+     "alternativ": [
+      {
+       "nn": "Dei slutta å ete",
+       "nb": "De sluttet å spise"
+      },
+      {
+       "nn": "Alle flytta til byen",
+       "nb": "Alle flyttet til byen"
+      },
+      {
+       "nn": "Dei kunne bu fast på éin stad",
+       "nb": "De kunne bo fast på ett sted"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "sam-5-1-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Ein influensar får betalt for å vise fram ein sko. Kva er det?",
+      "nb": "En influenser får betalt for å vise fram en sko. Hva er det?"
+     },
+     "alternativ": [
+      {
+       "nn": "eit lovforslag",
+       "nb": "et lovforslag"
+      },
+      {
+       "nn": "ei nyheit",
+       "nb": "en nyhet"
+      },
+      {
+       "nn": "reklame",
+       "nb": "reklame"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "sam-5-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva skil ei lov frå ein skikk?",
+      "nb": "Hva skiller en lov fra en skikk?"
+     },
+     "alternativ": [
+      {
+       "nn": "Lover gjeld berre vaksne",
+       "nb": "Lover gjelder bare voksne"
+      },
+      {
+       "nn": "Ein skikk er alltid skriven ned",
+       "nb": "En skikk er alltid skrevet ned"
+      },
+      {
+       "nn": "Du kan få straff om du bryt lova",
+       "nb": "Du kan få straff om du bryter loven"
+      }
+     ],
+     "fasit": 2
+    }
+   ]
+  },
+  {
+   "id": "nat-5-1",
+   "fag": "naturfag",
+   "tittel": {
+    "nn": "Organismar og næringskjeder",
+    "nb": "Organismer og næringskjeder"
+   },
+   "kompetansemaal": {
+    "kode": "NAT01-05",
+    "etterTrinn": 7,
+    "tekst": "Dele inn organismar, næringskjeder, dag og natt, og kroppens organ"
+   },
+   "oppgaver": [
+    {
+     "id": "nat-5-1-1",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva gruppe høyrer dyret til?",
+      "nb": "Hvilken gruppe hører dyret til?"
+     },
+     "par": [
+      [
+       {
+        "nn": "🐋 kval",
+        "nb": "🐋 hval"
+       },
+       {
+        "nn": "pattedyr",
+        "nb": "pattedyr"
+       }
+      ],
+      [
+       {
+        "nn": "🐸 frosk",
+        "nb": "🐸 frosk"
+       },
+       {
+        "nn": "amfibium",
+        "nb": "amfibium"
+       }
+      ],
+      [
+       {
+        "nn": "🐍 slange",
+        "nb": "🐍 slange"
+       },
+       {
+        "nn": "krypdyr",
+        "nb": "krypdyr"
+       }
+      ],
+      [
+       {
+        "nn": "🐝 bie",
+        "nb": "🐝 bie"
+       },
+       {
+        "nn": "insekt",
+        "nb": "insekt"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "nat-5-1-2",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Lag ei næringskjede.",
+      "nb": "Lag en næringskjede."
+     },
+     "element": [
+      {
+       "nn": "gras",
+       "nb": "gress"
+      },
+      {
+       "nn": "mus",
+       "nb": "mus"
+      },
+      {
+       "nn": "hoggorm",
+       "nb": "huggorm"
+      },
+      {
+       "nn": "hauk",
+       "nb": "hauk"
+      }
+     ]
+    },
+    {
+     "id": "nat-5-1-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kvifor blir det dag og natt?",
+      "nb": "Hvorfor blir det dag og natt?"
+     },
+     "alternativ": [
+      {
+       "nn": "Jorda snurrar rundt seg sjølv",
+       "nb": "Jorda snurrer rundt seg selv"
+      },
+      {
+       "nn": "Sola går rundt Jorda",
+       "nb": "Sola går rundt Jorda"
+      },
+      {
+       "nn": "Månen dekkjer Sola",
+       "nb": "Månen dekker Sola"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "nat-5-1-4",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva gjer organet?",
+      "nb": "Hva gjør organet?"
+     },
+     "par": [
+      [
+       {
+        "nn": "hjartet",
+        "nb": "hjertet"
+       },
+       {
+        "nn": "pumpar blod",
+        "nb": "pumper blod"
+       }
+      ],
+      [
+       {
+        "nn": "lungene",
+        "nb": "lungene"
+       },
+       {
+        "nn": "tek opp oksygen",
+        "nb": "tar opp oksygen"
+       }
+      ],
+      [
+       {
+        "nn": "nyrene",
+        "nb": "nyrene"
+       },
+       {
+        "nn": "reinsar blodet",
+        "nb": "renser blodet"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "nat-5-1-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva kallar vi dyr som berre et plantar?",
+      "nb": "Hva kaller vi dyr som bare spiser planter?"
+     },
+     "alternativ": [
+      {
+       "nn": "nedbrytarar",
+       "nb": "nedbrytere"
+      },
+      {
+       "nn": "rovdyr",
+       "nb": "rovdyr"
+      },
+      {
+       "nn": "planteetarar",
+       "nb": "planteetere"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "nat-5-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva skjer om alle insekta forsvinn?",
+      "nb": "Hva skjer om alle insektene forsvinner?"
+     },
+     "alternativ": [
+      {
+       "nn": "Ingenting",
+       "nb": "Ingenting"
+      },
+      {
+       "nn": "Fuglane får meir mat",
+       "nb": "Fuglene får mer mat"
+      },
+      {
+       "nn": "Mange plantar blir ikkje pollinerte",
+       "nb": "Mange planter blir ikke pollinert"
+      }
+     ],
+     "fasit": 2
+    }
+   ]
+  }
+ ]
+}

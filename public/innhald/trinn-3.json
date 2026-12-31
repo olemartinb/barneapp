@@ -1,0 +1,935 @@
+{
+ "trinn": 3,
+ "sett": [
+  {
+   "id": "mat-3-1",
+   "fag": "matematikk",
+   "tittel": {
+    "nn": "Gonging og likevekt",
+    "nb": "Ganging og likevekt"
+   },
+   "kompetansemaal": {
+    "kode": "MAT01-06",
+    "etterTrinn": 3,
+    "tekst": "Multiplikasjon, dobling og halvering, likskap og ulikskap, areal og koordinatsystem"
+   },
+   "oppgaver": [
+    {
+     "id": "mat-3-1-1",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "4 · 3 = ?",
+      "nb": "4 · 3 = ?"
+     },
+     "fasit": 12,
+     "forklaring": {
+      "nn": "4 + 4 + 4 = 12",
+      "nb": "4 + 4 + 4 = 12"
+     }
+    },
+    {
+     "id": "mat-3-1-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er det same som 5 + 5 + 5?",
+      "nb": "Hva er det samme som 5 + 5 + 5?"
+     },
+     "alternativ": [
+      {
+       "nn": "5 · 5",
+       "nb": "5 · 5"
+      },
+      {
+       "nn": "3 · 5",
+       "nb": "3 · 5"
+      },
+      {
+       "nn": "5 + 3",
+       "nb": "5 + 3"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "mat-3-1-3",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Kva er halvparten av 48?",
+      "nb": "Hva er halvparten av 48?"
+     },
+     "fasit": 24
+    },
+    {
+     "id": "mat-3-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva teikn passar? 6 · 2 __ 15",
+      "nb": "Hvilket tegn passer? 6 · 2 __ 15"
+     },
+     "alternativ": [
+      {
+       "nn": ">",
+       "nb": ">"
+      },
+      {
+       "nn": "=",
+       "nb": "="
+      },
+      {
+       "nn": "<",
+       "nb": "<"
+      }
+     ],
+     "fasit": 2,
+     "forklaring": {
+      "nn": "6 · 2 = 12, og 12 er mindre enn 15.",
+      "nb": "6 · 2 = 12, og 12 er mindre enn 15."
+     }
+    },
+    {
+     "id": "mat-3-1-5",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Eit rektangel er 5 ruter langt og 4 ruter breitt. Kor mange ruter er arealet?",
+      "nb": "Et rektangel er 5 ruter langt og 4 ruter bredt. Hvor mange ruter er arealet?"
+     },
+     "fasit": 20,
+     "eining": {
+      "nn": "ruter",
+      "nb": "ruter"
+     },
+     "forklaring": {
+      "nn": "5 · 4 = 20",
+      "nb": "5 · 4 = 20"
+     }
+    },
+    {
+     "id": "mat-3-1-6",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva reknestykke har same svar?",
+      "nb": "Hvilke regnestykker har samme svar?"
+     },
+     "par": [
+      [
+       {
+        "nn": "7 · 2",
+        "nb": "7 · 2"
+       },
+       {
+        "nn": "2 · 7",
+        "nb": "2 · 7"
+       }
+      ],
+      [
+       {
+        "nn": "3 · 6",
+        "nb": "3 · 6"
+       },
+       {
+        "nn": "9 · 2",
+        "nb": "9 · 2"
+       }
+      ],
+      [
+       {
+        "nn": "4 · 5",
+        "nb": "4 · 5"
+       },
+       {
+        "nn": "10 · 2",
+        "nb": "10 · 2"
+       }
+      ]
+     ],
+     "forklaring": {
+      "nn": "Svara er 14, 18 og 20.",
+      "nb": "Svarene er 14, 18 og 20."
+     }
+    },
+    {
+     "id": "mat-3-1-7",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Du har 52 kroner og kjøper noko til 27 kroner. Kor mykje har du att?",
+      "nb": "Du har 52 kroner og kjøper noe til 27 kroner. Hvor mye har du igjen?"
+     },
+     "fasit": 25,
+     "eining": {
+      "nn": "kroner",
+      "nb": "kroner"
+     },
+     "forklaring": {
+      "nn": "52 − 27 = 25",
+      "nb": "52 − 27 = 25"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nor-3-1",
+   "fag": "norsk",
+   "tittel": {
+    "nn": "Ordklassar og teikn",
+    "nb": "Ordklasser og tegn"
+   },
+   "kompetansemaal": {
+    "kode": "NOR01-08",
+    "etterTrinn": 4,
+    "tekst": "Bruke fagspråk om verb, substantiv og adjektiv, og bruke skiljeteikn"
+   },
+   "oppgaver": [
+    {
+     "id": "nor-3-1-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva ord er eit verb?",
+      "nb": "Hvilket ord er et verb?"
+     },
+     "alternativ": [
+      {
+       "nn": "hoppar",
+       "nb": "hopper"
+      },
+      {
+       "nn": "bord",
+       "nb": "bord"
+      },
+      {
+       "nn": "raud",
+       "nb": "rød"
+      }
+     ],
+     "fasit": 0,
+     "forklaring": {
+      "nn": "Verb fortel kva nokon gjer.",
+      "nb": "Verb forteller hva noen gjør."
+     }
+    },
+    {
+     "id": "nor-3-1-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva ord er eit substantiv?",
+      "nb": "Hvilket ord er et substantiv?"
+     },
+     "alternativ": [
+      {
+       "nn": "hest",
+       "nb": "hest"
+      },
+      {
+       "nn": "snill",
+       "nb": "snill"
+      },
+      {
+       "nn": "spring",
+       "nb": "løper"
+      }
+     ],
+     "fasit": 0,
+     "forklaring": {
+      "nn": "Substantiv er namn på ting, dyr, personar og stader.",
+      "nb": "Substantiv er navn på ting, dyr, personer og steder."
+     }
+    },
+    {
+     "id": "nor-3-1-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva ord er eit adjektiv?",
+      "nb": "Hvilket ord er et adjektiv?"
+     },
+     "alternativ": [
+      {
+       "nn": "syng",
+       "nb": "synger"
+      },
+      {
+       "nn": "rask",
+       "nb": "rask"
+      },
+      {
+       "nn": "skule",
+       "nb": "skole"
+      }
+     ],
+     "fasit": 1,
+     "forklaring": {
+      "nn": "Adjektiv skildrar korleis noko er.",
+      "nb": "Adjektiv beskriver hvordan noe er."
+     }
+    },
+    {
+     "id": "nor-3-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva setning har rette komma?",
+      "nb": "Hvilken setning har riktige komma?"
+     },
+     "alternativ": [
+      {
+       "nn": "Eg kjøpte eple pærer, og druer.",
+       "nb": "Jeg kjøpte epler pærer, og druer."
+      },
+      {
+       "nn": "Eg kjøpte, eple pærer og druer.",
+       "nb": "Jeg kjøpte, epler pærer og druer."
+      },
+      {
+       "nn": "Eg kjøpte eple, pærer og druer.",
+       "nb": "Jeg kjøpte epler, pærer og druer."
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "nor-3-1-5",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Bøy adjektivet.",
+      "nb": "Bøy adjektivet."
+     },
+     "element": [
+      {
+       "nn": "fin",
+       "nb": "fin"
+      },
+      {
+       "nn": "finare",
+       "nb": "finere"
+      },
+      {
+       "nn": "finast",
+       "nb": "finest"
+      }
+     ]
+    },
+    {
+     "id": "nor-3-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er ei meining, og ikkje eit faktum?",
+      "nb": "Hva er en mening, og ikke et faktum?"
+     },
+     "alternativ": [
+      {
+       "nn": "Oslo er ein by.",
+       "nb": "Oslo er en by."
+      },
+      {
+       "nn": "Eit år har tolv månader.",
+       "nb": "Et år har tolv måneder."
+      },
+      {
+       "nn": "Fotball er best.",
+       "nb": "Fotball er best."
+      }
+     ],
+     "fasit": 2
+    }
+   ]
+  },
+  {
+   "id": "eng-3-1",
+   "fag": "engelsk",
+   "tittel": {
+    "nn": "Kvardagen på engelsk",
+    "nb": "Hverdagen på engelsk"
+   },
+   "kompetansemaal": {
+    "kode": "ENG01-06",
+    "etterTrinn": 4,
+    "tekst": "Bruke vanlege småord og setningar, og snakke om kvardag og interesser"
+   },
+   "oppgaver": [
+    {
+     "id": "eng-3-1-1",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Finn rett dag.",
+      "nb": "Finn riktig dag."
+     },
+     "par": [
+      [
+       {
+        "nn": "Monday",
+        "nb": "Monday"
+       },
+       {
+        "nn": "måndag",
+        "nb": "mandag"
+       }
+      ],
+      [
+       {
+        "nn": "Wednesday",
+        "nb": "Wednesday"
+       },
+       {
+        "nn": "onsdag",
+        "nb": "onsdag"
+       }
+      ],
+      [
+       {
+        "nn": "Friday",
+        "nb": "Friday"
+       },
+       {
+        "nn": "fredag",
+        "nb": "fredag"
+       }
+      ],
+      [
+       {
+        "nn": "Sunday",
+        "nb": "Sunday"
+       },
+       {
+        "nn": "søndag",
+        "nb": "søndag"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "eng-3-1-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Fyll inn: I ___ a brother.",
+      "nb": "Fyll inn: I ___ a brother."
+     },
+     "alternativ": [
+      {
+       "nn": "am",
+       "nb": "am"
+      },
+      {
+       "nn": "has",
+       "nb": "has"
+      },
+      {
+       "nn": "have",
+       "nb": "have"
+      }
+     ],
+     "fasit": 2,
+     "forklaring": {
+      "nn": "I have, men he has.",
+      "nb": "I have, men he has."
+     }
+    },
+    {
+     "id": "eng-3-1-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva svarer du? Do you like pizza?",
+      "nb": "Hva svarer du? Do you like pizza?"
+     },
+     "alternativ": [
+      {
+       "nn": "Yes, it is.",
+       "nb": "Yes, it is."
+      },
+      {
+       "nn": "Yes, I am.",
+       "nb": "Yes, I am."
+      },
+      {
+       "nn": "Yes, I do.",
+       "nb": "Yes, I do."
+      }
+     ],
+     "fasit": 2,
+     "les": {
+      "tekst": "Do you like pizza?",
+      "sprak": "en"
+     }
+    },
+    {
+     "id": "eng-3-1-4",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Lag ei setning.",
+      "nb": "Lag en setning."
+     },
+     "element": [
+      {
+       "nn": "My",
+       "nb": "My"
+      },
+      {
+       "nn": "sister",
+       "nb": "sister"
+      },
+      {
+       "nn": "can",
+       "nb": "can"
+      },
+      {
+       "nn": "swim",
+       "nb": "swim"
+      }
+     ]
+    },
+    {
+     "id": "eng-3-1-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er fleirtal av «cat»?",
+      "nb": "Hva er flertall av «cat»?"
+     },
+     "alternativ": [
+      {
+       "nn": "cates",
+       "nb": "cates"
+      },
+      {
+       "nn": "cat",
+       "nb": "cat"
+      },
+      {
+       "nn": "cats",
+       "nb": "cats"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "eng-3-1-6",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Finn rett tyding.",
+      "nb": "Finn riktig betydning."
+     },
+     "par": [
+      [
+       {
+        "nn": "bread",
+        "nb": "bread"
+       },
+       {
+        "nn": "brød",
+        "nb": "brød"
+       }
+      ],
+      [
+       {
+        "nn": "milk",
+        "nb": "milk"
+       },
+       {
+        "nn": "mjølk",
+        "nb": "melk"
+       }
+      ],
+      [
+       {
+        "nn": "cheese",
+        "nb": "cheese"
+       },
+       {
+        "nn": "ost",
+        "nb": "ost"
+       }
+      ],
+      [
+       {
+        "nn": "apple",
+        "nb": "apple"
+       },
+       {
+        "nn": "eple",
+        "nb": "eple"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sam-3-1",
+   "fag": "samfunnsfag",
+   "tittel": {
+    "nn": "Kart, konfliktar og fellesskap",
+    "nb": "Kart, konflikter og fellesskap"
+   },
+   "kompetansemaal": {
+    "kode": "SAF01-05",
+    "etterTrinn": 4,
+    "tekst": "Landskap og kart, konfliktløysing, menneskerettar og offentlege institusjonar"
+   },
+   "oppgaver": [
+    {
+     "id": "sam-3-1-1",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva er hovudstaden?",
+      "nb": "Hva er hovedstaden?"
+     },
+     "par": [
+      [
+       {
+        "nn": "Noreg",
+        "nb": "Norge"
+       },
+       {
+        "nn": "Oslo",
+        "nb": "Oslo"
+       }
+      ],
+      [
+       {
+        "nn": "Sverige",
+        "nb": "Sverige"
+       },
+       {
+        "nn": "Stockholm",
+        "nb": "Stockholm"
+       }
+      ],
+      [
+       {
+        "nn": "Danmark",
+        "nb": "Danmark"
+       },
+       {
+        "nn": "København",
+        "nb": "København"
+       }
+      ],
+      [
+       {
+        "nn": "Finland",
+        "nb": "Finland"
+       },
+       {
+        "nn": "Helsingfors",
+        "nb": "Helsingfors"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "sam-3-1-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva veg er vanlegvis opp på eit kart?",
+      "nb": "Hvilken vei er vanligvis opp på et kart?"
+     },
+     "alternativ": [
+      {
+       "nn": "nord",
+       "nb": "nord"
+      },
+      {
+       "nn": "sør",
+       "nb": "sør"
+      },
+      {
+       "nn": "vest",
+       "nb": "vest"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "sam-3-1-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "To elevar kranglar om ein ball. Kva er ei god løysing?",
+      "nb": "To elever krangler om en ball. Hva er en god løsning?"
+     },
+     "alternativ": [
+      {
+       "nn": "Rope høgast",
+       "nb": "Rope høyest"
+      },
+      {
+       "nn": "Gøyme ballen",
+       "nb": "Gjemme ballen"
+      },
+      {
+       "nn": "Lytte og bli samde om å dele",
+       "nb": "Lytte og bli enige om å dele"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "sam-3-1-4",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kven gjer kva?",
+      "nb": "Hvem gjør hva?"
+     },
+     "par": [
+      [
+       {
+        "nn": "sjukehus",
+        "nb": "sykehus"
+       },
+       {
+        "nn": "hjelper sjuke",
+        "nb": "hjelper syke"
+       }
+      ],
+      [
+       {
+        "nn": "bibliotek",
+        "nb": "bibliotek"
+       },
+       {
+        "nn": "låner ut bøker",
+        "nb": "låner ut bøker"
+       }
+      ],
+      [
+       {
+        "nn": "brannstasjon",
+        "nb": "brannstasjon"
+       },
+       {
+        "nn": "sløkkjer brann",
+        "nb": "slukker brann"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "sam-3-1-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kvifor har vi barns rettar?",
+      "nb": "Hvorfor har vi barns rettigheter?"
+     },
+     "alternativ": [
+      {
+       "nn": "For at barn skal bestemme alt",
+       "nb": "For at barn skal bestemme alt"
+      },
+      {
+       "nn": "For at vaksne skal sleppe jobb",
+       "nb": "For at voksne skal slippe jobb"
+      },
+      {
+       "nn": "For at alle barn skal ha det trygt",
+       "nb": "For at alle barn skal ha det trygt"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "sam-3-1-6",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Kva kom først? Start med det eldste.",
+      "nb": "Hva kom først? Start med det eldste."
+     },
+     "element": [
+      {
+       "nn": "Steinøks",
+       "nb": "Steinøks"
+      },
+      {
+       "nn": "Vikingskip",
+       "nb": "Vikingskip"
+      },
+      {
+       "nn": "Dampmaskin",
+       "nb": "Dampmaskin"
+      },
+      {
+       "nn": "Mobiltelefon",
+       "nb": "Mobiltelefon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nat-3-1",
+   "fag": "naturfag",
+   "tittel": {
+    "nn": "Kropp, vatn og stoff",
+    "nb": "Kropp, vann og stoff"
+   },
+   "kompetansemaal": {
+    "kode": "NAT01-05",
+    "etterTrinn": 4,
+    "tekst": "Skjelett og musklar, vasskrinsløpet, tilpassing og blanding av stoff"
+   },
+   "oppgaver": [
+    {
+     "id": "nat-3-1-1",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Set vasskrinsløpet i rekkjefølgje. Start i havet.",
+      "nb": "Sett vannkretsløpet i rekkefølge. Start i havet."
+     },
+     "element": [
+      {
+       "nn": "Sola varmar havet",
+       "nb": "Sola varmer havet"
+      },
+      {
+       "nn": "Vatn fordampar",
+       "nb": "Vann fordamper"
+      },
+      {
+       "nn": "Det blir skyer",
+       "nb": "Det blir skyer"
+      },
+      {
+       "nn": "Det regnar",
+       "nb": "Det regner"
+      }
+     ]
+    },
+    {
+     "id": "nat-3-1-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva verner hjernen?",
+      "nb": "Hva beskytter hjernen?"
+     },
+     "alternativ": [
+      {
+       "nn": "ribbeina",
+       "nb": "ribbeina"
+      },
+      {
+       "nn": "kneet",
+       "nb": "kneet"
+      },
+      {
+       "nn": "skallen",
+       "nb": "skallen"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "nat-3-1-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva skjer når du rører salt i vatn?",
+      "nb": "Hva skjer når du rører salt i vann?"
+     },
+     "alternativ": [
+      {
+       "nn": "Vatnet forsvinn",
+       "nb": "Vannet forsvinner"
+      },
+      {
+       "nn": "Saltet blir til is",
+       "nb": "Saltet blir til is"
+      },
+      {
+       "nn": "Saltet løyser seg opp",
+       "nb": "Saltet løser seg opp"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "nat-3-1-4",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Korleis er dyret tilpassa?",
+      "nb": "Hvordan er dyret tilpasset?"
+     },
+     "par": [
+      [
+       {
+        "nn": "🦆 and",
+        "nb": "🦆 and"
+       },
+       {
+        "nn": "symjeføter",
+        "nb": "svømmeføtter"
+       }
+      ],
+      [
+       {
+        "nn": "🐪 kamel",
+        "nb": "🐪 kamel"
+       },
+       {
+        "nn": "tåler tørke",
+        "nb": "tåler tørke"
+       }
+      ],
+      [
+       {
+        "nn": "🦔 piggsvin",
+        "nb": "🦔 pinnsvin"
+       },
+       {
+        "nn": "piggar mot fiendar",
+        "nb": "pigger mot fiender"
+       }
+      ],
+      [
+       {
+        "nn": "🦅 ørn",
+        "nb": "🦅 ørn"
+       },
+       {
+        "nn": "skarpt syn",
+        "nb": "skarpt syn"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "nat-3-1-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva må plantar ha for å lage næring?",
+      "nb": "Hva må planter ha for å lage næring?"
+     },
+     "alternativ": [
+      {
+       "nn": "Kjøt og brød",
+       "nb": "Kjøtt og brød"
+      },
+      {
+       "nn": "Lys, vatn og luft",
+       "nb": "Lys, vann og luft"
+      },
+      {
+       "nn": "Mørke og sand",
+       "nb": "Mørke og sand"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "nat-3-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva gjer at beina kan bøye seg?",
+      "nb": "Hva gjør at beina kan bøye seg?"
+     },
+     "alternativ": [
+      {
+       "nn": "Tenner",
+       "nb": "Tenner"
+      },
+      {
+       "nn": "Hår og neglar",
+       "nb": "Hår og negler"
+      },
+      {
+       "nn": "Ledd og musklar",
+       "nb": "Ledd og muskler"
+      }
+     ],
+     "fasit": 2
+    }
+   ]
+  }
+ ]
+}

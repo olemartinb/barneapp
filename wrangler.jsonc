@@ -1,0 +1,6 @@
+{
+  // Statisk nettapp på Cloudflare Workers. Ingen byggjesteg og ingen database.
+  "name": "barneapp",
+  "compatibility_date": "2026-12-17",
+  "assets": { "directory": "./public" }
+}

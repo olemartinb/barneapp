@@ -1,0 +1,882 @@
+{
+ "trinn": 7,
+ "sett": [
+  {
+   "id": "mat-7-1",
+   "fag": "matematikk",
+   "tittel": {
+    "nn": "Negative tal, likningar og statistikk",
+    "nb": "Negative tall, likninger og statistikk"
+   },
+   "kompetansemaal": {
+    "kode": "MAT01-06",
+    "etterTrinn": 7,
+    "tekst": "Brøk, desimaltal og prosent, negative tal, reknerekkjefølgje, likningar, ulikskapar og sentralmål"
+   },
+   "oppgaver": [
+    {
+     "id": "mat-7-1-1",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Temperaturen er −4 grader og stig 10 grader. Kva blir han?",
+      "nb": "Temperaturen er −4 grader og stiger 10 grader. Hva blir den?"
+     },
+     "fasit": 6,
+     "eining": {
+      "nn": "grader",
+      "nb": "grader"
+     }
+    },
+    {
+     "id": "mat-7-1-2",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "3 + 4 · 5 = ?",
+      "nb": "3 + 4 · 5 = ?"
+     },
+     "fasit": 23,
+     "forklaring": {
+      "nn": "Gong først: 4 · 5 = 20, og 3 + 20 = 23.",
+      "nb": "Gang først: 4 · 5 = 20, og 3 + 20 = 23."
+     }
+    },
+    {
+     "id": "mat-7-1-3",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Løys likninga: 3x + 2 = 17. Kva er x?",
+      "nb": "Løs likningen: 3x + 2 = 17. Hva er x?"
+     },
+     "fasit": 5,
+     "forklaring": {
+      "nn": "3x = 15, så x = 5.",
+      "nb": "3x = 15, så x = 5."
+     }
+    },
+    {
+     "id": "mat-7-1-4",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Kva er medianen? 3, 9, 4, 12, 7",
+      "nb": "Hva er medianen? 3, 9, 4, 12, 7"
+     },
+     "fasit": 7,
+     "forklaring": {
+      "nn": "Sorter først: 3, 4, 7, 9, 12. Talet i midten er 7.",
+      "nb": "Sorter først: 3, 4, 7, 9, 12. Tallet i midten er 7."
+     }
+    },
+    {
+     "id": "mat-7-1-5",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Kva er gjennomsnittet av 6, 8 og 13?",
+      "nb": "Hva er gjennomsnittet av 6, 8 og 13?"
+     },
+     "fasit": 9,
+     "forklaring": {
+      "nn": "6 + 8 + 13 = 27, og 27 : 3 = 9.",
+      "nb": "6 + 8 + 13 = 27, og 27 : 3 = 9."
+     }
+    },
+    {
+     "id": "mat-7-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva tal passar i ulikskapen x + 3 > 8?",
+      "nb": "Hvilket tall passer i ulikheten x + 3 > 8?"
+     },
+     "alternativ": [
+      {
+       "nn": "5",
+       "nb": "5"
+      },
+      {
+       "nn": "6",
+       "nb": "6"
+      },
+      {
+       "nn": "4",
+       "nb": "4"
+      }
+     ],
+     "fasit": 1,
+     "forklaring": {
+      "nn": "6 + 3 = 9, og 9 er større enn 8. Med 5 blir det akkurat 8.",
+      "nb": "6 + 3 = 9, og 9 er større enn 8. Med 5 blir det akkurat 8."
+     }
+    },
+    {
+     "id": "mat-7-1-7",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Set tala i rekkjefølgje. Minst først.",
+      "nb": "Sett tallene i rekkefølge. Minst først."
+     },
+     "element": [
+      {
+       "nn": "−5",
+       "nb": "−5"
+      },
+      {
+       "nn": "−2",
+       "nb": "−2"
+      },
+      {
+       "nn": "0,3",
+       "nb": "0,3"
+      },
+      {
+       "nn": "2/5",
+       "nb": "2/5"
+      },
+      {
+       "nn": "50 %",
+       "nb": "50 %"
+      }
+     ],
+     "forklaring": {
+      "nn": "2/5 er 0,4 og 50 % er 0,5.",
+      "nb": "2/5 er 0,4 og 50 % er 0,5."
+     }
+    }
+   ]
+  },
+  {
+   "id": "nor-7-1",
+   "fag": "norsk",
+   "tittel": {
+    "nn": "Argument, språk og sidemål",
+    "nb": "Argument, språk og sidemål"
+   },
+   "kompetansemaal": {
+    "kode": "NOR01-08",
+    "etterTrinn": 7,
+    "tekst": "Argumentere, bruke fagspråk om tekst, prøve sidemål og kjenne samiske og nordiske språk"
+   },
+   "oppgaver": [
+    {
+     "id": "nor-7-1-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er eit argument for lengre friminutt?",
+      "nb": "Hva er et argument for lengre friminutt?"
+     },
+     "alternativ": [
+      {
+       "nn": "Rørsle gjer det lettare å konsentrere seg",
+       "nb": "Bevegelse gjør det lettere å konsentrere seg"
+      },
+      {
+       "nn": "Eg vil ha lengre friminutt",
+       "nb": "Jeg vil ha lengre friminutt"
+      },
+      {
+       "nn": "Friminutt er mellom timane",
+       "nb": "Friminutt er mellom timene"
+      }
+     ],
+     "fasit": 0,
+     "forklaring": {
+      "nn": "Eit argument grunngir ei meining. Dei andre er eit faktum og ei meining.",
+      "nb": "Et argument begrunner en mening. De andre er et faktum og en mening."
+     }
+    },
+    {
+     "id": "nor-7-1-2",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Set om frå bokmål til nynorsk.",
+      "nb": "Oversett fra bokmål til nynorsk."
+     },
+     "par": [
+      [
+       {
+        "nn": "forskjell",
+        "nb": "forskjell"
+       },
+       {
+        "nn": "skilnad",
+        "nb": "skilnad"
+       }
+      ],
+      [
+       {
+        "nn": "begynne",
+        "nb": "begynne"
+       },
+       {
+        "nn": "byrje",
+        "nb": "byrje"
+       }
+      ],
+      [
+       {
+        "nn": "kjærlighet",
+        "nb": "kjærlighet"
+       },
+       {
+        "nn": "kjærleik",
+        "nb": "kjærleik"
+       }
+      ],
+      [
+       {
+        "nn": "spørre",
+        "nb": "spørre"
+       },
+       {
+        "nn": "spørje",
+        "nb": "spørje"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "nor-7-1-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "«Livet er ei reise.» Kva verkemiddel er det?",
+      "nb": "«Livet er en reise.» Hvilket virkemiddel er det?"
+     },
+     "alternativ": [
+      {
+       "nn": "samanlikning",
+       "nb": "sammenligning"
+      },
+      {
+       "nn": "rim",
+       "nb": "rim"
+      },
+      {
+       "nn": "metafor",
+       "nb": "metafor"
+      }
+     ],
+     "fasit": 2,
+     "forklaring": {
+      "nn": "Ein metafor samanliknar utan ordet «som».",
+      "nb": "En metafor sammenligner uten ordet «som»."
+     }
+    },
+    {
+     "id": "nor-7-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er eit adverbial? «Vi reiste til Oslo i går.»",
+      "nb": "Hva er et adverbial? «Vi reiste til Oslo i går.»"
+     },
+     "alternativ": [
+      {
+       "nn": "i går",
+       "nb": "i går"
+      },
+      {
+       "nn": "Vi",
+       "nb": "Vi"
+      },
+      {
+       "nn": "reiste",
+       "nb": "reiste"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "nor-7-1-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva samisk språk har flest brukarar?",
+      "nb": "Hvilket samisk språk har flest brukere?"
+     },
+     "alternativ": [
+      {
+       "nn": "sørsamisk",
+       "nb": "sørsamisk"
+      },
+      {
+       "nn": "lulesamisk",
+       "nb": "lulesamisk"
+      },
+      {
+       "nn": "nordsamisk",
+       "nb": "nordsamisk"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "nor-7-1-6",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva er det på dansk?",
+      "nb": "Hva er det på dansk?"
+     },
+     "par": [
+      [
+       {
+        "nn": "femti",
+        "nb": "femti"
+       },
+       {
+        "nn": "halvtreds",
+        "nb": "halvtreds"
+       }
+      ],
+      [
+       {
+        "nn": "seksti",
+        "nb": "seksti"
+       },
+       {
+        "nn": "tres",
+        "nb": "tres"
+       }
+      ],
+      [
+       {
+        "nn": "nitti",
+        "nb": "nitti"
+       },
+       {
+        "nn": "halvfems",
+        "nb": "halvfems"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eng-7-1",
+   "fag": "engelsk",
+   "tittel": {
+    "nn": "Tekst og samanheng",
+    "nb": "Tekst og sammenheng"
+   },
+   "kompetansemaal": {
+    "kode": "ENG01-06",
+    "etterTrinn": 7,
+    "tekst": "Bruke verbtider, binde saman tekst, vurdere kjelder og kjenne den engelskspråklege verda"
+   },
+   "oppgaver": [
+    {
+     "id": "eng-7-1-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Fyll inn: I have ___ this film before.",
+      "nb": "Fyll inn: I have ___ this film before."
+     },
+     "alternativ": [
+      {
+       "nn": "saw",
+       "nb": "saw"
+      },
+      {
+       "nn": "seen",
+       "nb": "seen"
+      },
+      {
+       "nn": "see",
+       "nb": "see"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "eng-7-1-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Fyll inn: I stayed at home ___ I was ill.",
+      "nb": "Fyll inn: I stayed at home ___ I was ill."
+     },
+     "alternativ": [
+      {
+       "nn": "but",
+       "nb": "but"
+      },
+      {
+       "nn": "so",
+       "nb": "so"
+      },
+      {
+       "nn": "because",
+       "nb": "because"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "eng-7-1-3",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Finn ord som tyder det same.",
+      "nb": "Finn ord som betyr det samme."
+     },
+     "par": [
+      [
+       {
+        "nn": "begin",
+        "nb": "begin"
+       },
+       {
+        "nn": "start",
+        "nb": "start"
+       }
+      ],
+      [
+       {
+        "nn": "happy",
+        "nb": "happy"
+       },
+       {
+        "nn": "glad",
+        "nb": "glad"
+       }
+      ],
+      [
+       {
+        "nn": "quick",
+        "nb": "quick"
+       },
+       {
+        "nn": "fast",
+        "nb": "fast"
+       }
+      ],
+      [
+       {
+        "nn": "large",
+        "nb": "large"
+       },
+       {
+        "nn": "big",
+        "nb": "big"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "eng-7-1-4",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Set forteljinga i rekkjefølgje.",
+      "nb": "Sett fortellingen i rekkefølge."
+     },
+     "element": [
+      {
+       "nn": "First, we packed our bags.",
+       "nb": "First, we packed our bags."
+      },
+      {
+       "nn": "Then we took the train.",
+       "nb": "Then we took the train."
+      },
+      {
+       "nn": "After that, we found the hotel.",
+       "nb": "After that, we found the hotel."
+      },
+      {
+       "nn": "Finally, we went to sleep.",
+       "nb": "Finally, we went to sleep."
+      }
+     ]
+    },
+    {
+     "id": "eng-7-1-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er rett? «___ going to the cinema tonight.»",
+      "nb": "Hva er riktig? «___ going to the cinema tonight.»"
+     },
+     "alternativ": [
+      {
+       "nn": "There",
+       "nb": "There"
+      },
+      {
+       "nn": "They're",
+       "nb": "They're"
+      },
+      {
+       "nn": "Their",
+       "nb": "Their"
+      }
+     ],
+     "fasit": 1,
+     "forklaring": {
+      "nn": "They're er kortform av they are.",
+      "nb": "They're er kortform av they are."
+     }
+    },
+    {
+     "id": "eng-7-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Which source is best for facts about space?",
+      "nb": "Which source is best for facts about space?"
+     },
+     "alternativ": [
+      {
+       "nn": "A science fiction film",
+       "nb": "A science fiction film"
+      },
+      {
+       "nn": "An advert for toy rockets",
+       "nb": "An advert for toy rockets"
+      },
+      {
+       "nn": "NASA's website",
+       "nb": "NASA's website"
+      }
+     ],
+     "fasit": 2
+    }
+   ]
+  },
+  {
+   "id": "sam-7-1",
+   "fag": "samfunnsfag",
+   "tittel": {
+    "nn": "Samfunn, medium og rettar",
+    "nb": "Samfunn, medier og rettigheter"
+   },
+   "kompetansemaal": {
+    "kode": "SAF01-05",
+    "etterTrinn": 7,
+    "tekst": "Menneskerettar, styreformer, kjeldekritikk, næringar og global berekraft"
+   },
+   "oppgaver": [
+    {
+     "id": "sam-7-1-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva kjenneteiknar eit diktatur?",
+      "nb": "Hva kjennetegner et diktatur?"
+     },
+     "alternativ": [
+      {
+       "nn": "Alle har ytringsfridom",
+       "nb": "Alle har ytringsfrihet"
+      },
+      {
+       "nn": "Folket kan ikkje velje bort leiaren",
+       "nb": "Folket kan ikke velge bort lederen"
+      },
+      {
+       "nn": "Det er frie val",
+       "nb": "Det er frie valg"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "sam-7-1-2",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "I kva år vedtok FN menneskerettserklæringa?",
+      "nb": "I hvilket år vedtok FN menneskerettighetserklæringen?"
+     },
+     "fasit": 1948
+    },
+    {
+     "id": "sam-7-1-3",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva menneskerett er det?",
+      "nb": "Hvilken menneskerett er det?"
+     },
+     "par": [
+      [
+       {
+        "nn": "seie si meining",
+        "nb": "si sin mening"
+       },
+       {
+        "nn": "ytringsfridom",
+        "nb": "ytringsfrihet"
+       }
+      ],
+      [
+       {
+        "nn": "velje tru sjølv",
+        "nb": "velge tro selv"
+       },
+       {
+        "nn": "religionsfridom",
+        "nb": "religionsfrihet"
+       }
+      ],
+      [
+       {
+        "nn": "gå på skule",
+        "nb": "gå på skole"
+       },
+       {
+        "nn": "rett til utdanning",
+        "nb": "rett til utdanning"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "sam-7-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva var fornorskingspolitikken?",
+      "nb": "Hva var fornorskningspolitikken?"
+     },
+     "alternativ": [
+      {
+       "nn": "Samar og kvenar skulle gi opp språk og kultur",
+       "nb": "Samer og kvener skulle gi opp språk og kultur"
+      },
+      {
+       "nn": "Noreg skulle bli med i EU",
+       "nb": "Norge skulle bli med i EU"
+      },
+      {
+       "nn": "Alle skulle lære samisk",
+       "nb": "Alle skulle lære samisk"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "sam-7-1-5",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Set oppfinningane i rekkjefølgje. Eldst først.",
+      "nb": "Sett oppfinnelsene i rekkefølge. Eldst først."
+     },
+     "element": [
+      {
+       "nn": "boktrykkjarkunsten i Europa",
+       "nb": "boktrykkerkunsten i Europa"
+      },
+      {
+       "nn": "dampmaskina til James Watt",
+       "nb": "dampmaskinen til James Watt"
+      },
+      {
+       "nn": "lyspæra til Edison",
+       "nb": "lyspæra til Edison"
+      },
+      {
+       "nn": "verdsveven (www)",
+       "nb": "verdensveven (www)"
+      }
+     ]
+    },
+    {
+     "id": "sam-7-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "To aviser skriv ulikt om same sak. Kva er lurt?",
+      "nb": "To aviser skriver ulikt om samme sak. Hva er lurt?"
+     },
+     "alternativ": [
+      {
+       "nn": "Sjekke fleire kjelder",
+       "nb": "Sjekke flere kilder"
+      },
+      {
+       "nn": "Tru på den kortaste",
+       "nb": "Tro på den korteste"
+      },
+      {
+       "nn": "Tru på den første",
+       "nb": "Tro på den første"
+      }
+     ],
+     "fasit": 0
+    }
+   ]
+  },
+  {
+   "id": "nat-7-1",
+   "fag": "naturfag",
+   "tittel": {
+    "nn": "Kropp, årstider og reaksjonar",
+    "nb": "Kropp, årstider og reaksjoner"
+   },
+   "kompetansemaal": {
+    "kode": "NAT01-05",
+    "etterTrinn": 7,
+    "tekst": "Kjemiske reaksjonar, variablar i forsøk, årstider og månefasar, biologisk mangfald og pubertet"
+   },
+   "oppgaver": [
+    {
+     "id": "nat-7-1-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er ein kjemisk reaksjon?",
+      "nb": "Hva er en kjemisk reaksjon?"
+     },
+     "alternativ": [
+      {
+       "nn": "Sukker blir knust",
+       "nb": "Sukker blir knust"
+      },
+      {
+       "nn": "Is smeltar",
+       "nb": "Is smelter"
+      },
+      {
+       "nn": "Jern rustar",
+       "nb": "Jern ruster"
+      }
+     ],
+     "fasit": 2,
+     "forklaring": {
+      "nn": "Rust er eit nytt stoff. Smelta is er framleis vatn.",
+      "nb": "Rust er et nytt stoff. Smeltet is er fortsatt vann."
+     }
+    },
+    {
+     "id": "nat-7-1-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kvifor har vi årstider?",
+      "nb": "Hvorfor har vi årstider?"
+     },
+     "alternativ": [
+      {
+       "nn": "Jorda er nærast Sola om sommaren",
+       "nb": "Jorda er nærmest Sola om sommeren"
+      },
+      {
+       "nn": "Jordaksen står på skrå",
+       "nb": "Jordaksen står på skrå"
+      },
+      {
+       "nn": "Sola blir kaldare om vinteren",
+       "nb": "Sola blir kaldere om vinteren"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "nat-7-1-3",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Set månefasane i rekkjefølgje.",
+      "nb": "Sett månefasene i rekkefølge."
+     },
+     "element": [
+      {
+       "nn": "🌑 nymåne",
+       "nb": "🌑 nymåne"
+      },
+      {
+       "nn": "🌓 veksande halvmåne",
+       "nb": "🌓 voksende halvmåne"
+      },
+      {
+       "nn": "🌕 fullmåne",
+       "nb": "🌕 fullmåne"
+      },
+      {
+       "nn": "🌗 minkande halvmåne",
+       "nb": "🌗 minkende halvmåne"
+      }
+     ]
+    },
+    {
+     "id": "nat-7-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Du testar om lys påverkar vekst. Kva skal vere ulikt?",
+      "nb": "Du tester om lys påvirker vekst. Hva skal være ulikt?"
+     },
+     "alternativ": [
+      {
+       "nn": "Berre planteslaget",
+       "nb": "Bare planteslaget"
+      },
+      {
+       "nn": "Lys, vatn og jord",
+       "nb": "Lys, vann og jord"
+      },
+      {
+       "nn": "Berre mengda lys",
+       "nb": "Bare mengden lys"
+      }
+     ],
+     "fasit": 2,
+     "forklaring": {
+      "nn": "Endrar du éin ting om gongen, veit du kva som verka.",
+      "nb": "Endrer du én ting om gangen, vet du hva som virket."
+     }
+    },
+    {
+     "id": "nat-7-1-5",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva organsystem er det?",
+      "nb": "Hvilket organsystem er det?"
+     },
+     "par": [
+      [
+       {
+        "nn": "hjarte og blodårer",
+        "nb": "hjerte og blodårer"
+       },
+       {
+        "nn": "blodomløpet",
+        "nb": "blodomløpet"
+       }
+      ],
+      [
+       {
+        "nn": "mage og tarmar",
+        "nb": "mage og tarmer"
+       },
+       {
+        "nn": "fordøyinga",
+        "nb": "fordøyelsen"
+       }
+      ],
+      [
+       {
+        "nn": "hjerne og nervar",
+        "nb": "hjerne og nerver"
+       },
+       {
+        "nn": "nervesystemet",
+        "nb": "nervesystemet"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "nat-7-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva set i gang puberteten?",
+      "nb": "Hva setter i gang puberteten?"
+     },
+     "alternativ": [
+      {
+       "nn": "hormon",
+       "nb": "hormoner"
+      },
+      {
+       "nn": "vitamin",
+       "nb": "vitaminer"
+      },
+      {
+       "nn": "bakteriar",
+       "nb": "bakterier"
+      }
+     ],
+     "fasit": 0,
+     "forklaring": {
+      "nn": "Når han startar, varierer mykje. Det er normalt.",
+      "nb": "Når den starter, varierer mye. Det er normalt."
+     }
+    }
+   ]
+  }
+ ]
+}

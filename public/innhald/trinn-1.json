@@ -1,0 +1,905 @@
+{
+ "trinn": 1,
+ "sett": [
+  {
+   "id": "mat-1-1",
+   "fag": "matematikk",
+   "tittel": {
+    "nn": "Mønster, former og storleik",
+    "nb": "Mønster, former og størrelse"
+   },
+   "kompetansemaal": {
+    "kode": "MAT01-06",
+    "etterTrinn": 2,
+    "tekst": "Ordne og samanlikne tal, kjenne att mønster og sortere geometriske figurar"
+   },
+   "oppgaver": [
+    {
+     "id": "mat-1-1-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva tal er størst?",
+      "nb": "Hvilket tall er størst?"
+     },
+     "alternativ": [
+      {
+       "nn": "4",
+       "nb": "4"
+      },
+      {
+       "nn": "9",
+       "nb": "9"
+      },
+      {
+       "nn": "7",
+       "nb": "7"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "mat-1-1-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva kjem så? 🔴🔵🔴🔵🔴",
+      "nb": "Hva kommer så? 🔴🔵🔴🔵🔴"
+     },
+     "alternativ": [
+      {
+       "nn": "🔴",
+       "nb": "🔴"
+      },
+      {
+       "nn": "🟡",
+       "nb": "🟡"
+      },
+      {
+       "nn": "🔵",
+       "nb": "🔵"
+      }
+     ],
+     "fasit": 2,
+     "forklaring": {
+      "nn": "Raud og blå byter på tur.",
+      "nb": "Rød og blå bytter på tur."
+     }
+    },
+    {
+     "id": "mat-1-1-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva figur har tre hjørne?",
+      "nb": "Hvilken figur har tre hjørner?"
+     },
+     "alternativ": [
+      {
+       "nn": "🟦",
+       "nb": "🟦"
+      },
+      {
+       "nn": "🔵",
+       "nb": "🔵"
+      },
+      {
+       "nn": "🔺",
+       "nb": "🔺"
+      }
+     ],
+     "fasit": 2,
+     "forklaring": {
+      "nn": "Ein trekant har tre hjørne.",
+      "nb": "En trekant har tre hjørner."
+     }
+    },
+    {
+     "id": "mat-1-1-4",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Set tala i rekkjefølgje. Minst først.",
+      "nb": "Sett tallene i rekkefølge. Minst først."
+     },
+     "element": [
+      {
+       "nn": "2",
+       "nb": "2"
+      },
+      {
+       "nn": "5",
+       "nb": "5"
+      },
+      {
+       "nn": "8",
+       "nb": "8"
+      },
+      {
+       "nn": "10",
+       "nb": "10"
+      }
+     ]
+    },
+    {
+     "id": "mat-1-1-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er lengst i verkelegheita?",
+      "nb": "Hva er lengst i virkeligheten?"
+     },
+     "alternativ": [
+      {
+       "nn": "✏️ blyant",
+       "nb": "✏️ blyant"
+      },
+      {
+       "nn": "👟 sko",
+       "nb": "👟 sko"
+      },
+      {
+       "nn": "🚌 buss",
+       "nb": "🚌 buss"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "mat-1-1-6",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva høyrer saman?",
+      "nb": "Hva hører sammen?"
+     },
+     "par": [
+      [
+       {
+        "nn": "2",
+        "nb": "2"
+       },
+       {
+        "nn": "🍎🍎",
+        "nb": "🍎🍎"
+       }
+      ],
+      [
+       {
+        "nn": "3",
+        "nb": "3"
+       },
+       {
+        "nn": "🍎🍎🍎",
+        "nb": "🍎🍎🍎"
+       }
+      ],
+      [
+       {
+        "nn": "5",
+        "nb": "5"
+       },
+       {
+        "nn": "🍎🍎🍎🍎🍎",
+        "nb": "🍎🍎🍎🍎🍎"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nor-1-1",
+   "fag": "norsk",
+   "tittel": {
+    "nn": "Rim og ord",
+    "nb": "Rim og ord"
+   },
+   "kompetansemaal": {
+    "kode": "NOR01-08",
+    "etterTrinn": 2,
+    "tekst": "Leike med rim, rytme, språklydar og stavingar"
+   },
+   "oppgaver": [
+    {
+     "id": "nor-1-1-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva rimar på hus? 🏠",
+      "nb": "Hva rimer på hus? 🏠"
+     },
+     "alternativ": [
+      {
+       "nn": "🚗 bil",
+       "nb": "🚗 bil"
+      },
+      {
+       "nn": "🐱 katt",
+       "nb": "🐱 katt"
+      },
+      {
+       "nn": "🐭 mus",
+       "nb": "🐭 mus"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "nor-1-1-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva rimar på sol? ☀️",
+      "nb": "Hva rimer på sol? ☀️"
+     },
+     "alternativ": [
+      {
+       "nn": "🪑 stol",
+       "nb": "🪑 stol"
+      },
+      {
+       "nn": "🐟 fisk",
+       "nb": "🐟 fisk"
+      },
+      {
+       "nn": "🌙 måne",
+       "nb": "🌙 måne"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "nor-1-1-3",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Finn orda som rimar.",
+      "nb": "Finn ordene som rimer."
+     },
+     "par": [
+      [
+       {
+        "nn": "🐱 katt",
+        "nb": "🐱 katt"
+       },
+       {
+        "nn": "🎩 hatt",
+        "nb": "🎩 hatt"
+       }
+      ],
+      [
+       {
+        "nn": "🚗 bil",
+        "nb": "🚗 bil"
+       },
+       {
+        "nn": "🏹 pil",
+        "nb": "🏹 pil"
+       }
+      ],
+      [
+       {
+        "nn": "🚤 båt",
+        "nb": "🚤 båt"
+       },
+       {
+        "nn": "😢 gråt",
+        "nb": "😢 gråt"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "nor-1-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Klapp ordet ba-nan. Kor mange klapp? 🍌",
+      "nb": "Klapp ordet ba-nan. Hvor mange klapp? 🍌"
+     },
+     "alternativ": [
+      {
+       "nn": "3",
+       "nb": "3"
+      },
+      {
+       "nn": "1",
+       "nb": "1"
+      },
+      {
+       "nn": "2",
+       "nb": "2"
+      }
+     ],
+     "fasit": 2,
+     "forklaring": {
+      "nn": "Ba-nan har to stavingar.",
+      "nb": "Ba-nan har to stavelser."
+     }
+    },
+    {
+     "id": "nor-1-1-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er det motsette av stor?",
+      "nb": "Hva er det motsatte av stor?"
+     },
+     "alternativ": [
+      {
+       "nn": "glad",
+       "nb": "glad"
+      },
+      {
+       "nn": "liten",
+       "nb": "liten"
+      },
+      {
+       "nn": "høg",
+       "nb": "høy"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "nor-1-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva teikn set vi til slutt i eit spørsmål?",
+      "nb": "Hvilket tegn setter vi til slutt i et spørsmål?"
+     },
+     "alternativ": [
+      {
+       "nn": "?",
+       "nb": "?"
+      },
+      {
+       "nn": ".",
+       "nb": "."
+      },
+      {
+       "nn": "!",
+       "nb": "!"
+      }
+     ],
+     "fasit": 0
+    }
+   ]
+  },
+  {
+   "id": "eng-1-1",
+   "fag": "engelsk",
+   "tittel": {
+    "nn": "Dyr og fargar",
+    "nb": "Dyr og farger"
+   },
+   "kompetansemaal": {
+    "kode": "ENG01-06",
+    "etterTrinn": 2,
+    "tekst": "Lytte til, kjenne att og bruke vanlege engelske ord"
+   },
+   "oppgaver": [
+    {
+     "id": "eng-1-1-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er ein «cat»?",
+      "nb": "Hva er en «cat»?"
+     },
+     "alternativ": [
+      {
+       "nn": "🐱",
+       "nb": "🐱"
+      },
+      {
+       "nn": "🐶",
+       "nb": "🐶"
+      },
+      {
+       "nn": "🐟",
+       "nb": "🐟"
+      }
+     ],
+     "fasit": 0,
+     "les": {
+      "tekst": "cat",
+      "sprak": "en"
+     }
+    },
+    {
+     "id": "eng-1-1-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er ein «dog»?",
+      "nb": "Hva er en «dog»?"
+     },
+     "alternativ": [
+      {
+       "nn": "🐶",
+       "nb": "🐶"
+      },
+      {
+       "nn": "🐴",
+       "nb": "🐴"
+      },
+      {
+       "nn": "🐰",
+       "nb": "🐰"
+      }
+     ],
+     "fasit": 0,
+     "les": {
+      "tekst": "dog",
+      "sprak": "en"
+     }
+    },
+    {
+     "id": "eng-1-1-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva farge er «red»?",
+      "nb": "Hvilken farge er «red»?"
+     },
+     "alternativ": [
+      {
+       "nn": "🔴",
+       "nb": "🔴"
+      },
+      {
+       "nn": "🔵",
+       "nb": "🔵"
+      },
+      {
+       "nn": "🟢",
+       "nb": "🟢"
+      }
+     ],
+     "fasit": 0,
+     "les": {
+      "tekst": "red",
+      "sprak": "en"
+     }
+    },
+    {
+     "id": "eng-1-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er «sun»?",
+      "nb": "Hva er «sun»?"
+     },
+     "alternativ": [
+      {
+       "nn": "⭐",
+       "nb": "⭐"
+      },
+      {
+       "nn": "🌧️",
+       "nb": "🌧️"
+      },
+      {
+       "nn": "☀️",
+       "nb": "☀️"
+      }
+     ],
+     "fasit": 2,
+     "les": {
+      "tekst": "sun",
+      "sprak": "en"
+     }
+    },
+    {
+     "id": "eng-1-1-5",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva høyrer saman?",
+      "nb": "Hva hører sammen?"
+     },
+     "par": [
+      [
+       {
+        "nn": "blue",
+        "nb": "blue"
+       },
+       {
+        "nn": "🔵",
+        "nb": "🔵"
+       }
+      ],
+      [
+       {
+        "nn": "green",
+        "nb": "green"
+       },
+       {
+        "nn": "🟢",
+        "nb": "🟢"
+       }
+      ],
+      [
+       {
+        "nn": "yellow",
+        "nb": "yellow"
+       },
+       {
+        "nn": "🟡",
+        "nb": "🟡"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "eng-1-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva seier du når du møter nokon?",
+      "nb": "Hva sier du når du møter noen?"
+     },
+     "alternativ": [
+      {
+       "nn": "Thank you!",
+       "nb": "Thank you!"
+      },
+      {
+       "nn": "Hello!",
+       "nb": "Hello!"
+      },
+      {
+       "nn": "Goodbye!",
+       "nb": "Goodbye!"
+      }
+     ],
+     "fasit": 1,
+     "forklaring": {
+      "nn": "Hello tyder hei.",
+      "nb": "Hello betyr hei."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sam-1-1",
+   "fag": "samfunnsfag",
+   "tittel": {
+    "nn": "Vennskap og kjensler",
+    "nb": "Vennskap og følelser"
+   },
+   "kompetansemaal": {
+    "kode": "SAF01-05",
+    "etterTrinn": 2,
+    "tekst": "Samtale om vennskap, kjensler, familie og reglar i fellesskapet"
+   },
+   "oppgaver": [
+    {
+     "id": "sam-1-1-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kven er glad?",
+      "nb": "Hvem er glad?"
+     },
+     "alternativ": [
+      {
+       "nn": "😀",
+       "nb": "😀"
+      },
+      {
+       "nn": "😢",
+       "nb": "😢"
+      },
+      {
+       "nn": "😡",
+       "nb": "😡"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "sam-1-1-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Ein ven er lei seg. Kva kan du gjere?",
+      "nb": "En venn er lei seg. Hva kan du gjøre?"
+     },
+     "alternativ": [
+      {
+       "nn": "Le av venen",
+       "nb": "Le av vennen"
+      },
+      {
+       "nn": "Spørje korleis det går",
+       "nb": "Spørre hvordan det går"
+      },
+      {
+       "nn": "Ta leika hans",
+       "nb": "Ta leken hans"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "sam-1-1-3",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva kjensle er det?",
+      "nb": "Hvilken følelse er det?"
+     },
+     "par": [
+      [
+       {
+        "nn": "😢",
+        "nb": "😢"
+       },
+       {
+        "nn": "trist",
+        "nb": "trist"
+       }
+      ],
+      [
+       {
+        "nn": "😡",
+        "nb": "😡"
+       },
+       {
+        "nn": "sint",
+        "nb": "sint"
+       }
+      ],
+      [
+       {
+        "nn": "😨",
+        "nb": "😨"
+       },
+       {
+        "nn": "redd",
+        "nb": "redd"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "sam-1-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva familie er ein rett familie?",
+      "nb": "Hvilken familie er en riktig familie?"
+     },
+     "alternativ": [
+      {
+       "nn": "Mor og barn",
+       "nb": "Mor og barn"
+      },
+      {
+       "nn": "Alle desse",
+       "nb": "Alle disse"
+      },
+      {
+       "nn": "To fedrar og barn",
+       "nb": "To fedre og barn"
+      }
+     ],
+     "fasit": 1,
+     "forklaring": {
+      "nn": "Familiar kan sjå ulike ut.",
+      "nb": "Familier kan se ulike ut."
+     }
+    },
+    {
+     "id": "sam-1-1-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Venen din vil ikkje ha klem. Kva gjer du?",
+      "nb": "Vennen din vil ikke ha klem. Hva gjør du?"
+     },
+     "alternativ": [
+      {
+       "nn": "Eg blir sint",
+       "nb": "Jeg blir sint"
+      },
+      {
+       "nn": "Eg klemmer likevel",
+       "nb": "Jeg klemmer likevel"
+      },
+      {
+       "nn": "Eg lèt vere",
+       "nb": "Jeg lar være"
+      }
+     ],
+     "fasit": 2,
+     "forklaring": {
+      "nn": "Alle bestemmer over sin eigen kropp.",
+      "nb": "Alle bestemmer over sin egen kropp."
+     }
+    },
+    {
+     "id": "sam-1-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Når har Noreg nasjonaldag? 🇳🇴",
+      "nb": "Når har Norge nasjonaldag? 🇳🇴"
+     },
+     "alternativ": [
+      {
+       "nn": "24. desember",
+       "nb": "24. desember"
+      },
+      {
+       "nn": "17. mai",
+       "nb": "17. mai"
+      },
+      {
+       "nn": "1. januar",
+       "nb": "1. januar"
+      }
+     ],
+     "fasit": 1
+    }
+   ]
+  },
+  {
+   "id": "nat-1-1",
+   "fag": "naturfag",
+   "tittel": {
+    "nn": "Årstider og sansar",
+    "nb": "Årstider og sanser"
+   },
+   "kompetansemaal": {
+    "kode": "NAT01-05",
+    "etterTrinn": 2,
+    "tekst": "Utforske årstidene, sansane og korleis vi held oss friske"
+   },
+   "oppgaver": [
+    {
+     "id": "nat-1-1-1",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Set årstidene i rekkjefølgje. Start med vinter.",
+      "nb": "Sett årstidene i rekkefølge. Start med vinter."
+     },
+     "element": [
+      {
+       "nn": "❄️ vinter",
+       "nb": "❄️ vinter"
+      },
+      {
+       "nn": "🌱 vår",
+       "nb": "🌱 vår"
+      },
+      {
+       "nn": "☀️ sommar",
+       "nb": "☀️ sommer"
+      },
+      {
+       "nn": "🍂 haust",
+       "nb": "🍂 høst"
+      }
+     ]
+    },
+    {
+     "id": "nat-1-1-2",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva brukar vi til kva?",
+      "nb": "Hva bruker vi til hva?"
+     },
+     "par": [
+      [
+       {
+        "nn": "👁️",
+        "nb": "👁️"
+       },
+       {
+        "nn": "sjå",
+        "nb": "se"
+       }
+      ],
+      [
+       {
+        "nn": "👂",
+        "nb": "👂"
+       },
+       {
+        "nn": "høyre",
+        "nb": "høre"
+       }
+      ],
+      [
+       {
+        "nn": "👃",
+        "nb": "👃"
+       },
+       {
+        "nn": "lukte",
+        "nb": "lukte"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "nat-1-1-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Når fell blada av bjørka?",
+      "nb": "Når faller bladene av bjørka?"
+     },
+     "alternativ": [
+      {
+       "nn": "🍂 haust",
+       "nb": "🍂 høst"
+      },
+      {
+       "nn": "☀️ sommar",
+       "nb": "☀️ sommer"
+      },
+      {
+       "nn": "🌱 vår",
+       "nb": "🌱 vår"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "nat-1-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva må du gjere før du et?",
+      "nb": "Hva må du gjøre før du spiser?"
+     },
+     "alternativ": [
+      {
+       "nn": "⚽ Spele fotball",
+       "nb": "⚽ Spille fotball"
+      },
+      {
+       "nn": "🛌 Sove",
+       "nb": "🛌 Sove"
+      },
+      {
+       "nn": "🧼 Vaske hendene",
+       "nb": "🧼 Vaske hendene"
+      }
+     ],
+     "fasit": 2,
+     "forklaring": {
+      "nn": "Såpe og vatn tek bort smitte.",
+      "nb": "Såpe og vann tar bort smitte."
+     }
+    },
+    {
+     "id": "nat-1-1-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva dyr kan flyge?",
+      "nb": "Hvilket dyr kan fly?"
+     },
+     "alternativ": [
+      {
+       "nn": "🐟 fisk",
+       "nb": "🐟 fisk"
+      },
+      {
+       "nn": "🐦 fugl",
+       "nb": "🐦 fugl"
+      },
+      {
+       "nn": "🐄 ku",
+       "nb": "🐄 ku"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "nat-1-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er mjukast?",
+      "nb": "Hva er mykest?"
+     },
+     "alternativ": [
+      {
+       "nn": "🪨 stein",
+       "nb": "🪨 stein"
+      },
+      {
+       "nn": "🔨 hammar",
+       "nb": "🔨 hammer"
+      },
+      {
+       "nn": "☁️ bomull",
+       "nb": "☁️ bomull"
+      }
+     ],
+     "fasit": 2
+    }
+   ]
+  }
+ ]
+}

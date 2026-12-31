@@ -1,0 +1,949 @@
+{
+ "trinn": 4,
+ "sett": [
+  {
+   "id": "mat-4-1",
+   "fag": "matematikk",
+   "tittel": {
+    "nn": "Deling, former og volum",
+    "nb": "Deling, former og volum"
+   },
+   "kompetansemaal": {
+    "kode": "MAT01-06",
+    "etterTrinn": 4,
+    "tekst": "Divisjon, samanhengen mellom dei fire rekneartane, overslag, figurar, volum og algoritmar"
+   },
+   "oppgaver": [
+    {
+     "id": "mat-4-1-1",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "24 : 6 = ?",
+      "nb": "24 : 6 = ?"
+     },
+     "fasit": 4,
+     "forklaring": {
+      "nn": "6 · 4 = 24",
+      "nb": "6 · 4 = 24"
+     }
+    },
+    {
+     "id": "mat-4-1-2",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "20 bollar skal delast likt på 5 barn. Kor mange får kvar?",
+      "nb": "20 boller skal deles likt på 5 barn. Hvor mange får hver?"
+     },
+     "fasit": 4,
+     "eining": {
+      "nn": "bollar",
+      "nb": "boller"
+     }
+    },
+    {
+     "id": "mat-4-1-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva gongestykke høyrer til 35 : 7 = 5?",
+      "nb": "Hvilket gangestykke hører til 35 : 7 = 5?"
+     },
+     "alternativ": [
+      {
+       "nn": "7 · 5 = 35",
+       "nb": "7 · 5 = 35"
+      },
+      {
+       "nn": "35 · 7 = 5",
+       "nb": "35 · 7 = 5"
+      },
+      {
+       "nn": "7 + 5 = 12",
+       "nb": "7 + 5 = 12"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "mat-4-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Omtrent kor mykje er 298 + 405?",
+      "nb": "Omtrent hvor mye er 298 + 405?"
+     },
+     "alternativ": [
+      {
+       "nn": "700",
+       "nb": "700"
+      },
+      {
+       "nn": "600",
+       "nb": "600"
+      },
+      {
+       "nn": "900",
+       "nb": "900"
+      }
+     ],
+     "fasit": 0,
+     "forklaring": {
+      "nn": "300 + 400 = 700",
+      "nb": "300 + 400 = 700"
+     }
+    },
+    {
+     "id": "mat-4-1-5",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Kor mange hjørne har ein terning?",
+      "nb": "Hvor mange hjørner har en terning?"
+     },
+     "fasit": 8,
+     "eining": {
+      "nn": "hjørne",
+      "nb": "hjørner"
+     }
+    },
+    {
+     "id": "mat-4-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva rommar omtrent éin liter?",
+      "nb": "Hva rommer omtrent én liter?"
+     },
+     "alternativ": [
+      {
+       "nn": "eit badekar",
+       "nb": "et badekar"
+      },
+      {
+       "nn": "ein mjølkekartong",
+       "nb": "en melkekartong"
+      },
+      {
+       "nn": "ei teskei",
+       "nb": "en teskje"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "mat-4-1-7",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Start på 3. Gjer dette fire gonger: legg til 5. Kva får du?",
+      "nb": "Start på 3. Gjør dette fire ganger: legg til 5. Hva får du?"
+     },
+     "fasit": 23,
+     "forklaring": {
+      "nn": "3 + 5 + 5 + 5 + 5 = 23. Ei slik gjentaking kallar vi ei løkke.",
+      "nb": "3 + 5 + 5 + 5 + 5 = 23. En slik gjentakelse kaller vi en løkke."
+     }
+    }
+   ]
+  },
+  {
+   "id": "nor-4-1",
+   "fag": "norsk",
+   "tittel": {
+    "nn": "Bøying og sidemål",
+    "nb": "Bøying og sidemål"
+   },
+   "kompetansemaal": {
+    "kode": "NOR01-08",
+    "etterTrinn": 4,
+    "tekst": "Bøye verb, substantiv og adjektiv, skilje fakta og meiningar, og samanlikne bokmål og nynorsk"
+   },
+   "oppgaver": [
+    {
+     "id": "nor-4-1-1",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Finn same ord på nynorsk og bokmål.",
+      "nb": "Finn samme ord på nynorsk og bokmål."
+     },
+     "par": [
+      [
+       {
+        "nn": "eg",
+        "nb": "eg"
+       },
+       {
+        "nn": "jeg",
+        "nb": "jeg"
+       }
+      ],
+      [
+       {
+        "nn": "ikkje",
+        "nb": "ikkje"
+       },
+       {
+        "nn": "ikke",
+        "nb": "ikke"
+       }
+      ],
+      [
+       {
+        "nn": "korleis",
+        "nb": "korleis"
+       },
+       {
+        "nn": "hvordan",
+        "nb": "hvordan"
+       }
+      ],
+      [
+       {
+        "nn": "kven",
+        "nb": "kven"
+       },
+       {
+        "nn": "hvem",
+        "nb": "hvem"
+       }
+      ],
+      [
+       {
+        "nn": "noko",
+        "nb": "noko"
+       },
+       {
+        "nn": "noe",
+        "nb": "noe"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "nor-4-1-2",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Bøy verbet: å skrive. Nåtid, fortid, presens perfektum.",
+      "nb": "Bøy verbet: å skrive. Nåtid, fortid, presens perfektum."
+     },
+     "element": [
+      {
+       "nn": "skriv",
+       "nb": "skriver"
+      },
+      {
+       "nn": "skreiv",
+       "nb": "skrev"
+      },
+      {
+       "nn": "har skrive",
+       "nb": "har skrevet"
+      }
+     ]
+    },
+    {
+     "id": "nor-4-1-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er rett fleirtal? Ein hest, fleire …",
+      "nb": "Hva er riktig flertall? En hest, flere …"
+     },
+     "alternativ": [
+      {
+       "nn": "hestar",
+       "nb": "hestar"
+      },
+      {
+       "nn": "hesta",
+       "nb": "hesta"
+      },
+      {
+       "nn": "hester",
+       "nb": "hester"
+      }
+     ],
+     "fasit": 0,
+     "maal": "nn"
+    },
+    {
+     "id": "nor-4-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er rett fleirtal? Ein hest, fleire …",
+      "nb": "Hva er riktig flertall? En hest, flere …"
+     },
+     "alternativ": [
+      {
+       "nn": "hester",
+       "nb": "hester"
+      },
+      {
+       "nn": "hesta",
+       "nb": "hesta"
+      },
+      {
+       "nn": "hestar",
+       "nb": "hestar"
+      }
+     ],
+     "fasit": 0,
+     "maal": "nb"
+    },
+    {
+     "id": "nor-4-1-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er subjektet? «Hunden et kjøt.»",
+      "nb": "Hva er subjektet? «Hunden spiser kjøtt.»"
+     },
+     "alternativ": [
+      {
+       "nn": "et",
+       "nb": "spiser"
+      },
+      {
+       "nn": "kjøt",
+       "nb": "kjøtt"
+      },
+      {
+       "nn": "Hunden",
+       "nb": "Hunden"
+      }
+     ],
+     "fasit": 2,
+     "forklaring": {
+      "nn": "Spør: Kven er det som et?",
+      "nb": "Spør: Hvem er det som spiser?"
+     }
+    },
+    {
+     "id": "nor-4-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva setning er eit faktum?",
+      "nb": "Hvilken setning er et faktum?"
+     },
+     "alternativ": [
+      {
+       "nn": "Alle bør gå på ski.",
+       "nb": "Alle bør gå på ski."
+      },
+      {
+       "nn": "Vinteren er finast.",
+       "nb": "Vinteren er finest."
+      },
+      {
+       "nn": "Vatn frys ved 0 grader.",
+       "nb": "Vann fryser ved 0 grader."
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "nor-4-1-7",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Set delane av eit eventyr i rekkjefølgje.",
+      "nb": "Sett delene av et eventyr i rekkefølge."
+     },
+     "element": [
+      {
+       "nn": "Det var ein gong …",
+       "nb": "Det var en gang …"
+      },
+      {
+       "nn": "Helten møter eit problem",
+       "nb": "Helten møter et problem"
+      },
+      {
+       "nn": "Helten klarer oppgåva",
+       "nb": "Helten klarer oppgaven"
+      },
+      {
+       "nn": "Snipp, snapp, snute",
+       "nb": "Snipp, snapp, snute"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eng-4-1",
+   "fag": "engelsk",
+   "tittel": {
+    "nn": "Ordklassar og klokka",
+    "nb": "Ordklasser og klokka"
+   },
+   "kompetansemaal": {
+    "kode": "ENG01-06",
+    "etterTrinn": 4,
+    "tekst": "Kjenne att ordklassar, følgje enkle skrivereglar og kjenne tradisjonar i engelskspråklege land"
+   },
+   "oppgaver": [
+    {
+     "id": "eng-4-1-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva ord er eit verb?",
+      "nb": "Hvilket ord er et verb?"
+     },
+     "alternativ": [
+      {
+       "nn": "run",
+       "nb": "run"
+      },
+      {
+       "nn": "happy",
+       "nb": "happy"
+      },
+      {
+       "nn": "house",
+       "nb": "house"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "eng-4-1-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Fyll inn: She ___ football every day.",
+      "nb": "Fyll inn: She ___ football every day."
+     },
+     "alternativ": [
+      {
+       "nn": "playing",
+       "nb": "playing"
+      },
+      {
+       "nn": "plays",
+       "nb": "plays"
+      },
+      {
+       "nn": "play",
+       "nb": "play"
+      }
+     ],
+     "fasit": 1,
+     "forklaring": {
+      "nn": "He, she og it får -s på verbet.",
+      "nb": "He, she og it får -s på verbet."
+     }
+    },
+    {
+     "id": "eng-4-1-3",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Finn det motsette.",
+      "nb": "Finn det motsatte."
+     },
+     "par": [
+      [
+       {
+        "nn": "hot",
+        "nb": "hot"
+       },
+       {
+        "nn": "cold",
+        "nb": "cold"
+       }
+      ],
+      [
+       {
+        "nn": "big",
+        "nb": "big"
+       },
+       {
+        "nn": "small",
+        "nb": "small"
+       }
+      ],
+      [
+       {
+        "nn": "old",
+        "nb": "old"
+       },
+       {
+        "nn": "young",
+        "nb": "young"
+       }
+      ],
+      [
+       {
+        "nn": "fast",
+        "nb": "fast"
+       },
+       {
+        "nn": "slow",
+        "nb": "slow"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "eng-4-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er klokka? «It's half past four.»",
+      "nb": "Hva er klokka? «It's half past four.»"
+     },
+     "alternativ": [
+      {
+       "nn": "3:30",
+       "nb": "3:30"
+      },
+      {
+       "nn": "4:30",
+       "nb": "4:30"
+      },
+      {
+       "nn": "5:30",
+       "nb": "5:30"
+      }
+     ],
+     "fasit": 1,
+     "forklaring": {
+      "nn": "Half past four er halv fem på norsk.",
+      "nb": "Half past four er halv fem på norsk."
+     },
+     "les": {
+      "tekst": "It's half past four.",
+      "sprak": "en"
+     }
+    },
+    {
+     "id": "eng-4-1-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva høgtid feirar mange i USA i november?",
+      "nb": "Hvilken høytid feirer mange i USA i november?"
+     },
+     "alternativ": [
+      {
+       "nn": "Easter",
+       "nb": "Easter"
+      },
+      {
+       "nn": "Thanksgiving",
+       "nb": "Thanksgiving"
+      },
+      {
+       "nn": "Halloween",
+       "nb": "Halloween"
+      }
+     ],
+     "fasit": 1,
+     "forklaring": {
+      "nn": "Halloween er 31. oktober.",
+      "nb": "Halloween er 31. oktober."
+     }
+    },
+    {
+     "id": "eng-4-1-6",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Lag ei setning.",
+      "nb": "Lag en setning."
+     },
+     "element": [
+      {
+       "nn": "There",
+       "nb": "There"
+      },
+      {
+       "nn": "are",
+       "nb": "are"
+      },
+      {
+       "nn": "two",
+       "nb": "two"
+      },
+      {
+       "nn": "books",
+       "nb": "books"
+      },
+      {
+       "nn": "here",
+       "nb": "here"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sam-4-1",
+   "fag": "samfunnsfag",
+   "tittel": {
+    "nn": "Demokrati, samar og pengar",
+    "nb": "Demokrati, samer og penger"
+   },
+   "kompetansemaal": {
+    "kode": "SAF01-05",
+    "etterTrinn": 4,
+    "tekst": "Demokrati, samisk kultur, personleg økonomi, personvern og kvar ein får hjelp"
+   },
+   "oppgaver": [
+    {
+     "id": "sam-4-1-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva heiter det samiske folkevalde tinget i Noreg?",
+      "nb": "Hva heter det samiske folkevalgte tinget i Norge?"
+     },
+     "alternativ": [
+      {
+       "nn": "Stortinget",
+       "nb": "Stortinget"
+      },
+      {
+       "nn": "Sametinget",
+       "nb": "Sametinget"
+      },
+      {
+       "nn": "Fylkestinget",
+       "nb": "Fylkestinget"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "sam-4-1-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kvifor er samane eit urfolk i Noreg?",
+      "nb": "Hvorfor er samene et urfolk i Norge?"
+     },
+     "alternativ": [
+      {
+       "nn": "Dei bur berre i nord",
+       "nb": "De bor bare i nord"
+      },
+      {
+       "nn": "Dei var her før landet fekk grensene sine",
+       "nb": "De var her før landet fikk grensene sine"
+      },
+      {
+       "nn": "Dei har eit eige flagg",
+       "nb": "De har et eget flagg"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "sam-4-1-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Du har 100 kroner og ønskjer deg noko til 250 kroner. Kva er lurt?",
+      "nb": "Du har 100 kroner og ønsker deg noe til 250 kroner. Hva er lurt?"
+     },
+     "alternativ": [
+      {
+       "nn": "Låne av alle i klassen",
+       "nb": "Låne av alle i klassen"
+      },
+      {
+       "nn": "Spare til du har nok",
+       "nb": "Spare til du har nok"
+      },
+      {
+       "nn": "Kjøpe noko anna du ikkje treng",
+       "nb": "Kjøpe noe annet du ikke trenger"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "sam-4-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva må du gjere før du deler eit bilete av ein ven?",
+      "nb": "Hva må du gjøre før du deler et bilde av en venn?"
+     },
+     "alternativ": [
+      {
+       "nn": "Ingenting",
+       "nb": "Ingenting"
+      },
+      {
+       "nn": "Spørje om lov",
+       "nb": "Spørre om lov"
+      },
+      {
+       "nn": "Leggje på eit filter",
+       "nb": "Legge på et filter"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "sam-4-1-5",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kven ringjer du til i ein nødsituasjon?",
+      "nb": "Hvem ringer du til i en nødsituasjon?"
+     },
+     "par": [
+      [
+       {
+        "nn": "brann",
+        "nb": "brann"
+       },
+       {
+        "nn": "110",
+        "nb": "110"
+       }
+      ],
+      [
+       {
+        "nn": "politi",
+        "nb": "politi"
+       },
+       {
+        "nn": "112",
+        "nb": "112"
+       }
+      ],
+      [
+       {
+        "nn": "ambulanse",
+        "nb": "ambulanse"
+       },
+       {
+        "nn": "113",
+        "nb": "113"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "sam-4-1-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er eit demokrati?",
+      "nb": "Hva er et demokrati?"
+     },
+     "alternativ": [
+      {
+       "nn": "Ingen bestemmer noko",
+       "nb": "Ingen bestemmer noe"
+      },
+      {
+       "nn": "Folket er med og bestemmer",
+       "nb": "Folket er med og bestemmer"
+      },
+      {
+       "nn": "Éin person bestemmer alt",
+       "nb": "Éin person bestemmer alt"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "sam-4-1-7",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Nokon har gjort deg utrygg. Kva kan du gjere?",
+      "nb": "Noen har gjort deg utrygg. Hva kan du gjøre?"
+     },
+     "alternativ": [
+      {
+       "nn": "Seie det til ein vaksen du stolar på",
+       "nb": "Si det til en voksen du stoler på"
+      },
+      {
+       "nn": "Halde det hemmeleg",
+       "nb": "Holde det hemmelig"
+      },
+      {
+       "nn": "Tenkje at det er di skuld",
+       "nb": "Tenke at det er din skyld"
+      }
+     ],
+     "fasit": 0,
+     "forklaring": {
+      "nn": "Det er aldri di skuld. Alarmtelefonen for barn og unge er 116 111.",
+      "nb": "Det er aldri din skyld. Alarmtelefonen for barn og unge er 116 111."
+     }
+    }
+   ]
+  },
+  {
+   "id": "nat-4-1",
+   "fag": "naturfag",
+   "tittel": {
+    "nn": "Energi, dyr og helse",
+    "nb": "Energi, dyr og helse"
+   },
+   "kompetansemaal": {
+    "kode": "NAT01-05",
+    "etterTrinn": 4,
+    "tekst": "Hypotesar, energi, berekraftig bruk av naturen, dyrevelferd og kroppen sitt forsvar"
+   },
+   "oppgaver": [
+    {
+     "id": "nat-4-1-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er ein hypotese?",
+      "nb": "Hva er en hypotese?"
+     },
+     "alternativ": [
+      {
+       "nn": "Eit måleinstrument",
+       "nb": "Et måleinstrument"
+      },
+      {
+       "nn": "Ei gjetting du kan teste",
+       "nb": "En gjetning du kan teste"
+      },
+      {
+       "nn": "Eit fasitsvar",
+       "nb": "Et fasitsvar"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "nat-4-1-2",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Set energikjeda i rekkjefølgje.",
+      "nb": "Sett energikjeden i rekkefølge."
+     },
+     "element": [
+      {
+       "nn": "☀️ sola",
+       "nb": "☀️ sola"
+      },
+      {
+       "nn": "🌱 gras",
+       "nb": "🌱 gress"
+      },
+      {
+       "nn": "🐄 ku",
+       "nb": "🐄 ku"
+      },
+      {
+       "nn": "🥛 mjølk til deg",
+       "nb": "🥛 melk til deg"
+      }
+     ]
+    },
+    {
+     "id": "nat-4-1-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er kroppen sitt største vern mot bakteriar utanfrå?",
+      "nb": "Hva er kroppens største vern mot bakterier utenfra?"
+     },
+     "alternativ": [
+      {
+       "nn": "huda",
+       "nb": "huden"
+      },
+      {
+       "nn": "neglene",
+       "nb": "neglene"
+      },
+      {
+       "nn": "håret",
+       "nb": "håret"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "nat-4-1-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kvifor kan ein dyreart døy ut?",
+      "nb": "Hvorfor kan en dyreart dø ut?"
+     },
+     "alternativ": [
+      {
+       "nn": "Dyra søv om natta",
+       "nb": "Dyra sover om natta"
+      },
+      {
+       "nn": "Leveområdet blir øydelagt",
+       "nb": "Leveområdet blir ødelagt"
+      },
+      {
+       "nn": "Det blir fleire av dei",
+       "nb": "Det blir flere av dem"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "nat-4-1-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er god dyrevelferd?",
+      "nb": "Hva er god dyrevelferd?"
+     },
+     "alternativ": [
+      {
+       "nn": "Dyret får mat, vatn, plass og stell",
+       "nb": "Dyret får mat, vann, plass og stell"
+      },
+      {
+       "nn": "Dyret får berre godteri",
+       "nb": "Dyret får bare godteri"
+      },
+      {
+       "nn": "Dyret er alltid åleine",
+       "nb": "Dyret er alltid alene"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "nat-4-1-6",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva instrument måler kva?",
+      "nb": "Hvilket instrument måler hva?"
+     },
+     "par": [
+      [
+       {
+        "nn": "termometer",
+        "nb": "termometer"
+       },
+       {
+        "nn": "temperatur",
+        "nb": "temperatur"
+       }
+      ],
+      [
+       {
+        "nn": "vekt",
+        "nb": "vekt"
+       },
+       {
+        "nn": "masse",
+        "nb": "masse"
+       }
+      ],
+      [
+       {
+        "nn": "stoppeklokke",
+        "nb": "stoppeklokke"
+       },
+       {
+        "nn": "tid",
+        "nb": "tid"
+       }
+      ],
+      [
+       {
+        "nn": "linjal",
+        "nb": "linjal"
+       },
+       {
+        "nn": "lengd",
+        "nb": "lengde"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
