@@ -28,11 +28,14 @@ const I={back:ico('<path d="M14 5 7 12l7 7"/>'),del:ico('<path d="M9 5h12v14H9l-
 const blocks=n=>`<span class="bl" role="img" aria-label="${T().stars(n)}">${[1,2,3].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</span>`;
 /* Kvart fag si form. y er høgda på auga. */
 const FAG={norsk:{d:'M5 75A45 45 0 0 1 95 75z',y:56},matematikk:{d:'M10 10H90V90H10z',y:45},engelsk:{d:'M50 5A45 45 0 1 1 49.9 5z',y:46},samfunnsfag:{d:'M50 8L96 90H4z',y:66},naturfag:{d:'M10 90V45A35 35 0 0 1 45 10H90V55A35 35 0 0 1 55 90z',y:48}};
-const shape=(f,eyes,c='')=>`<svg class="${c}" viewBox="0 0 100 100" aria-hidden="true"><path d="${FAG[f].d}" fill="var(--on)"/>${eyes?`<g transform="translate(50 ${FAG[f].y})"><circle cx="-13" r="9" fill="#fff"/><circle cx="13" r="9" fill="#fff"/><circle cx="-11" cy="2" r="4.5" fill="#15171C"/><circle cx="15" cy="2" r="4.5" fill="#15171C"/></g>`:''}</svg>`;
+/* Kloss med tjukn, lys ovanfrå og avrunda hjørne. #lys er definert i index.html. */
+const shape=(f,eyes,c='')=>{const p=(x,y,fill)=>`<path transform="translate(5 ${y}) scale(.9)" d="${FAG[f].d}" fill="${fill}" stroke="${fill}" stroke-width="9" stroke-linejoin="round" ${x}/>`,h=f=='norsk'?'0 22 100 72':'0 0 100 110';
+ return`<svg class="shape ${c}" viewBox="${h}" aria-hidden="true">${p('style="fill:color-mix(in srgb,var(--on) 68%,#000);stroke:color-mix(in srgb,var(--on) 68%,#000)"',12,'currentColor')}${p('',4,'var(--on)')}<path transform="translate(5 4) scale(.9)" d="${FAG[f].d}" fill="url(#lys)"/>${eyes?`<g transform="translate(50 ${FAG[f].y*.9+4})"><g class="eyes" style="animation-delay:-${(Math.random()*5).toFixed(1)}s"><circle cx="-13" r="9.5" fill="#fff"/><circle cx="13" r="9.5" fill="#fff"/><g class="pu"><circle cx="-13" r="5" fill="#16161F"/><circle cx="13" r="5" fill="#16161F"/><circle cx="-11.5" cy="-1.8" r="1.6" fill="#fff"/><circle cx="14.5" cy="-1.8" r="1.6" fill="#fff"/></g></g></g>`:''}</svg>`};
 /* Slottet som barnet byggjer, kloss for kloss nedanfrå */
-const B='#2447D8',Y='#FFC400',RD='#D93A20',PK='#F7A8CB',GR='#0B7A55';
+const B='#3553FF',Y='#FFC61A',RD='#F04A2A',PK='#FFA9D0',GR='#00976E';
 const CASTLE=[['M10 92h40v20H10z',B],['M150 92h40v20h-40z',B],['M50 92h32v20H50zM118 92h32v20h-32z',Y],['M10 72h40v20H10z',B],['M150 72h40v20h-40z',B],['M50 72h32v20H50zM118 72h32v20h-32z',Y],['M82 72h36v26a18 18 0 0 0-36 0z',Y],['M10 72l20-34 20 34z',RD],['M150 72l20-34 20 34z',RD],['M70 52h60v20H70z',PK],['M70 32h60v20H70z',PK],['M70 32a30 30 0 0 1 60 0z',GR]];
-const castle=(n,from=n)=>`<svg class="castle" viewBox="0 0 200 112" role="img" aria-label="${T().castle(n,CASTLE.length)}">${CASTLE.map(([d,c],i)=>i<n?`<path d="${d}" fill="${c}" stroke="#15171C" stroke-width="1.5" ${i>=from?`class="np" style="animation-delay:${.3+(i-from)*.35}s"`:''}/>`:`<path d="${d}" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 4"/>`).join('')}</svg>`;
+const castle=(n,from=n)=>`<svg class="castle" viewBox="6 0 188 113" role="img" aria-label="${T().castle(n,CASTLE.length)}">${CASTLE.map(([d,c],i)=>i<n?`<g ${i>=from?`class="np" style="animation-delay:${.3+(i-from)*.3}s"`:''}><path d="${d}" fill="${c}" stroke="#16161F" stroke-opacity=".28" stroke-width="1.5" stroke-linejoin="round"/><path d="${d}" fill="url(#lys)"/></g>`:`<path d="${d}" fill="#fff" fill-opacity=".28" stroke="#fff" stroke-opacity=".75" stroke-width="1.2" stroke-linejoin="round"/>`).join('')}</svg>`;
+const hero=(n,from,txt)=>`<div class="hero">${txt?`<p>${txt}</p>`:''}${castle(n,from)}</div>`;
 
 /* ---------- Oppgåver ---------- */
 const T=()=>TEXT[S.sp],W=id=>WORDS[id][S.sp];
@@ -84,7 +87,8 @@ const app=document.getElementById('app'),live=document.getElementById('live'),dl
 let ac;
 const tone=(fs,d=.13)=>{if(!S.snd)return;try{ac??=new(window.AudioContext||window.webkitAudioContext);ac.resume();fs.forEach((f,i)=>{const o=ac.createOscillator(),v=ac.createGain(),t=ac.currentTime+i*d;o.type='triangle';o.frequency.value=f;v.gain.setValueAtTime(.16,t);v.gain.exponentialRampToValueAtTime(.001,t+d*2);o.connect(v).connect(ac.destination);o.start(t);o.stop(t+d*2)})}catch{}};
 /* ---------- Skjermar ---------- */
-let sets=[];
+let sets=[],lastFag='';
+const swap=f=>document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&app.childElementCount&&!document.hidden?document.startViewTransition(f).ready.catch(()=>{}):f();
 const young=()=>S.tr<=3,size=()=>young()?'liten':'stor';
 /* Alle aktivitetane på trinnet: spela appen lagar sjølv, og oppgåvesetta frå filene */
 const acts=()=>[...GAMES.filter(x=>S.tr>=x[2]&&S.tr<=x[3]).map(x=>({id:x[0],fag:x[1],ic:x[4],name:T()[x[0]]})),...sets.filter(s=>usable(s).length).map(s=>({id:s.id,fag:s.fag,ic:'',name:tx(s.tittel)}))].map(a=>({...a,st:S.st[a.id+'-'+S.tr]||0}));
@@ -95,20 +99,20 @@ const parent=f=>inFag(f).length>1?'fag-'+f:'';
 const go=h=>{if(location.hash.slice(1)==h)route();else location.hash=h};
 function home(){
  const all=acts(),fag=Object.keys(FAG).filter(f=>all.some(a=>a.fag==f));
- const top=`<header class="top"><button class="trb" id="tr">${S.tr}. trinn</button><div class="sp" role="group" aria-label="${T().lang}">${[['nn','Nynorsk'],['nb','Bokmål']].map(([k,x])=>`<button id="sp${k}" aria-pressed="${k==S.sp}">${x}</button>`).join('')}</div></header>`;
- const foot=`<div class="build"><p>${T().yours}<small>${S.tr}. trinn</small></p>${castle(built())}</div><button class="adult" id="ad">${T().adult}</button>`;
- const next=[...all].sort((a,b)=>a.st-b.st)[0];
- app.innerHTML=young()?`<div class="page liten"><h1 class="sr">${T().title}</h1>${top}<div class="fag">${fag.map(f=>`<button class="ft ${f}" data-f="${f}">${shape(f,1)}${f=='samfunnsfag'?T().samfunn:T()[f]}</button>`).join('')}</div>${foot}</div>`
- :`<div class="page stor">${top}<div class="in" style="flex:1"><h1 style="font-size:32px;margin:14px 0 18px">${T().what}</h1><div class="rows">${fag.map(f=>{const a=inFag(f),n=[...a].sort((x,y)=>x.st-y.st)[0],sum=a.reduce((m,x)=>m+x.st,0);
-  return`<button class="row ${f}" data-f="${f}"><span style="display:contents">${shape(f)}</span><span><b>${T()[f]}</b><small>${esc(n.name)}</small><span class="bl" role="img" aria-label="${T().blocks(sum,a.length*3)}">${range(1,a.length*3).map(i=>`<i class="${i<=sum?'on':''}"></i>`).join('')}</span></span></button>`}).join('')}</div>
-  ${next?`<button class="go" id="go" style="width:100%;margin:14px 0 20px">${T().cont} ${esc(next.name)}</button>`:''}</div>${foot}</div>`;
- app.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>go(target(b.dataset.f)));
+ const top=`<header class="top"><button class="trb" id="tr">${S.tr}. trinn${ico('<path d="m6 9 6 6 6-6"/>')}</button><div class="sp" role="group" aria-label="${T().lang}">${[['nn','Nynorsk'],['nb','Bokmål']].map(([k,x])=>`<button id="sp${k}" aria-pressed="${k==S.sp}">${x}</button>`).join('')}</div></header>`;
+ const y=young(),n=built(),next=[...all].sort((a,b)=>a.st-b.st)[0];
+ const vt=f=>f==lastFag?' style="view-transition-name:fagform"':'';
+ const tile=f=>{if(y)return`<button class="ft ${f}" data-f="${f}">${f=='samfunnsfag'?T().samfunn:T()[f]}${shape(f,1).replace('<svg','<svg'+vt(f))}</button>`;
+  const a=inFag(f),nx=[...a].sort((p,q)=>p.st-q.st)[0],sum=a.reduce((m,x)=>m+x.st,0);
+  return`<button class="ft ${f}" data-f="${f}"><b>${T()[f]}</b><small>${esc(nx.name)}</small><span class="bl" role="img" aria-label="${T().blocks(sum,a.length*3)}">${range(1,a.length*3).map(i=>`<i class="${i<=sum?'on':''}"></i>`).join('')}</span>${shape(f).replace('<svg','<svg'+vt(f))}</button>`};
+ app.innerHTML=`<div class="page ${size()}"><h1 class="sr">${T().title}</h1>${top}<main class="bento">${hero(n,n,T().yours)}${fag.map(tile).join('')}${!y&&next?`<button class="go" id="go"><b><small>${T().cont}</small>${esc(next.name)}</b><span>${I.back}</span></button>`:''}</main><button class="adult" id="ad">${T().adult}</button></div>`;
+ app.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{app.querySelectorAll('.shape').forEach(x=>x.style.viewTransitionName='');b.querySelector('.shape').style.viewTransitionName='fagform';lastFag=b.dataset.f;go(target(lastFag))});
  $('#tr').onclick=pickTr;$('#ad').onclick=adult;if($('#go'))$('#go').onclick=()=>go(next.id);
  ['nn','nb'].forEach(l=>$('#sp'+l).onclick=()=>{S.sp=l;save();setLang();home();$('#sp'+l).focus()});
 }
 function fagPage(f){
  app.innerHTML=`<div class="page fagbg ${size()} ${f}"><header class="top"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button></header><div class="in"><div class="fh">${shape(f,young())}<h1>${T()[f]}</h1></div>
- <div class="acts">${inFag(f).map(a=>`<button class="act" id="t-${esc(a.id)}"><span class="ic" aria-hidden="true">${a.ic||pic({matematikk:'ball',norsk:'bok',engelsk:'bil',samfunnsfag:'hus',naturfag:'tre'}[f])}</span><span><b>${esc(a.name)}</b>${blocks(a.st)}</span></button>`).join('')}</div></div></div>`;
+ <div class="acts">${inFag(f).map((a,i)=>`<button class="act" style="--i:${i}" id="t-${esc(a.id)}"><span class="ic" aria-hidden="true">${a.ic||pic({matematikk:'ball',norsk:'bok',engelsk:'bil',samfunnsfag:'hus',naturfag:'tre'}[f])}</span><span><b>${esc(a.name)}</b>${blocks(a.st)}</span></button>`).join('')}</div></div></div>`;
  $('#bk').onclick=()=>go('');app.querySelectorAll('.act').forEach(b=>b.onclick=()=>go(b.id.slice(2)));
 }
 const TRF=['norsk','matematikk','engelsk','samfunnsfag','naturfag','norsk','matematikk'];
@@ -128,7 +132,7 @@ function visual(v){
  if(v.k=='pic')return`<div class="card pic">${pic(v.p)}</div>`;
  if(v.k=='items')return`<div class="card items">${range(1,v.n).map(i=>`<button class="${i>5&&i<11&&v.n>10?'ten':''}" aria-label="${i}">${pic(v.p)}</button>`).join('')}</div>`;
  if(v.k=='sum')return`<div class="sum">${v.a} ${v.op} ${v.b}</div>${v.dots?`<div class="card grp" id="help" ${v.help?'':'hidden'} aria-hidden="true">${v.op!='+'?range(1,v.a).map(i=>`<span class="${i>v.a-v.b?'gone':''}">${pic('fisk')}</span>`).join(''):pic('fisk').repeat(v.a)+'<span>+</span>'+pic('fisk').repeat(v.b)}</div>`:''}`;
- return young()?shape(g.fag,1,'fig'):'';
+ return'';
 }
 const HINT={rekk:'hRekk',par:'hPar'};
 function play(){
@@ -139,7 +143,7 @@ function play(){
  app.innerHTML=`<div class="page fagbg ${size()} ${g.fag}"><header class="bar"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button><div>${young()?'':`<span>${esc(g.name)}</span>`}<div class="pbs" role="img" aria-label="${T().step(g.i+1,g.qs.length)}">${g.qs.map((_,i)=>`<i class="${i<g.i?'done':i==g.i?'now':''}"></i>`).join('')}</div></div><span class="ib gap"></span></header>
  <section class="q">${visual(q.v)}<h3 tabindex="-1" class="${q.t.length>45?'lg':''}">${esc(q.t)}</h3>
  ${HINT[q.k]?`<p class="hint">${T()[HINT[q.k]]}</p>`:''}${q.b?'<div class="slots"></div>':''}<p class="msg"></p></section>
- <section class="panel">${body}</section></div>`;
+ <section class="panel">${young()?`<div class="peek">${shape(g.fag,1)}</div>`:''}${body}</section></div>`;
  $('#bk').onclick=()=>go(parent(g.fag));
  app.querySelectorAll('.items button').forEach(b=>b.onclick=()=>b.classList.toggle('hit'));
  app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>q.k=='tal'?key(b.dataset.n):q.k=='par'?match(b,q):answer(b,q));
@@ -148,14 +152,18 @@ function play(){
 }
 const slots=q=>$('.slots').innerHTML=[...q.a].map((c,i)=>`<span class="${i==g.pos?'now':i<g.pos?'f':''}">${i<g.pos?c:''}</span>`).join('');
 const tell=s=>{$('.msg').textContent=s;live.textContent=s};
+/* Figuren reagerer, telefonen gir eit lite dunk der det går */
+const react=c=>{const p=$('.peek');if(p){p.classList.remove('yay','nei');void p.offsetWidth;p.classList.add(c)}try{navigator.vibrate?.(c=='yay'?[18,40,18]:30)}catch{}};
+const rain=n=>{const r=document.createElement('div');r.className='rain';r.setAttribute('aria-hidden','true');r.innerHTML=range(1,n).map(()=>`<i class="${pick(['','','o'])}" style="--x:${rnd(0,96)}%;--s:${rnd(16,34)}px;--f:${pick([B,Y,RD,PK,GR])};--t:${rnd(9,16)/10}s;--w:${rnd(0,30)/100}s;--v:${rnd(-400,400)}deg"></i>`).join('');app.append(r);setTimeout(()=>r.remove(),2200)};
+addEventListener('pointerdown',e=>{for(const s of app.querySelectorAll('.eyes')){const b=s.getBoundingClientRect(),x=e.clientX-b.x-b.width/2,y=e.clientY-b.y-b.height/2,d=Math.hypot(x,y)||1;s.style.setProperty('--ex',4*x/d+'px');s.style.setProperty('--ey',4*y/d+'px')}});
 function wrong(b){
  if(!g.miss){g.miss=1;g.err++}
- tone([220,196]);b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');
+ tone([220,196]);react('nei');b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');
  const h=$('#help');if(h)h.hidden=false;tell(pick(T().no));
 }
 function right(q,x){
  g.lock=1;tone([523,659,784]);tell(pick(T().ok)+(q.w?' '+x+' – '+cs(W(q.w),S.tr-1):''));
- $('.pbs .now').className='done new';
+ $('.pbs .now').className='done new';react('yay');rain(16);
  if(!q.f){timer=setTimeout(next,1600);return}
  const e=document.createElement('p'),n=document.createElement('button');e.className='why';e.textContent=q.f;n.className='btn';n.id='nx';n.textContent=T().next;n.onclick=next;
  $('.panel').append(e,n);n.focus({preventScroll:true});n.scrollIntoView({block:'nearest'});
@@ -197,9 +205,9 @@ function next(){
 }
 function end(){
  const n=built();
- app.innerHTML=`<section class="page end fagbg ${size()} ${g.fag}"><h2 tabindex="-1">${n==CASTLE.length?T().endAll:T().endH}</h2>${castle(n,g.from)}<div>${blocks(g.done)}</div><p>${T().round(g.done)}</p><div class="btns"><button class="btn" id="ag">${T().again}</button><button class="btn alt" id="hm">${T().home}</button></div></section>`;
+ app.innerHTML=`<section class="page end fagbg ${size()} ${g.fag}"><h2 tabindex="-1">${n==CASTLE.length?T().endAll:T().endH}</h2>${hero(n,g.from)}<div>${blocks(g.done)}</div><p>${T().round(g.done)}</p><div class="btns"><button class="btn" id="ag">${T().again}</button><button class="btn alt" id="hm">${T().home}</button></div></section>`;
  $('#ag').onclick=()=>start(g.id);$('#hm').onclick=()=>go(parent(g.fag));
- scrollTo(0,0);$('.end h2').focus({preventScroll:true});tone([523,659,784,1047],.16);
+ scrollTo(0,0);$('.end h2').focus({preventScroll:true});tone([523,659,784,1047],.16);rain(40);
 }
 function start(id){
  clearTimeout(timer);const a=acts().find(x=>x.id==id),set=sets.find(s=>s.id==id);
@@ -209,8 +217,8 @@ function start(id){
 async function route(){
  clearTimeout(timer);if(dlg.open)dlg.close();g=null;
  const id=location.hash.slice(1),tr=S.tr,d=await load(tr);if(tr!=S.tr||id!=location.hash.slice(1))return;
- sets=d;const f=id.slice(4);scrollTo(0,0);
- if(!id)home();else if(id.startsWith('fag-')&&Object.hasOwn(FAG,f)&&inFag(f).length)fagPage(f);else start(id)}
+ sets=d;const f=id.slice(4);
+ swap(()=>{if(id!=location.hash.slice(1))return;scrollTo(0,0);if(!id)home();else if(id.startsWith('fag-')&&Object.hasOwn(FAG,f)&&inFag(f).length)fagPage(f);else start(id)})}
 addEventListener('hashchange',route);
 const hot=window.claude?.hot;
 hot?.snapshot?.(()=>({g}));
