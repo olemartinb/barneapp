@@ -6,6 +6,7 @@ Vanleg nettapp utan byggjesteg, reklame eller sporing. Figur, kallenamn og kloss
 - **Fleire barn:** opptil seks barn på same eining, kvart med sitt trinn og slott.
 - **Repetisjon:** oppgåver barnet bommar på, kjem att neste dag og igjen etter to veker.
 - **Dagens tre:** tre korte rundar i ulike fag, så er barnet ferdig for i dag.
+- **Kroppsøving:** rørsler barnet gjer sjølv, med nedteljing, og oppgåver om tryggleik, reglar og friluftsliv.
 - **Lærarlenkjer:** `#o-<trinn>-<nn|nb>-<oppgåvesett>` opnar eitt sett utan å lagre noko. Vaksne finn lenkjer og QR-kodar under «For vaksne».
 
 

@@ -1,10 +1,11 @@
 /* All tekst i appen. Same nøklar på nynorsk (nn) og bokmål (nb). */
 const TEXT={
 nn:{title:'Klossar',lang:'Målform',
- matematikk:'Matte',norsk:'Norsk',engelsk:'Engelsk',samfunnsfag:'Samfunnsfag',naturfag:'Naturfag',
+ matematikk:'Matte',norsk:'Norsk',engelsk:'Engelsk',samfunnsfag:'Samfunnsfag',naturfag:'Naturfag',kroppsoving:'Kroppsøving',
  tel:'Tel',sum:'Pluss og minus',max:'Størst og minst',gonge:'Gonge og dele',first:'Første bokstav',build:'Bygg ordet',read:'Les ordet',
  qTel:'Kor mange er det?',qSum:'Kor mykje blir det?',qMax:'Kva tal er størst?',qMin:'Kva tal er minst?',
  qFirst:'Kva er den første bokstaven?',qBuild:'Bygg ordet!',qRead:'Kva ord passar til biletet?',
+ hRor:'Finn god plass, og gjer det på din måte.',start:'Start',rorOk:'Eg er ferdig',okRor:['Bra jobba!','Supert!','Sterkt!','Så fint!'],
  hRekk:'Trykk i rett rekkjefølgje.',hPar:'Trykk på to som høyrer saman.',
  
  ok:['Heilt rett!','Bra jobba!','Supert!','Det klarte du!','Så fint!'],
@@ -20,10 +21,11 @@ nn:{title:'Klossar',lang:'Målform',
  'Appen har ikkje reklame eller konto. Figur, kallenamn og klossar blir berre lagra på denne eininga.'],
  reset:'Slett klossane',resetDone:'Klossane er sletta',close:'Lukk'},
 nb:{title:'Klosser',lang:'Målform',
- matematikk:'Matte',norsk:'Norsk',engelsk:'Engelsk',samfunnsfag:'Samfunnsfag',naturfag:'Naturfag',
+ matematikk:'Matte',norsk:'Norsk',engelsk:'Engelsk',samfunnsfag:'Samfunnsfag',naturfag:'Naturfag',kroppsoving:'Kroppsøving',
  tel:'Tell',sum:'Pluss og minus',max:'Størst og minst',gonge:'Gange og dele',first:'Første bokstav',build:'Bygg ordet',read:'Les ordet',
  qTel:'Hvor mange er det?',qSum:'Hvor mye blir det?',qMax:'Hvilket tall er størst?',qMin:'Hvilket tall er minst?',
  qFirst:'Hva er den første bokstaven?',qBuild:'Bygg ordet!',qRead:'Hvilket ord passer til bildet?',
+ hRor:'Finn god plass, og gjør det på din måte.',start:'Start',rorOk:'Jeg er ferdig',okRor:['Bra jobbet!','Supert!','Sterkt!','Så fint!'],
  hRekk:'Trykk i riktig rekkefølge.',hPar:'Trykk på to som hører sammen.',
  
  ok:['Helt riktig!','Bra jobbet!','Supert!','Det klarte du!','Så fint!'],

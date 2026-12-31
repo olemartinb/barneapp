@@ -895,6 +895,251 @@
      }
     }
    ]
+  },
+  {
+   "id": "kro-2-1",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Rør deg",
+    "nb": "Beveg deg"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 2,
+    "tekst": "Utforske grunnleggjande rørsler som å gå, hoppe, balansere og rulle"
+   },
+   "oppgaver": [
+    {
+     "id": "kro-2-1-1",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Hopp på eitt bein 8 gonger. Byt bein.",
+      "nb": "Hopp på ett bein 8 ganger. Bytt bein."
+     },
+     "ikon": "🦘"
+    },
+    {
+     "id": "kro-2-1-2",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Gå på ei usynleg line. Hald balansen!",
+      "nb": "Gå på en usynlig line. Hold balansen!"
+     },
+     "ikon": "🤸",
+     "sekund": 15
+    },
+    {
+     "id": "kro-2-1-3",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Kryp som ein krabbe med magen opp.",
+      "nb": "Kryp som en krabbe med magen opp."
+     },
+     "ikon": "🦀",
+     "sekund": 15
+    },
+    {
+     "id": "kro-2-1-4",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Spring på staden så fort du kan.",
+      "nb": "Løp på stedet så fort du kan."
+     },
+     "ikon": "🏃",
+     "sekund": 15
+    },
+    {
+     "id": "kro-2-1-5",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Snurr sakte rundt 3 gonger. Stå heilt i ro etterpå.",
+      "nb": "Snurr sakte rundt 3 ganger. Stå helt i ro etterpå."
+     },
+     "ikon": "🌀"
+    },
+    {
+     "id": "kro-2-1-6",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Kast noko mjukt i lufta og fang det 5 gonger.",
+      "nb": "Kast noe mykt i lufta og fang det 5 ganger."
+     },
+     "ikon": "🧦"
+    }
+   ]
+  },
+  {
+   "id": "kro-2-2",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Leik, vatn og trafikk",
+    "nb": "Lek, vann og trafikk"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 2,
+    "tekst": "Følgje enkle reglar for samspel og vite korleis ein varslar hjelp"
+   },
+   "oppgaver": [
+    {
+     "id": "kro-2-2-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva nummer ringjer du når nokon treng ambulanse?",
+      "nb": "Hvilket nummer ringer du når noen trenger ambulanse?"
+     },
+     "alternativ": [
+      {
+       "nn": "110",
+       "nb": "110"
+      },
+      {
+       "nn": "112",
+       "nb": "112"
+      },
+      {
+       "nn": "113",
+       "nb": "113"
+      }
+     ],
+     "fasit": 2,
+     "forklaring": {
+      "nn": "113 er ambulanse, 110 er brann og 112 er politi.",
+      "nb": "113 er ambulanse, 110 er brann og 112 er politi."
+     }
+    },
+    {
+     "id": "kro-2-2-2",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Du skal over vegen. Kva gjer du først?",
+      "nb": "Du skal over veien. Hva gjør du først?"
+     },
+     "element": [
+      {
+       "nn": "Stopp ved kanten",
+       "nb": "Stopp ved kanten"
+      },
+      {
+       "nn": "Sjå til begge sider",
+       "nb": "Se til begge sider"
+      },
+      {
+       "nn": "Gå når det er trygt",
+       "nb": "Gå når det er trygt"
+      }
+     ]
+    },
+    {
+     "id": "kro-2-2-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Ein ven får ikkje vere med i leiken. Kva gjer du?",
+      "nb": "En venn får ikke være med i leken. Hva gjør du?"
+     },
+     "alternativ": [
+      {
+       "nn": "Går bort",
+       "nb": "Går bort"
+      },
+      {
+       "nn": "Ler",
+       "nb": "Ler"
+      },
+      {
+       "nn": "Spør om han vil vere med",
+       "nb": "Spør om han vil være med"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "kro-2-2-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva hjelper deg å flyte i vatnet?",
+      "nb": "Hva hjelper deg å flyte i vannet?"
+     },
+     "alternativ": [
+      {
+       "nn": "å vere roleg med luft i lungene",
+       "nb": "å være rolig med luft i lungene"
+      },
+      {
+       "nn": "å halde i ein stein",
+       "nb": "å holde i en stein"
+      },
+      {
+       "nn": "å sprelle mykje",
+       "nb": "å sprelle mye"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "kro-2-2-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva gjer du med boset etter turen?",
+      "nb": "Hva gjør du med søppelet etter turen?"
+     },
+     "alternativ": [
+      {
+       "nn": "tek det med heim",
+       "nb": "tar det med hjem"
+      },
+      {
+       "nn": "kastar det i elva",
+       "nb": "kaster det i elva"
+      },
+      {
+       "nn": "legg det under ein busk",
+       "nb": "legger det under en busk"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "kro-2-2-6",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva årstid passar?",
+      "nb": "Hvilken årstid passer?"
+     },
+     "par": [
+      [
+       {
+        "nn": "⛷️ ski",
+        "nb": "⛷️ ski"
+       },
+       {
+        "nn": "vinter",
+        "nb": "vinter"
+       }
+      ],
+      [
+       {
+        "nn": "🏊 bading ute",
+        "nb": "🏊 bading ute"
+       },
+       {
+        "nn": "sommar",
+        "nb": "sommer"
+       }
+      ],
+      [
+       {
+        "nn": "🍄 sopptur",
+        "nb": "🍄 sopptur"
+       },
+       {
+        "nn": "haust",
+        "nb": "høst"
+       }
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

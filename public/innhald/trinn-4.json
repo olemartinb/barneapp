@@ -944,6 +944,247 @@
      ]
     }
    ]
+  },
+  {
+   "id": "kro-4-1",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Rør deg",
+    "nb": "Beveg deg"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 4,
+    "tekst": "Utforske og utvikle rørsler, balanse og ballkjensle i leik og aktivitet"
+   },
+   "oppgaver": [
+    {
+     "id": "kro-4-1-1",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Hopp tau, med eller utan tau, 20 hopp.",
+      "nb": "Hopp tau, med eller uten tau, 20 hopp."
+     },
+     "ikon": "🪢"
+    },
+    {
+     "id": "kro-4-1-2",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Gå 5 utfall med kvart bein.",
+      "nb": "Gå 5 utfall med hvert bein."
+     },
+     "ikon": "🦵"
+    },
+    {
+     "id": "kro-4-1-3",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Hald planken. Knea kan vere i golvet.",
+      "nb": "Hold planken. Knærne kan være i gulvet."
+     },
+     "ikon": "💪",
+     "sekund": 20
+    },
+    {
+     "id": "kro-4-1-4",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Balanser ei bok på hovudet og gå rundt i rommet.",
+      "nb": "Balanser en bok på hodet og gå rundt i rommet."
+     },
+     "ikon": "📚",
+     "sekund": 20
+    },
+    {
+     "id": "kro-4-1-5",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Kast noko mjukt frå hand til hand bak ryggen 6 gonger.",
+      "nb": "Kast noe mykt fra hånd til hånd bak ryggen 6 ganger."
+     },
+     "ikon": "🧦"
+    },
+    {
+     "id": "kro-4-1-6",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Løft høge kne på staden.",
+      "nb": "Løft høye knær på stedet."
+     },
+     "ikon": "🏃",
+     "sekund": 20
+    }
+   ]
+  },
+  {
+   "id": "kro-4-2",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Kart og trygg ferdsel",
+    "nb": "Kart og trygg ferdsel"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 4,
+    "tekst": "Bruke kart, følgje trafikkreglar og ferdast trygt i naturen og ved vatn"
+   },
+   "oppgaver": [
+    {
+     "id": "kro-4-2-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva viser blå farge på eit turkart?",
+      "nb": "Hva viser blå farge på et turkart?"
+     },
+     "alternativ": [
+      {
+       "nn": "vatn",
+       "nb": "vann"
+      },
+      {
+       "nn": "hus",
+       "nb": "hus"
+      },
+      {
+       "nn": "skog",
+       "nb": "skog"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "kro-4-2-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva veg er vanlegvis opp på kartet?",
+      "nb": "Hvilken retning er vanligvis opp på kartet?"
+     },
+     "alternativ": [
+      {
+       "nn": "nord",
+       "nb": "nord"
+      },
+      {
+       "nn": "sør",
+       "nb": "sør"
+      },
+      {
+       "nn": "aust",
+       "nb": "øst"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "kro-4-2-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva peikar den raude kompassnåla mot?",
+      "nb": "Hva peker den røde kompassnåla mot?"
+     },
+     "alternativ": [
+      {
+       "nn": "nord",
+       "nb": "nord"
+      },
+      {
+       "nn": "heim",
+       "nb": "hjem"
+      },
+      {
+       "nn": "sola",
+       "nb": "sola"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "kro-4-2-4",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kven ringjer du?",
+      "nb": "Hvem ringer du?"
+     },
+     "par": [
+      [
+       {
+        "nn": "🔥 brann",
+        "nb": "🔥 brann"
+       },
+       {
+        "nn": "110",
+        "nb": "110"
+       }
+      ],
+      [
+       {
+        "nn": "🚓 politi",
+        "nb": "🚓 politi"
+       },
+       {
+        "nn": "112",
+        "nb": "112"
+       }
+      ],
+      [
+       {
+        "nn": "🚑 ambulanse",
+        "nb": "🚑 ambulanse"
+       },
+       {
+        "nn": "113",
+        "nb": "113"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "kro-4-2-5",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Nokon har falle i vatnet. Kva gjer du først?",
+      "nb": "Noen har falt i vannet. Hva gjør du først?"
+     },
+     "element": [
+      {
+       "nn": "Rop på hjelp",
+       "nb": "Rop på hjelp"
+      },
+      {
+       "nn": "Kast ut noko som flyt",
+       "nb": "Kast ut noe som flyter"
+      },
+      {
+       "nn": "Hjelp personen inn til land",
+       "nb": "Hjelp personen inn til land"
+      }
+     ]
+    },
+    {
+     "id": "kro-4-2-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva må du gjere når du syklar og vil svinge?",
+      "nb": "Hva må du gjøre når du sykler og vil svinge?"
+     },
+     "alternativ": [
+      {
+       "nn": "gje teikn med armen",
+       "nb": "gi tegn med armen"
+      },
+      {
+       "nn": "lukke auga",
+       "nb": "lukke øynene"
+      },
+      {
+       "nn": "sykle fortare",
+       "nb": "sykle fortere"
+      }
+     ],
+     "fasit": 0
+    }
+   ]
   }
  ]
 }

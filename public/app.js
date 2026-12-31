@@ -27,7 +27,7 @@ const ico=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
 const I={back:ico('<path d="M14 5 7 12l7 7"/>'),del:ico('<path d="M9 5h12v14H9l-6-7zM12 9.5l5 5M17 9.5l-5 5"/>')};
 const blocks=n=>`<span class="bl" role="img" aria-label="${T().stars(n)}">${[1,2,3].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</span>`;
 /* Kvart fag si form. y er høgda på auga. */
-const FAG={norsk:{d:'M5 75A45 45 0 0 1 95 75z',y:56},matematikk:{d:'M10 10H90V90H10z',y:45},engelsk:{d:'M50 5A45 45 0 1 1 49.9 5z',y:46},samfunnsfag:{d:'M50 8L96 90H4z',y:66},naturfag:{d:'M10 90V45A35 35 0 0 1 45 10H90V55A35 35 0 0 1 55 90z',y:48}};
+const FAG={norsk:{d:'M5 75A45 45 0 0 1 95 75z',y:56},matematikk:{d:'M10 10H90V90H10z',y:45},engelsk:{d:'M50 5A45 45 0 1 1 49.9 5z',y:46},samfunnsfag:{d:'M50 8L96 90H4z',y:66},naturfag:{d:'M10 90V45A35 35 0 0 1 45 10H90V55A35 35 0 0 1 55 90z',y:48},kroppsoving:{d:'M30 10H70L95 50L70 90H30L5 50z',y:46}};
 /* Kloss med tjukn, lys ovanfrå og avrunda hjørne. #lys er definert i index.html. */
 const shape=(f,eyes,c='')=>{const p=(x,y,fill)=>`<path transform="translate(5 ${y}) scale(.9)" d="${FAG[f].d}" fill="${fill}" stroke="${fill}" stroke-width="9" stroke-linejoin="round" ${x}/>`,h=f=='norsk'?'0 22 100 72':'0 0 100 110';
  return`<svg class="shape ${c}" viewBox="${h}" aria-hidden="true">${p('style="fill:color-mix(in srgb,var(--on) 68%,#000);stroke:color-mix(in srgb,var(--on) 68%,#000)"',12,'currentColor')}${p('',4,'var(--on)')}<path transform="translate(5 4) scale(.9)" d="${FAG[f].d}" fill="url(#lys)"/>${eyes?`<g transform="translate(50 ${FAG[f].y*.9+4})"><g class="eyes" style="animation-delay:-${(Math.random()*5).toFixed(1)}s"><circle cx="-13" r="9.5" fill="#fff"/><circle cx="13" r="9.5" fill="#fff"/><g class="pu"><circle cx="-13" r="5" fill="#16161F"/><circle cx="13" r="5" fill="#16161F"/><circle cx="-11.5" cy="-1.8" r="1.6" fill="#fff"/><circle cx="14.5" cy="-1.8" r="1.6" fill="#fff"/></g></g></g>`:''}</svg>`};
@@ -83,6 +83,7 @@ const fromFile=q=>{
  if(q.type=='tal')return{...r,k:'tal',a:String(q.fasit).replace('.',',').replace('-','−'),e:tx(q.eining)};
  if(q.type=='rekkjefolgje'){const a=q.element.map(tx);let o;do o=mix(a);while(a.length>1&&o.join('|')==a.join('|'));return{...r,k:'rekk',o,a}}
  if(q.type=='par'){const a=q.par.map(p=>p.map(tx));return{...r,k:'par',l:mix(a.map(p=>p[0])),o:mix(a.map(p=>p[1])),a}}
+ if(q.type=='rorsle')return{...r,k:'ror',v:{k:'ikon',i:q.ikon},s:q.sekund||0,a:''};
  return null};
 
 /* ---------- Repetisjon ----------
@@ -150,7 +151,7 @@ function home(){
 }
 function fagPage(f){
  app.innerHTML=`<div class="page fagbg ${size()} ${f}"><header class="top"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button></header><div class="in"><div class="fh">${shape(f,young())}<h1>${T()[f]}</h1></div>
- <div class="acts">${inFag(f).map((a,i)=>`<button class="act" style="--i:${i}" id="t-${esc(a.id)}"><span class="ic" aria-hidden="true">${a.ic||pic({matematikk:'ball',norsk:'bok',engelsk:'bil',samfunnsfag:'hus',naturfag:'tre'}[f])}</span><span><b>${esc(a.name)}</b>${blocks(a.st)}</span></button>`).join('')}</div></div></div>`;
+ <div class="acts">${inFag(f).map((a,i)=>`<button class="act" style="--i:${i}" id="t-${esc(a.id)}"><span class="ic" aria-hidden="true">${a.ic||pic({matematikk:'ball',norsk:'bok',engelsk:'bil',samfunnsfag:'hus',naturfag:'tre',kroppsoving:'ball'}[f])}</span><span><b>${esc(a.name)}</b>${blocks(a.st)}</span></button>`).join('')}</div></div></div>`;
  $('#bk').onclick=()=>go('');app.querySelectorAll('.act').forEach(b=>b.onclick=()=>go(b.id.slice(2)));
 }
 const TRF=['norsk','matematikk','engelsk','samfunnsfag','naturfag','norsk','matematikk'];
@@ -207,14 +208,15 @@ function share(id){
 }
 function visual(v){
  if(v.k=='pic')return`<div class="card pic">${pic(v.p)}</div>`;
+ if(v.k=='ikon')return`<div class="card ikon" aria-hidden="true">${esc(v.i)}</div>`;
  if(v.k=='items')return`<div class="card items">${range(1,v.n).map(i=>`<button class="${i>5&&i<11&&v.n>10?'ten':''}" aria-label="${i}">${pic(v.p)}</button>`).join('')}</div>`;
  if(v.k=='sum')return`<div class="sum">${v.a} ${v.op} ${v.b}</div>${v.dots?`<div class="card grp" id="help" ${v.help?'':'hidden'} aria-hidden="true">${v.op!='+'?range(1,v.a).map(i=>`<span class="${i>v.a-v.b?'gone':''}">${pic('fisk')}</span>`).join(''):pic('fisk').repeat(v.a)+'<span>+</span>'+pic('fisk').repeat(v.b)}</div>`:''}`;
  return'';
 }
-const HINT={rekk:'hRekk',par:'hPar'};
+const HINT={ror:'hRor',rekk:'hRekk',par:'hPar'};
 function play(){
  const q=g.qs[g.i],f=q.fag,btn=(x,c='')=>`<button class="opt ${c}">${esc(x)}</button>`,long=q.o?.some(x=>[...x].length>7);
- const body=q.k=='tal'?`<div class="num"><output id="num"></output><span>${esc(q.e||'')}</span></div><div class="pad">${[1,2,3,4,5,6,7,8,9,0,...(/^−/.test(q.a)?['−']:[]),...(/,/.test(q.a)||q.e?[',']:[])].map(x=>`<button class="opt" data-n="${x}">${x}</button>`).join('')}<button class="opt del ${/^−/.test(q.a)||/,/.test(q.a)||q.e?'':'w'}" data-n="del" aria-label="${T().del}">${I.del}</button><button class="opt ok" data-n="ok">OK</button></div>`
+ const body=q.k=='ror'?`${q.s?`<div class="klokke" role="timer"><b>${q.s}</b></div>`:''}<button class="btn" id="ror">${q.s?T().start:T().rorOk}</button>`:q.k=='tal'?`<div class="num"><output id="num"></output><span>${esc(q.e||'')}</span></div><div class="pad">${[1,2,3,4,5,6,7,8,9,0,...(/^−/.test(q.a)?['−']:[]),...(/,/.test(q.a)||q.e?[',']:[])].map(x=>`<button class="opt" data-n="${x}">${x}</button>`).join('')}<button class="opt del ${/^−/.test(q.a)||/,/.test(q.a)||q.e?'':'w'}" data-n="del" aria-label="${T().del}">${I.del}</button><button class="opt ok" data-n="ok">OK</button></div>`
   :q.k=='par'?`<div class="pairs"><div>${q.l.map(x=>btn(x,'L')).join('')}</div><div>${q.o.map(x=>btn(x,'R')).join('')}</div></div>`
   :`<div class="opts ${q.b?'let':q.k=='rekk'||long?'text':''}">${q.o.map(x=>btn(x)).join('')}</div>`;
  app.innerHTML=`<div class="page fagbg ${size()} ${f}"><header class="bar"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button><div>${young()?'':`<span>${esc(q.name)}</span>`}<div class="pbs" role="img" aria-label="${T().step(g.i+1,g.qs.length)}">${g.qs.map((_,i)=>`<i class="${i<g.i?'done':i==g.i?'now':''}"></i>`).join('')}</div></div><span class="ib gap"></span></header>
@@ -224,6 +226,7 @@ function play(){
  $('#bk').onclick=()=>go(g.dag||S.gjest?'':parent(g.fag));
  app.querySelectorAll('.items button').forEach(b=>b.onclick=()=>b.classList.toggle('hit'));
  app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>q.k=='tal'?key(b.dataset.n):q.k=='par'?match(b,q):answer(b,q));
+ if(q.k=='ror')$('#ror').onclick=()=>q.s?count(q):right(q);
  if(q.b)slots(q);
  scrollTo(0,0);$('.q h3').focus({preventScroll:true});
 }
@@ -240,7 +243,7 @@ function wrong(b){
 }
 function right(q,x){
  learn(q.key,!g.miss);
- g.lock=1;tone([523,659,784]);tell(pick(T().ok)+(q.w?' '+x+' – '+cs(W(q.w),S.tr-1):''));
+ g.lock=1;tone([523,659,784]);tell(pick(q.k=='ror'?T().okRor:T().ok)+(q.w?' '+x+' – '+cs(W(q.w),S.tr-1):''));
  $('.pbs .now').className='done new';react('yay');rain(16);
  if(!q.f){timer=setTimeout(next,1600);return}
  const e=document.createElement('p'),n=document.createElement('button');e.className='why';e.textContent=q.f;n.className='btn';n.id='nx';n.textContent=T().next;n.onclick=next;
@@ -254,6 +257,12 @@ function answer(b,q){
   if(g.pos<q.a.length){tone([440+g.pos*60]);return}}
  else b.classList.add('yes');
  right(q,x);
+}
+/* Nedteljing i kroppsøving. timer blir stoppa når barnet går vidare eller ut. */
+function count(q){
+ const b=$('#ror'),k=$('.klokke'),end=performance.now()+q.s*1000;b.textContent=T().rorOk;b.onclick=()=>{if(!g.lock){clearTimeout(timer);right(q)}};
+ const tick=()=>{const left=Math.max(0,end-performance.now());k.querySelector('b').textContent=Math.ceil(left/1000);k.style.setProperty('--p',1-left/q.s/1000);
+  if(left)timer=setTimeout(tick,200);else right(q)};tick();
 }
 function match(b,q){
  if(g.lock||b.classList.contains('yes'))return;
