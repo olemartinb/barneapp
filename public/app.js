@@ -44,22 +44,30 @@ const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=rnd(0,i);[a[i],a[j]
 const range=(a,b)=>[...Array(b-a+1)].map((_,i)=>a+i);
 const near=(a,n,min=0)=>{const c=mix([a-1,a+1,a-2,a+2,a+3].filter(x=>x>=min)).slice(0,n-1);return mix([a,...c]).map(String)};
 const cs=(s,l)=>l?s:s.toLocaleUpperCase('nb');
-const MAKE={
- tel:l=>mix(l?range(9,20):range(2,10)).slice(0,N).map(n=>({t:T().qTel,v:{k:'items',n,p:pick(['fisk','eple','egg','ball','sopp','sau'])},o:near(n,3+l,1),a:String(n)})),
- sum:l=>{const seen=new Set,r=[];while(r.length<N){const m=r.length%2,x=[rnd(3,10),rnd(8,20),rnd(20,100),rnd(100,1000)][l],y=l==0?rnd(1,x-1):l==1?rnd(2,Math.min(9,x-1)):rnd(5,x-5);
-  const q=m?[x,y]:[x-y,y],k=q+'|'+m;if(seen.has(k))continue;seen.add(k);const a=m?x-y:x;
-  r.push({t:T().qSum,v:{k:'sum',a:q[0],b:q[1],op:m?'−':'+',help:!l,dots:l<2},...(l<2?{o:near(a,3+l)}:{k:'tal'}),a:String(a)})}return r},
- gonge:l=>{const seen=new Set,r=[];while(r.length<N){const d=l>2&&r.length%2,a=l>2?rnd(2,10):pick([2,3,4,5,10]),b=rnd(2,10),k=[a,b,d]+'';if(seen.has(k))continue;seen.add(k);
-  r.push({t:T().qSum,v:{k:'sum',a:d?a*b:a,b:d?a:b,op:d?':':'·'},k:'tal',a:String(d?b:a*b)})}return r},
- max:l=>range(1,N).map(i=>{let o;if(l){const d=rnd(1,8),e=rnd(d+1,9);o=[d*10+e,e*10+d];while(o.length<4){const x=rnd(11,99);o.includes(x)||o.push(x)}}else o=mix(range(1,20)).slice(0,3);
-  const lo=i%2==0;return{t:lo?T().qMin:T().qMax,v:{k:'none'},o:mix(o).map(String),a:String(Math[lo?'min':'max'](...o))}}),
- first:l=>mix(Object.keys(WORDS).filter(w=>!SILENT[S.sp].includes(w))).slice(0,N).map(w=>{const a=W(w)[0];
-  return{t:T().qFirst,w,v:{k:'pic',p:w},o:mix([a,...mix([...'abefhikmnoprstå'].filter(x=>x!=a)).slice(0,2+l)]).map(x=>cs(x,l)),a:cs(a,l)}}),
- build:l=>mix(Object.keys(WORDS).filter(w=>l?W(w).length>3:W(w).length<5)).slice(0,N).map(w=>{const a=cs(W(w),l),x=l?[pick([...'aeimnorst'].filter(c=>!a.includes(c)))]:[];
-  let o;do o=mix([...a,...x]);while(o.join('').startsWith(a));return{t:T().qBuild,v:{k:'pic',p:w},b:1,o,a}}),
- read:l=>mix(Object.keys(WORDS)).slice(0,N).map(w=>{const a=W(w),sc=x=>(x[0]==a[0]?-2:0)+Math.abs(x.length-a.length)+Math.random()*2.5;
+/* ONE lagar éi oppgåve ut frå få verdiar, så ho kan byggjast opp att når ho kjem til repetisjon. GEN vel verdiane til ein ny runde. */
+const calc=(a,op,b)=>op=='+'?a+b:op=='−'?a-b:op==':'?a/b:a*b;
+const ONE={
+ tel:(l,n)=>({t:T().qTel,v:{k:'items',n:+n,p:pick(['fisk','eple','egg','ball','sopp','sau'])},o:near(+n,3+l,1),a:String(n)}),
+ sum:(l,x,op,y)=>{const a=calc(+x,op,+y);return{t:T().qSum,v:{k:'sum',a:+x,b:+y,op,help:!l,dots:l<2},...(l<2?{o:near(a,3+l)}:{k:'tal'}),a:String(a)}},
+ gonge:(l,x,op,y)=>({t:T().qSum,v:{k:'sum',a:+x,b:+y,op},k:'tal',a:String(calc(+x,op,+y))}),
+ max:(l,lo,...o)=>({t:lo=='min'?T().qMin:T().qMax,v:{k:'none'},o:mix(o).map(String),a:String(Math[lo](...o))}),
+ first:(l,w)=>{const a=W(w)[0];
+  return{t:T().qFirst,w,v:{k:'pic',p:w},o:mix([a,...mix([...'abefhikmnoprstå'].filter(x=>x!=a)).slice(0,2+l)]).map(x=>cs(x,l)),a:cs(a,l)}},
+ build:(l,w)=>{const a=cs(W(w),l),x=l?[pick([...'aeimnorst'].filter(c=>!a.includes(c)))]:[];
+  let o;do o=mix([...a,...x]);while(o.join('').startsWith(a));return{t:T().qBuild,v:{k:'pic',p:w},b:1,o,a}},
+ read:(l,w)=>{const a=W(w),sc=x=>(x[0]==a[0]?-2:0)+Math.abs(x.length-a.length)+Math.random()*2.5;
   const c=Object.keys(WORDS).filter(x=>x!=w).map(x=>[sc(W(x)),W(x)]).sort((p,q)=>p[0]-q[0]).slice(0,2+l).map(x=>x[1]);
-  return{t:T().qRead,v:{k:'pic',p:w},o:mix([a,...c]).map(x=>cs(x,l)),a:cs(a,l)}})
+  return{t:T().qRead,v:{k:'pic',p:w},o:mix([a,...c]).map(x=>cs(x,l)),a:cs(a,l)}}
+};
+const many=f=>{const seen=new Set,r=[];while(r.length<N){const a=f(r.length),k=a+'';if(!seen.has(k)){seen.add(k);r.push(a)}}return r};
+const GEN={
+ tel:l=>mix(l?range(9,20):range(2,10)).slice(0,N).map(n=>[n]),
+ sum:l=>many(i=>{const m=i%2,x=[rnd(3,10),rnd(8,20),rnd(20,100),rnd(100,1000)][l],y=l==0?rnd(1,x-1):l==1?rnd(2,Math.min(9,x-1)):rnd(5,x-5);return m?[x,'−',y]:[x-y,'+',y]}),
+ gonge:l=>many(i=>{const a=l>2?rnd(2,10):pick([2,3,4,5,10]),b=rnd(2,10);return l>2&&i%2?[a*b,':',a]:[a,'·',b]}),
+ max:l=>range(1,N).map(i=>{let o;if(l){const d=rnd(1,8),e=rnd(d+1,9);o=[d*10+e,e*10+d];while(o.length<4){const x=rnd(11,99);o.includes(x)||o.push(x)}}else o=mix(range(1,20)).slice(0,3);return[i%2?'max':'min',...o]}),
+ first:()=>mix(Object.keys(WORDS).filter(w=>!SILENT[S.sp].includes(w))).slice(0,N).map(w=>[w]),
+ build:l=>mix(Object.keys(WORDS).filter(w=>l?W(w).length>3:W(w).length<5)).slice(0,N).map(w=>[w]),
+ read:()=>mix(Object.keys(WORDS)).slice(0,N).map(w=>[w])
 };
 /* Spel som appen lagar sjølv, med kva trinn dei gjeld for */
 const GAMES=[['tel','matematikk',1,2,pic('eple')],['sum','matematikk',1,4,'<span>+ −</span>'],['max','matematikk',1,2,'<span>3 &lt; 8</span>'],['gonge','matematikk',3,5,'<span>3 · 4</span>'],
@@ -69,23 +77,52 @@ const DATA={};
 const load=n=>DATA[n]??=fetch(`innhald/trinn-${n}.json`).then(r=>r.ok?r.json():Promise.reject()).then(d=>d.sett||[]).catch(()=>{delete DATA[n];return[]});
 const tx=x=>typeof x=='string'?x:x?.[S.sp]??x?.nn??'';
 const usable=s=>s.oppgaver.filter(q=>!q.maal||q.maal==S.sp);
-const fromSet=s=>mix(usable(s)).slice(0,N).map(q=>{
+const fromFile=q=>{
  const r={t:tx(q.sporsmal),f:tx(q.forklaring),v:{k:'none'}};
  if(q.type=='val'){const a=q.alternativ.map(tx);return{...r,o:mix(a),a:a[q.fasit]}}
  if(q.type=='tal')return{...r,k:'tal',a:String(q.fasit).replace('.',',').replace('-','−'),e:tx(q.eining)};
  if(q.type=='rekkjefolgje'){const a=q.element.map(tx);let o;do o=mix(a);while(a.length>1&&o.join('|')==a.join('|'));return{...r,k:'rekk',o,a}}
  if(q.type=='par'){const a=q.par.map(p=>p.map(tx));return{...r,k:'par',l:mix(a.map(p=>p[0])),o:mix(a.map(p=>p[1])),a}}
- return null}).filter(Boolean);
+ return null};
+
+/* ---------- Repetisjon ----------
+   S.rep: «trinn|aktivitet|verdiar» → [dag, steg]. Ei oppgåve barnet bomma på, kjem att neste dag.
+   Går ho bra då, kjem ho att etter to veker, og går ho bra igjen, er ho lært. */
+const day=()=>{const d=new Date;return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5};
+const make=(id,args)=>{
+ const a=acts().find(x=>x.id==id);if(!a)return null;
+ const set=sets.find(s=>s.id==id),raw=set&&usable(set).find(q=>q.id==args[0]),q=set?raw&&fromFile(raw):ONE[id](S.tr-1,...args);
+ return q?{...q,key:[S.tr,id,...args].join('|'),fag:a.fag,name:a.name}:null};
+const fresh=id=>{const set=sets.find(s=>s.id==id);return set?mix(usable(set)).map(q=>[q.id]):GEN[id]?.(S.tr-1)||[]};
+const due=id=>Object.entries(S.rep).filter(([k,r])=>{const[t,i]=k.split('|');return r[0]<=day()&&t==S.tr&&(!id||i==id)})
+ .sort((a,b)=>a[1][0]-b[1][0]).map(([k])=>{const[,i,...a]=k.split('|'),q=make(i,a);return q&&{...q,rep:1}}).filter(Boolean);
+/* Ein runde: opptil tre oppgåver til repetisjon, resten nye */
+const round=(id,all)=>{const d=due(all?'':id).slice(0,3),has=d.map(q=>q.key);
+ return mix([...d,...fresh(id).map(a=>make(id,a)).filter(q=>q&&!has.includes(q.key)).slice(0,N-d.length)])};
+const learn=(k,ok)=>{const r=S.rep[k];
+ if(!ok)S.rep[k]=[day()+1,0];else if(r&&r[0]<=day()){if(r[1])delete S.rep[k];else S.rep[k]=[day()+14,1]}else return;save()};
+
+/* ---------- Dagens tre: tre korte rundar i ulike fag, og så ferdig for i dag ---------- */
+const plan=()=>{
+ if(S.dag?.d==day()&&S.dag.tr==S.tr)return S.dag;
+ const a=mix(acts()).sort((x,y)=>x.st-y.st),p=a.filter((x,i)=>a.findIndex(y=>y.fag==x.fag)==i),q=[...p,...a.filter(x=>!p.includes(x))].slice(0,3);
+ return q.length<3?null:S.dag={d:day(),tr:S.tr,p:q.map(x=>x.id),n:0}};
 
 /* ---------- Tilstand ---------- */
-const KEY='lundeleik';let S={tr:1,sp:'nn',st:{},snd:true},g=null,timer=0;
-try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+/* Alt ligg på eininga. ALLE er alle barna, og S er barnet som spelar no. På lærarsida og i lærarlenkjer er S ein gjest som ikkje blir lagra. */
+const KEY='lundeleik',barn=x=>({tr:1,sp:'nn',st:{},rep:{},dag:null,namn:'',fig:'norsk',...x});
+let ALLE={cur:0,snd:true,barn:[]},S,g=null,timer=0;
+try{const d=JSON.parse(localStorage.getItem(KEY)||'{}');
+ if(Array.isArray(d.barn)&&d.barn.length)ALLE={...ALLE,...d,barn:d.barn.map(barn)};
+ else{const{snd=true,...x}=d;ALLE={cur:0,snd,barn:[barn(x)]}}}catch{}
+if(!ALLE.barn.length)ALLE.barn=[barn()];
+const me=()=>S=ALLE.barn[ALLE.cur]??ALLE.barn[ALLE.cur=0];me();
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ALLE))}catch{}};
 const app=document.getElementById('app'),live=document.getElementById('live'),dlg=document.getElementById('adult'),$=q=>app.querySelector(q);
 
 /* ---------- Lyd ---------- */
 let ac;
-const tone=(fs,d=.13)=>{if(!S.snd)return;try{ac??=new(window.AudioContext||window.webkitAudioContext);ac.resume();fs.forEach((f,i)=>{const o=ac.createOscillator(),v=ac.createGain(),t=ac.currentTime+i*d;o.type='triangle';o.frequency.value=f;v.gain.setValueAtTime(.16,t);v.gain.exponentialRampToValueAtTime(.001,t+d*2);o.connect(v).connect(ac.destination);o.start(t);o.stop(t+d*2)})}catch{}};
+const tone=(fs,d=.13)=>{if(!ALLE.snd)return;try{ac??=new(window.AudioContext||window.webkitAudioContext);ac.resume();fs.forEach((f,i)=>{const o=ac.createOscillator(),v=ac.createGain(),t=ac.currentTime+i*d;o.type='triangle';o.frequency.value=f;v.gain.setValueAtTime(.16,t);v.gain.exponentialRampToValueAtTime(.001,t+d*2);o.connect(v).connect(ac.destination);o.start(t);o.stop(t+d*2)})}catch{}};
 /* ---------- Skjermar ---------- */
 let sets=[],lastFag='';
 const swap=f=>document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&app.childElementCount&&!document.hidden?document.startViewTransition(f).ready.catch(()=>{}):f();
@@ -99,15 +136,16 @@ const parent=f=>inFag(f).length>1?'fag-'+f:'';
 const go=h=>{if(location.hash.slice(1)==h)route();else location.hash=h};
 function home(){
  const all=acts(),fag=Object.keys(FAG).filter(f=>all.some(a=>a.fag==f));
- const top=`<header class="top"><button class="trb" id="tr">${S.tr}. trinn${ico('<path d="m6 9 6 6 6-6"/>')}</button><div class="sp" role="group" aria-label="${T().lang}">${[['nn','Nynorsk'],['nb','Bokmål']].map(([k,x])=>`<button id="sp${k}" aria-pressed="${k==S.sp}">${x}</button>`).join('')}</div></header>`;
- const y=young(),n=built(),next=[...all].sort((a,b)=>a.st-b.st)[0];
+ const top=`<header class="top"><button class="trb" id="tr" aria-label="${T().who} ${esc(S.namn)} ${S.tr}. trinn">${shape(S.fig,1,S.fig+' fig')}<span>${S.tr}. trinn</span>${ico('<path d="m6 9 6 6 6-6"/>')}</button><div class="sp" role="group" aria-label="${T().lang}">${[['nn','Nynorsk'],['nb','Bokmål']].map(([k,x])=>`<button id="sp${k}" aria-pressed="${k==S.sp}">${x}</button>`).join('')}</div></header>`;
+ const y=young(),n=built(),p=plan();
+ const dag=p?`<${p.n<3?'button':'div'} class="go" id="go"><b>${p.n<3?T().dag:T().dagDone}<small>${p.n<3?T().dagSub:T().dagBye}</small></b><span class="bl" role="img" aria-label="${T().dagN(p.n)}">${[0,1,2].map(i=>`<i class="${i<p.n?'on':''}"></i>`).join('')}</span></${p.n<3?'button':'div'}>`:'';
  const vt=f=>f==lastFag?' style="view-transition-name:fagform"':'';
  const tile=f=>{if(y)return`<button class="ft ${f}" data-f="${f}">${f=='samfunnsfag'?T().samfunn:T()[f]}${shape(f,1).replace('<svg','<svg'+vt(f))}</button>`;
   const a=inFag(f),nx=[...a].sort((p,q)=>p.st-q.st)[0],sum=a.reduce((m,x)=>m+x.st,0);
   return`<button class="ft ${f}" data-f="${f}"><b>${T()[f]}</b><small>${esc(nx.name)}</small><span class="bl" role="img" aria-label="${T().blocks(sum,a.length*3)}">${range(1,a.length*3).map(i=>`<i class="${i<=sum?'on':''}"></i>`).join('')}</span>${shape(f).replace('<svg','<svg'+vt(f))}</button>`};
- app.innerHTML=`<div class="page ${size()}"><h1 class="sr">${T().title}</h1>${top}<main class="bento">${hero(n,n,T().yours)}${fag.map(tile).join('')}${!y&&next?`<button class="go" id="go"><b><small>${T().cont}</small>${esc(next.name)}</b><span>${I.back}</span></button>`:''}</main><button class="adult" id="ad">${T().adult}</button></div>`;
+ app.innerHTML=`<div class="page ${size()}"><h1 class="sr">${T().title}</h1>${top}${dag?`<div class="dagrad">${dag}</div>`:''}<main class="bento">${hero(n,n,T().yours)}${fag.map(tile).join('')}</main><button class="adult" id="ad">${T().adult}</button></div>`;
  app.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{app.querySelectorAll('.shape').forEach(x=>x.style.viewTransitionName='');b.querySelector('.shape').style.viewTransitionName='fagform';lastFag=b.dataset.f;go(target(lastFag))});
- $('#tr').onclick=pickTr;$('#ad').onclick=adult;if($('#go'))$('#go').onclick=()=>go(next.id);
+ $('#tr').onclick=who;$('#ad').onclick=adult;if(p&&p.n<3)$('#go').onclick=()=>go('dagens');
  ['nn','nb'].forEach(l=>$('#sp'+l).onclick=()=>{S.sp=l;save();setLang();home();$('#sp'+l).focus()});
 }
 function fagPage(f){
@@ -116,16 +154,55 @@ function fagPage(f){
  $('#bk').onclick=()=>go('');app.querySelectorAll('.act').forEach(b=>b.onclick=()=>go(b.id.slice(2)));
 }
 const TRF=['norsk','matematikk','engelsk','samfunnsfag','naturfag','norsk','matematikk'];
-function pickTr(){
- dlg.innerHTML=`<h2 id="ah">${T().pickTr}</h2><div class="trs">${TRF.map((f,i)=>`<button class="${f}" aria-label="${i+1}. trinn" aria-pressed="${S.tr==i+1}">${i+1}</button>`).join('')}</div>`;
- dlg.querySelectorAll('.trs button').forEach((b,i)=>b.onclick=()=>{S.tr=i+1;save();dlg.close();route()});dlg.showModal();
+const trs=n=>`<div class="trs">${TRF.map((f,i)=>`<button type="button" class="${f}" aria-label="${i+1}. trinn" aria-pressed="${n==i+1}">${i+1}</button>`).join('')}</div>`;
+/* Kven spelar, og på kva trinn */
+function who(){
+ dlg.innerHTML=`<h2 id="ah">${T().who}</h2><div class="kids">${ALLE.barn.map((b,i)=>`<button class="kid" data-i="${i}" aria-pressed="${i==ALLE.cur}">${shape(b.fig,1,b.fig+' fig')}<b>${esc(b.namn)||T().kid(i+1)}</b><small>${b.tr}. trinn</small></button>`).join('')}</div>
+ <div class="btns"><button class="btn alt" id="ed">${T().edit}</button>${ALLE.barn.length<6?`<button class="btn alt" id="nw">${T().addKid}</button>`:''}</div><h3>${T().pickTr}</h3>${trs(S.tr)}`;
+ dlg.querySelectorAll('.kid').forEach(b=>b.onclick=()=>{ALLE.cur=+b.dataset.i;save();me();setLang();dlg.close();route()});
+ dlg.querySelectorAll('.trs button').forEach((b,i)=>b.onclick=()=>{S.tr=i+1;save();dlg.close();route()});
+ dlg.querySelector('#ed').onclick=()=>kidForm(S);if(dlg.querySelector('#nw'))dlg.querySelector('#nw').onclick=()=>kidForm();
+ if(!dlg.open)dlg.showModal();
+}
+function kidForm(b){
+ const used=ALLE.barn.map(x=>x.fig),k=b?{...b}:barn({sp:S.sp,fig:Object.keys(FAG).find(f=>!used.includes(f))||'norsk'});
+ dlg.innerHTML=`<form><h2 id="ah">${b?T().edit:T().addKid}</h2><label>${T().kidName}<input id="nm" maxlength="14" autocomplete="off" value="${esc(k.namn)}"></label><h3>${T().kidFig}</h3><div class="figs">${Object.keys(FAG).map((f,i)=>`<button type="button" data-f="${f}" aria-label="${T().fig(i+1)}" aria-pressed="${f==k.fig}">${shape(f,1,f+' fig')}</button>`).join('')}</div>
+ ${b?'':`<h3>${T().pickTr}</h3>${trs(k.tr)}`}<div class="btns"><button class="btn">${T().saveKid}</button><button type="button" class="btn alt" id="cl">${T().cancel}</button>${b&&ALLE.barn.length>1?`<button type="button" class="btn alt" id="rm">${T().rmKid}</button>`:''}</div></form>`;
+ const one=(q,f)=>dlg.querySelectorAll(q).forEach((x,i,all)=>x.onclick=()=>{f(x,i);all.forEach(y=>y.setAttribute('aria-pressed',y==x))});
+ one('.figs button',x=>k.fig=x.dataset.f);one('.trs button',(x,i)=>k.tr=i+1);
+ dlg.querySelector('form').onsubmit=e=>{e.preventDefault();k.namn=dlg.querySelector('#nm').value.trim();
+  if(b)Object.assign(b,k);else ALLE.cur=ALLE.barn.push(k)-1;save();me();setLang();dlg.close();route()};
+ dlg.querySelector('#cl').onclick=who;
+ const rm=dlg.querySelector('#rm');if(rm)rm.onclick=()=>{if(!rm.dataset.ok){rm.dataset.ok=1;rm.textContent=T().rmSure;return}
+  ALLE.barn.splice(ALLE.barn.indexOf(b),1);ALLE.cur=0;save();me();setLang();dlg.close();route()};
 }
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const setLang=()=>document.documentElement.lang=S.sp;
 function adult(){
- dlg.innerHTML=`<h2 id="ah">${T().adult}</h2>${T().adultT.map(x=>`<p>${x}</p>`).join('')}<div class="btns"><button class="btn alt" id="sn">${S.snd?T().soundOn:T().soundOff}</button><button class="btn alt" id="rs">${T().reset}</button><button class="btn" id="cl">${T().close}</button></div>`;
- dlg.querySelector('#rs').onclick=e=>{S.st={};save();e.target.textContent=T().resetDone;home()};
- dlg.querySelector('#sn').onclick=e=>{S.snd=!S.snd;save();e.target.textContent=S.snd?T().soundOn:T().soundOff};
+ dlg.innerHTML=`<h2 id="ah">${T().adult}</h2>${T().adultT.map(x=>`<p>${x}</p>`).join('')}<div class="btns"><button class="btn alt" id="sn">${ALLE.snd?T().soundOn:T().soundOff}</button><button class="btn alt" id="la">${T().teach}</button><button class="btn alt" id="rs">${T().reset}</button><button class="btn" id="cl">${T().close}</button></div>`;
+ dlg.querySelector('#rs').onclick=e=>{S.st={};S.rep={};S.dag=null;save();e.target.textContent=T().resetDone;home()};
+ dlg.querySelector('#la').onclick=()=>{dlg.close();go('laerar')};
+ dlg.querySelector('#sn').onclick=e=>{ALLE.snd=!ALLE.snd;save();e.target.textContent=ALLE.snd?T().soundOn:T().soundOff};
+ dlg.querySelector('#cl').onclick=()=>dlg.close();dlg.showModal();
+}
+/* ---------- For lærarar: lenkje rett til eitt oppgåvesett, utan konto ---------- */
+const linkTo=id=>location.href.split('#')[0]+`#o-${S.tr}-${S.sp}-${id}`;
+function teacher(){
+ app.innerHTML=`<div class="page laerar"><header class="top"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button><div class="sp" role="group" aria-label="${T().lang}">${[['nn','Nynorsk'],['nb','Bokmål']].map(([k,x])=>`<button data-l="${k}" aria-pressed="${k==S.sp}">${x}</button>`).join('')}</div></header>
+ <main class="in"><h1>${T().teach}</h1><p>${T().teachT}</p>${trs(S.tr)}${Object.keys(FAG).filter(f=>inFag(f).length).map(f=>`<h2>${T()[f]}</h2><ul>${inFag(f).map(a=>`<li><span>${esc(a.name)}</span><button class="btn" data-id="${esc(a.id)}" aria-label="${T().link}: ${esc(a.name)}">${T().link}</button></li>`).join('')}</ul>`).join('')}</main></div>`;
+ $('#bk').onclick=()=>go('');
+ app.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{S.sp=b.dataset.l;setLang();teacher();$(`[data-l=${S.sp}]`).focus()});
+ app.querySelectorAll('.trs button').forEach((b,i)=>b.onclick=async()=>{S.tr=i+1;const s=S,d=await load(i+1);if(S!=s||S.tr!=i+1||location.hash!='#laerar')return;sets=d;teacher();app.querySelectorAll('.trs button')[i].focus()});
+ app.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>share(b.dataset.id));
+}
+let qrLib;
+const loadQr=()=>qrLib??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='qr.js';s.onload=ok;s.onerror=()=>{qrLib=null;s.remove();no()};document.head.append(s)});
+function share(id){
+ const a=acts().find(x=>x.id==id),u=linkTo(id);
+ dlg.innerHTML=`<h2 id="ah">${esc(a.name)}</h2><p>${S.tr}. trinn · ${T()[a.fag]}</p><div class="qr" role="img" aria-label="${T().qr}"></div><input id="lk" readonly aria-label="${T().link}" value="${esc(u)}"><div class="btns"><button class="btn" id="cp">${T().copy}</button><button class="btn alt" id="cl">${T().close}</button></div>`;
+ const box=dlg.querySelector('.qr'),inp=dlg.querySelector('#lk');
+ loadQr().then(()=>{const q=qrcode(0,'M');q.addData(u);q.make();box.innerHTML=q.createSvgTag({scalable:true,margin:4})}).catch(()=>box.remove());
+ dlg.querySelector('#cp').onclick=async e=>{const b=e.currentTarget;let ok=true;try{await navigator.clipboard.writeText(u)}catch{inp.select();ok=document.execCommand('copy')}b.textContent=ok?T().copied:T().copyNo};
  dlg.querySelector('#cl').onclick=()=>dlg.close();dlg.showModal();
 }
 function visual(v){
@@ -136,15 +213,15 @@ function visual(v){
 }
 const HINT={rekk:'hRekk',par:'hPar'};
 function play(){
- const q=g.qs[g.i],btn=(x,c='')=>`<button class="opt ${c}">${esc(x)}</button>`,long=q.o?.some(x=>[...x].length>7);
+ const q=g.qs[g.i],f=q.fag,btn=(x,c='')=>`<button class="opt ${c}">${esc(x)}</button>`,long=q.o?.some(x=>[...x].length>7);
  const body=q.k=='tal'?`<div class="num"><output id="num"></output><span>${esc(q.e||'')}</span></div><div class="pad">${[1,2,3,4,5,6,7,8,9,0,...(/^−/.test(q.a)?['−']:[]),...(/,/.test(q.a)||q.e?[',']:[])].map(x=>`<button class="opt" data-n="${x}">${x}</button>`).join('')}<button class="opt del ${/^−/.test(q.a)||/,/.test(q.a)||q.e?'':'w'}" data-n="del" aria-label="${T().del}">${I.del}</button><button class="opt ok" data-n="ok">OK</button></div>`
   :q.k=='par'?`<div class="pairs"><div>${q.l.map(x=>btn(x,'L')).join('')}</div><div>${q.o.map(x=>btn(x,'R')).join('')}</div></div>`
   :`<div class="opts ${q.b?'let':q.k=='rekk'||long?'text':''}">${q.o.map(x=>btn(x)).join('')}</div>`;
- app.innerHTML=`<div class="page fagbg ${size()} ${g.fag}"><header class="bar"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button><div>${young()?'':`<span>${esc(g.name)}</span>`}<div class="pbs" role="img" aria-label="${T().step(g.i+1,g.qs.length)}">${g.qs.map((_,i)=>`<i class="${i<g.i?'done':i==g.i?'now':''}"></i>`).join('')}</div></div><span class="ib gap"></span></header>
- <section class="q">${visual(q.v)}<h3 tabindex="-1" class="${q.t.length>45?'lg':''}">${esc(q.t)}</h3>
+ app.innerHTML=`<div class="page fagbg ${size()} ${f}"><header class="bar"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button><div>${young()?'':`<span>${esc(q.name)}</span>`}<div class="pbs" role="img" aria-label="${T().step(g.i+1,g.qs.length)}">${g.qs.map((_,i)=>`<i class="${i<g.i?'done':i==g.i?'now':''}"></i>`).join('')}</div></div><span class="ib gap"></span></header>
+ <section class="q">${q.rep?`<p class="rep">${T().rep}</p>`:''}${visual(q.v)}<h3 tabindex="-1" class="${q.t.length>45?'lg':''}">${esc(q.t)}</h3>
  ${HINT[q.k]?`<p class="hint">${T()[HINT[q.k]]}</p>`:''}${q.b?'<div class="slots"></div>':''}<p class="msg"></p></section>
- <section class="panel">${young()?`<div class="peek">${shape(g.fag,1)}</div>`:''}${body}</section></div>`;
- $('#bk').onclick=()=>go(parent(g.fag));
+ <section class="panel">${young()?`<div class="peek">${shape(f,1)}</div>`:''}${body}</section></div>`;
+ $('#bk').onclick=()=>go(g.dag||S.gjest?'':parent(g.fag));
  app.querySelectorAll('.items button').forEach(b=>b.onclick=()=>b.classList.toggle('hit'));
  app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>q.k=='tal'?key(b.dataset.n):q.k=='par'?match(b,q):answer(b,q));
  if(q.b)slots(q);
@@ -162,6 +239,7 @@ function wrong(b){
  const h=$('#help');if(h)h.hidden=false;tell(pick(T().no));
 }
 function right(q,x){
+ learn(q.key,!g.miss);
  g.lock=1;tone([523,659,784]);tell(pick(T().ok)+(q.w?' '+x+' – '+cs(W(q.w),S.tr-1):''));
  $('.pbs .now').className='done new';react('yay');rain(16);
  if(!q.f){timer=setTimeout(next,1600);return}
@@ -201,28 +279,34 @@ addEventListener('keydown',e=>{if(!document.getElementById('num')||dlg.open||e.c
 function next(){
  clearTimeout(timer);g.i++;g.pos=g.miss=g.lock=0;
  if(g.i<g.qs.length)return play();
- g.done=g.err<2?3:g.err<4?2:1;const k=g.id+'-'+g.tr;g.from=built();S.st[k]=Math.max(S.st[k]||0,g.done);save();end();
+ g.done=g.err<2?3:g.err<4?2:1;const k=g.id+'-'+g.tr;g.from=built();S.st[k]=Math.max(S.st[k]||0,g.done);if(g.dag)S.dag.n=g.dag;save();end();
 }
 function end(){
- const n=built();
- app.innerHTML=`<section class="page end fagbg ${size()} ${g.fag}"><h2 tabindex="-1">${n==CASTLE.length?T().endAll:T().endH}</h2>${hero(n,g.from)}<div>${blocks(g.done)}</div><p>${T().round(g.done)}</p><div class="btns"><button class="btn" id="ag">${T().again}</button><button class="btn alt" id="hm">${T().home}</button></div></section>`;
- $('#ag').onclick=()=>start(g.id);$('#hm').onclick=()=>go(parent(g.fag));
+ const n=built(),last=g.dag==3,h=last?T().dagDone:S.gjest?T().endG:n==CASTLE.length?T().endAll:T().endH;
+ app.innerHTML=`<section class="page end fagbg ${size()} ${g.fag}"><h2 tabindex="-1">${h}</h2>${S.gjest?shape(g.fag,1,'stor-fig'):hero(n,g.from)}<div>${blocks(g.done)}</div><p>${last?T().dagBye:g.dag?T().dagN(g.dag):T().round(g.done)}</p><div class="btns">${last?'':`<button class="btn" id="ag">${g.dag?T().dagNext:T().again}</button>`}<button class="btn ${last?'':'alt'}" id="hm">${S.gjest?T().toApp:T().home}</button></div></section>`;
+ if(!last)$('#ag').onclick=()=>g.dag?go('dagens'):start(g.id);$('#hm').onclick=()=>go(g.dag||S.gjest?'':parent(g.fag));
  scrollTo(0,0);$('.end h2').focus({preventScroll:true});tone([523,659,784,1047],.16);rain(40);
 }
-function start(id){
- clearTimeout(timer);const a=acts().find(x=>x.id==id),set=sets.find(s=>s.id==id);
- const qs=!a?[]:set?fromSet(set):MAKE[id](S.tr-1);
+/* dag: kva for ein av dei tre rundane i Dagens tre dette er */
+function start(id,dag=0){
+ clearTimeout(timer);const a=acts().find(x=>x.id==id),qs=a?round(id,dag):[];
  if(!qs.length){go('');return}
- g={id,fag:a.fag,tr:S.tr,sp:S.sp,name:a.name,qs,i:0,pos:0,miss:0,err:0,lock:0};play()}
+ g={h:location.hash,id,dag,fag:a.fag,tr:S.tr,qs,i:0,pos:0,miss:0,err:0,lock:0};play()}
+function daily(){const p=plan();if(!p||p.n>2){go('');return}
+ const a=acts();start(a.some(x=>x.id==p.p[p.n])?p.p[p.n]:a[0]?.id,p.n+1)}
+/* Set S ut frå adressa: gjest på lærarsida og i lærarlenkjer (#o-trinn-målform-sett), elles barnet som spelar */
+const enter=()=>{const h=location.hash.slice(1),m=/^o-([1-7])-(nn|nb)-([a-z0-9-]+)$/.exec(h);
+ if(m)S=barn({tr:+m[1],sp:m[2],gjest:1});else if(h=='laerar'){const o=me();S=barn({tr:o.tr,sp:o.sp,gjest:1})}else me();
+ setLang();return m?m[3]:h};
 async function route(){
  clearTimeout(timer);if(dlg.open)dlg.close();g=null;
- const id=location.hash.slice(1),tr=S.tr,d=await load(tr);if(tr!=S.tr||id!=location.hash.slice(1))return;
+ const h=location.hash,id=enter(),s=S,tr=S.tr,d=await load(tr);if(s!=S||tr!=S.tr||h!=location.hash)return;
  sets=d;const f=id.slice(4);
- swap(()=>{if(id!=location.hash.slice(1))return;scrollTo(0,0);if(!id)home();else if(id.startsWith('fag-')&&Object.hasOwn(FAG,f)&&inFag(f).length)fagPage(f);else start(id)})}
+ swap(()=>{if(h!=location.hash)return;scrollTo(0,0);if(!id)home();else if(id=='dagens')daily();else if(id=='laerar')teacher();else if(id.startsWith('fag-')&&Object.hasOwn(FAG,f)&&inFag(f).length)fagPage(f);else start(id)})}
 addEventListener('hashchange',route);
 const hot=window.claude?.hot;
 hot?.snapshot?.(()=>({g}));
-const boot=async d=>{if(d?.g?.qs&&d.g.id==location.hash.slice(1)){g=d.g;S.tr=g.tr;S.sp=g.sp;setLang();g.pos=0;sets=await load(g.tr);if(g.done)end();else if(g.lock)next();else play()}else route()};
+const boot=async d=>{if(d?.g?.qs&&d.g.h==location.hash){enter();sets=await load(S.tr);if(S.tr!=d.g.tr)return route();g=d.g;g.pos=0;if(g.done)end();else if(g.lock)next();else play()}else route()};
 setLang();
 hot?.ready?hot.ready(boot):boot(hot?.data);
 if('serviceWorker'in navigator&&!window.claude&&location.protocol=='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
