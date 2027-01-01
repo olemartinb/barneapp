@@ -378,9 +378,9 @@ function nyKlasse(){
 async function klasseKode(s){const k=KODE(s);if(ALLE.kl.some(c=>c.k==k))return'';if(k.length!=16)return apiFeil(404);
  try{const r=await api('GET','klasse',k);if(r.s!=200)return apiFeil(r.s);ALLE.kl.push({k,namn:T().klasse+' '+(ALLE.kl.length+1),e:{}});skriv();return''}catch{return apiFeil(0)}}
 /* ---------- Kompetansemål ----------
-   innhald/maal.json har måla i kvar læreplan; kvart sett har koden til måla det øver på i kompetansemaal.km */
+   innhald/maal.json og maal-fag.json har måla i kvar læreplan; kvart sett har koden til måla det øver på i kompetansemaal.km */
 let MAAL=null,maalL;
-const maala=()=>maalL??=fetch('innhald/maal.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>MAAL=d).catch(()=>{maalL=null});
+const maala=()=>maalL??=Promise.all(['maal','maal-fag'].map(f=>fetch(`innhald/${f}.json`).then(r=>r.ok?r.json():Promise.reject()))).then(([a,b])=>MAAL={...a,sett:[...a.sett,...b.sett]}).catch(()=>{maalL=null});
 const maalSteg=f=>MAAL?.sett.filter(x=>x.fag==f&&x.etter>=S.tr).sort((a,b)=>a.etter-b.etter)[0];
 const kmFor=a=>sets.find(s=>s.id==a.id)?.kompetansemaal?.km||MAAL?.spel[a.id]?.[maalSteg(a.fag)?.etter]||[];
 const maalFor=a=>maalSteg(a.fag)?.maal.filter(m=>kmFor(a).includes(m.km))||[];

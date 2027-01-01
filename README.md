@@ -23,7 +23,7 @@ Vanleg nettapp utan byggjesteg, reklame eller sporing. Alt blir lagra på eining
 - `public/innhald/trinn-1.json` til `trinn-7.json`: oppgåvene for kvart trinn
 - `public/hjelp.js`: hjelp til spela appen lagar sjølv. Test: `node test/hjelp.mjs`
 - `public/innhald/fag-1.json` til `fag-7.json`: lesetekstane (sett med feltet `tekst`) og KRLE, musikk, mat og helse, kunst og handverk
-- `public/innhald/maal.json`: kompetansemåla i læreplanane, med korte omskrivingar og kodane til Udir. Kvart oppgåvesett har kodane det øver på i `kompetansemaal.km`
+- `public/innhald/maal.json` og `maal-fag.json`: kompetansemåla i læreplanane, med korte omskrivingar og kodane til Udir. Kvart oppgåvesett har kodane det øver på i `kompetansemaal.km`
 - `public/innhald/land.json` og `public/flagg/`: land og flagg
 - `src/worker.js`: lagringa på nett, `/api/`
 - `public/stil.css`: utsjånad, med fargane øvst

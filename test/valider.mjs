@@ -16,11 +16,11 @@ for(let n=1;n<8;n++)for(const fil of['trinn','fag']){const f=`${dir}/${fil}-${n}
    else if(q.type=='par'){q.par.flat().forEach(x=>tekst(x,m,w));ulike(q.par.map(p=>p[0]),w);ulike(q.par.map(p=>p[1]),w)}
    else if(q.type=='rorsle'){if(!q.ikon||q.sekund&&!(q.sekund>=5&&q.sekund<=60))e(w,'rorsle')}
    else e(w,'ukjent type',q.type)}}}
-/* Minst 30 oppgåver per fag, trinn og målform, hjelp på alt som ikkje er rørsle, og gyldige kompetansemål */
-const maal=JSON.parse(fs.readFileSync(`${dir}/maal.json`)),steg=new Map(maal.sett.map(x=>[x.plan+x.etter,new Set(x.maal.map(m=>m.km))]));
+/* Minst 30 oppgåver per fag i trinn-N.json, trinn og målform, hjelp på alt som ikkje er rørsle, og gyldige kompetansemål */
+const maal={sett:['maal','maal-fag'].flatMap(f=>JSON.parse(fs.readFileSync(`${dir}/${f}.json`)).sett)},steg=new Map(maal.sett.map(x=>[x.plan+x.etter,new Set(x.maal.map(m=>m.km))]));
 maal.sett.forEach(x=>x.maal.forEach(m=>tekst(m,0,m.km)));
-for(let n=1;n<8;n++){const d=JSON.parse(fs.readFileSync(`${dir}/trinn-${n}.json`));
- for(const f of FAG)for(const l of['nn','nb']){const c=d.sett.filter(s=>s.fag==f).flatMap(s=>s.oppgaver).filter(q=>!q.maal||q.maal==l).length;if(c<30)e(f,n,l,'har berre',c)}
+for(let n=1;n<8;n++)for(const fil of['trinn','fag']){const d=JSON.parse(fs.readFileSync(`${dir}/${fil}-${n}.json`));
+ if(fil=='trinn')for(const f of FAG.slice(0,6))for(const l of['nn','nb']){const c=d.sett.filter(s=>s.fag==f).flatMap(s=>s.oppgaver).filter(q=>!q.maal||q.maal==l).length;if(c<30)e(f,n,l,'har berre',c)}
  for(const s of d.sett){const k=s.kompetansemaal,g=steg.get(k.kode+k.etterTrinn);if(!k.km?.length||k.km.some(x=>!g?.has(x)))e(s.id,'kompetansemål');for(const q of s.oppgaver)if(q.type!='rorsle'&&!q.hjelp&&!s.hjelp)e(q.id,'manglar hjelp')}}
 const land=JSON.parse(fs.readFileSync(`${dir}/land.json`));if(land.length!=196||new Set(land.map(x=>x[0])).size!=196)e('land.json skal ha 196 ulike land');
 for(const x of land)if(x.length!=6||!['eu','as','af','na','sa','oc'].includes(x[1])||!x[2]||!x[3]||x[5]&&!x[4]||!fs.existsSync(`${dir}/../flagg/${x[0]}.svg`))e('land',x);
