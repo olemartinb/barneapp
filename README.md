@@ -12,12 +12,15 @@ Vanleg nettapp utan byggjesteg, reklame eller sporing. Alt blir lagra på eining
 - **Framgang:** kva barnet får til i kvart fag, og kva det har svart feil på, med knapp for å øve på feila.
 - **Lagring på nett:** valfritt, med ein kode i staden for konto.
 - **Lærarmodus:** klassar med ein kode til kvar elev, oversikt over framgang, og kva som er vanskeleg for klassen.
+- **Innhald:** minst 30 oppgåver i kvart fag på kvart trinn, på nynorsk og bokmål.
+- **Læreplanmål:** lærarmodus viser kva kompetansemål kvart oppgåvesett øver på, og kva mål som manglar oppgåver.
 - **Lærarlenkjer:** `#o-<trinn>-<nn|nb>-<oppgåvesett>` opnar eitt sett utan å lagre noko. Vaksne finn lenkjer og QR-kodar under «For vaksne».
 
 
 - `public/tekst.js`: all tekst i appen, på begge målformer
 - `public/innhald/trinn-1.json` til `trinn-7.json`: oppgåvene for kvart trinn
 - `public/hjelp.js`: hjelp til spela appen lagar sjølv. Test: `node test/hjelp.mjs`
+- `public/innhald/maal.json`: kompetansemåla i læreplanane, med korte omskrivingar og kodane til Udir. Kvart oppgåvesett har kodane det øver på i `kompetansemaal.km`
 - `public/innhald/land.json` og `public/flagg/`: land og flagg
 - `src/worker.js`: lagringa på nett, `/api/`
 - `public/stil.css`: utsjånad, med fargane øvst

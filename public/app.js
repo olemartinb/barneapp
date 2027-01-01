@@ -374,14 +374,33 @@ function nyKlasse(){
 }
 async function klasseKode(s){const k=KODE(s);if(ALLE.kl.some(c=>c.k==k))return'';if(k.length!=16)return apiFeil(404);
  try{const r=await api('GET','klasse',k);if(r.s!=200)return apiFeil(r.s);ALLE.kl.push({k,namn:T().klasse+' '+(ALLE.kl.length+1),e:{}});skriv();return''}catch{return apiFeil(0)}}
+/* ---------- Kompetansemål ----------
+   innhald/maal.json har måla i kvar læreplan; kvart sett har koden til måla det øver på i kompetansemaal.km */
+let MAAL=null,maalL;
+const maala=()=>maalL??=fetch('innhald/maal.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>MAAL=d).catch(()=>{maalL=null});
+const maalSteg=f=>MAAL?.sett.filter(x=>x.fag==f&&x.etter>=S.tr).sort((a,b)=>a.etter-b.etter)[0];
+const kmFor=a=>sets.find(s=>s.id==a.id)?.kompetansemaal?.km||MAAL?.spel[a.id]?.[maalSteg(a.fag)?.etter]||[];
+const maalFor=a=>maalSteg(a.fag)?.maal.filter(m=>kmFor(a).includes(m.km))||[];
+const maalVis=a=>{const m=maalFor(a);return m.length?`<details><summary>${T().maalN(m.length)}</summary><ul>${m.map(x=>`<li>${esc(tx(x))}</li>`).join('')}</ul></details>`:''};
+function maalPage(){
+ const ut=Object.keys(FAG).map(f=>{const p=maalSteg(f);if(!p)return'';const as=inFag(f).map(a=>[a,kmFor(a)]),med=[],utan=[];
+  for(const m of p.maal){const x=as.filter(a=>a[1].includes(m.km)).map(a=>a[0]);x.length?med.push([m,x]):utan.push(m)}
+  return`<h2>${T()[f]}</h2><p>${T().maalEtter(p.plan,p.etter)} <a href="https://www.udir.no/lk20/${p.plan.toLowerCase()}/kompetansemaal-og-vurdering/${p.kv.toLowerCase()}" target="_blank" rel="noopener">${T().maalUdir}</a></p>
+  <ul class="maal">${med.map(([m,x])=>`<li><b>${esc(tx(m))}</b><span class="btns">${x.map(a=>`<button class="btn" data-id="${esc(a.id)}" aria-label="${T().link}: ${esc(a.name)}">${esc(a.name)}</button>`).join('')}</span></li>`).join('')}</ul>
+  ${utan.length?`<details><summary>${T().maalUtan(utan.length)}</summary><ul>${utan.map(m=>`<li>${esc(tx(m))}</li>`).join('')}</ul></details>`:''}`}).join('');
+ app.innerHTML=kort(1,T().maalH,MAAL?`<p>${T().maalT}</p>${trs(S.tr)}${ut}`:`<p>${T().maalFeil}</p>`);
+ $('#bk').onclick=()=>go('laerar');spraak(maalPage);
+ app.querySelectorAll('.trs button').forEach((b,i)=>b.onclick=async()=>{S.tr=ltr=i+1;const s=S,d=await load(i+1);if(S!=s||S.tr!=i+1||location.hash!='#maal')return;sets=d;maalPage();app.querySelectorAll('.trs button')[i].focus()});
+ app.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>share(b.dataset.id));
+}
 /* ---------- For lærarar: lenkje rett til eitt oppgåvesett, utan konto ---------- */
 const linkTo=(id,tr)=>location.href.split('#')[0]+`#o-${tr}-${S.sp}-${id}`;
 function teacher(){
  const knapp=(id,n,x=n)=>`<button class="btn" data-id="${esc(id)}" aria-label="${T().link}: ${esc(n)}">${x==n?T().link:x}</button>`;
  app.innerHTML=kort(1,T().teach,`<h2>${T().klassar}</h2><p>${T().klassarT}</p><div class="btns v">${ALLE.kl.map((c,i)=>`<button class="btn" data-k="${i}">${esc(c.namn)}</button>`).join('')}<button class="btn ${ALLE.kl.length?'alt':''}" id="nk">${T().nyKlasse}</button><button class="btn alt" id="hk">${T().harLaerarkode}</button><button class="btn alt" id="do">${T().dome}</button></div>
- <h2>${T().lenkjer}</h2><p>${T().teachT}</p>${trs(S.tr)}${Object.keys(FAG).filter(f=>inFag(f).length).map(f=>`<h3>${T()[f]}</h3><ul>${inFag(f).map(a=>`<li><span>${esc(a.name)}</span>${knapp(a.id,a.name)}</li>`).join('')}</ul>`).join('')}
+ <h2>${T().lenkjer}</h2><p>${T().teachT}</p><div class="btns v"><button class="btn alt" id="ma">${T().maalH}</button></div>${trs(S.tr)}${Object.keys(FAG).filter(f=>inFag(f).length).map(f=>`<h3>${T()[f]}</h3><ul>${inFag(f).map(a=>`<li><div><span>${esc(a.name)}</span>${maalVis(a)}</div>${knapp(a.id,a.name)}</li>`).join('')}</ul>`).join('')}
  <h3>${T().verda}</h3><ul>${['alle',...REG].map(r=>`<li class="tre"><span>${T().reg[r]}</span><span class="btns">${SPEL.map(m=>knapp(m+'-'+r,T()[m]+', '+T().reg[r],T()[m])).join('')}</span></li>`).join('')}</ul>`);
- $('#bk').onclick=()=>go('');spraak(teacher);
+ $('#bk').onclick=()=>go('');$('#ma').onclick=()=>go('maal');spraak(teacher);
  app.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>go('klasse-'+b.dataset.k));$('#nk').onclick=nyKlasse;$('#do').onclick=()=>go('klasse-dome');
  $('#hk').onclick=()=>kodeForm(T().harLaerarkode,T().laerarkodeInn,klasseKode,()=>{dlg.close();teacher()});
  app.querySelectorAll('.trs button').forEach((b,i)=>b.onclick=async()=>{S.tr=ltr=i+1;const s=S,d=await load(i+1);if(S!=s||S.tr!=i+1||location.hash!='#laerar')return;sets=d;teacher();app.querySelectorAll('.trs button')[i].focus()});
@@ -523,7 +542,7 @@ function daily(){const p=plan();if(!p||p.n>2){go('');return}
  const a=acts();start(a.some(x=>x.id==p.p[p.n])?p.p[p.n]:a[0]?.id,p.n+1)}
 /* Set S ut frå adressa: gjest på lærarsida og i lærarlenkjer (#o-trinn-målform-sett), elles barnet som spelar */
 const enter=()=>{const h=location.hash.slice(1),m=/^o-([1-7])-(nn|nb)-([a-z0-9-]+)$/.exec(h);
- if(m)S=barn({tr:+m[1],sp:m[2],gjest:1});else if(/^(laerar$|klasse-)/.test(h)){const o=me();S=barn({tr:ltr||o.tr,sp:lsp||o.sp,gjest:1})}else{me();ltr=lsp=0}
+ if(m)S=barn({tr:+m[1],sp:m[2],gjest:1});else if(/^(laerar$|maal$|klasse-)/.test(h)){const o=me();S=barn({tr:ltr||o.tr,sp:lsp||o.sp,gjest:1})}else{me();ltr=lsp=0}
  setLang();return m?m[3]:h};
 async function route(){
  clearTimeout(timer);if(dlg.open)dlg.close();g=null;
@@ -532,8 +551,8 @@ async function route(){
   if(x){dlg.innerHTML=`<h2 id="ah">${T().harKode}</h2><p>${x}</p><div class="btns"><button class="btn" id="cl">${T().close}</button></div>`;dlg.querySelector('#cl').onclick=()=>dlg.close();dlg.showModal()}else if(!S.sist)who();return}
  const h=location.hash,id=enter(),s=S,tr=S.tr,[d]=await Promise.all([load(tr),landa()]);if(s!=S||tr!=S.tr||h!=location.hash)return;
  sets=d;const f=id.slice(4),kl=/^klasse-(\d+|dome)(?:-(\d+|kodar))?$/.exec(id);
- if(kl)await hentKlasse(kl[1]);if(kl||id=='framgang')await lastFor(kl?klD?.elevar?.map(e=>e.data)||[]:[S]);if(s!=S||h!=location.hash)return;if(!S.gjest)hent(S);
- swap(()=>{if(h!=location.hash)return;scrollTo(0,0);if(!id)home();else if(id=='dagens')daily();else if(id=='laerar')teacher();else if(kl)klassePage(kl[1],kl[2]);else if(id=='framgang')framgang();else if(id=='verda'||/^verda-(alle|eu|as|af|na|sa|oc)$/.test(id)&&LAND.length)verdPage(id.slice(6));else if(id.startsWith('fag-')&&Object.hasOwn(FAG,f)&&inFag(f).length)fagPage(f);else start(id)})}
+ if(id=='laerar'||id=='maal')await maala();if(kl)await hentKlasse(kl[1]);if(kl||id=='framgang')await lastFor(kl?klD?.elevar?.map(e=>e.data)||[]:[S]);if(s!=S||h!=location.hash)return;if(!S.gjest)hent(S);
+ swap(()=>{if(h!=location.hash)return;scrollTo(0,0);if(!id)home();else if(id=='dagens')daily();else if(id=='laerar')teacher();else if(id=='maal')maalPage();else if(kl)klassePage(kl[1],kl[2]);else if(id=='framgang')framgang();else if(id=='verda'||/^verda-(alle|eu|as|af|na|sa|oc)$/.test(id)&&LAND.length)verdPage(id.slice(6));else if(id.startsWith('fag-')&&Object.hasOwn(FAG,f)&&inFag(f).length)fagPage(f);else start(id)})}
 addEventListener('hashchange',route);
 const hot=window.claude?.hot;
 hot?.snapshot?.(()=>({g}));

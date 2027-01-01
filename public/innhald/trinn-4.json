@@ -11,7 +11,15 @@
    "kompetansemaal": {
     "kode": "MAT01-06",
     "etterTrinn": 4,
-    "tekst": "Divisjon, samanhengen mellom dei fire rekneartane, overslag, figurar, volum og algoritmar"
+    "tekst": "Divisjon, samanhengen mellom dei fire rekneartane, overslag, figurar, volum og algoritmar",
+    "km": [
+     "KM13255",
+     "KM13258",
+     "KM13259",
+     "KM13261",
+     "KM13264",
+     "KM13263"
+    ]
    },
    "oppgaver": [
     {
@@ -25,7 +33,18 @@
      "forklaring": {
       "nn": "6 · 4 = 24",
       "nb": "6 · 4 = 24"
-     }
+     },
+     "hjelp": [
+      {
+       "nn": "Kva gonger 6 blir 24?",
+       "nb": "Hva ganger 6 blir 24?"
+      },
+      {
+       "nn": "Tel 6, 12, 18 …",
+       "nb": "Tell 6, 12, 18 …"
+      }
+     ],
+     "niva": 1
     },
     {
      "id": "mat-4-1-2",
@@ -38,7 +57,18 @@
      "eining": {
       "nn": "bollar",
       "nb": "boller"
-     }
+     },
+     "hjelp": [
+      {
+       "nn": "Del ut éin bolle til kvar, om og om igjen.",
+       "nb": "Del ut én bolle til hver, om og om igjen."
+      },
+      {
+       "nn": "5 · __ = 20",
+       "nb": "5 · __ = 20"
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "mat-4-1-3",
@@ -61,7 +91,18 @@
        "nb": "7 + 5 = 12"
       }
      ],
-     "fasit": 0
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Deling er det motsette av gonging.",
+       "nb": "Deling er det motsatte av ganging."
+      },
+      {
+       "nn": "Bruk dei same tre tala.",
+       "nb": "Bruk de samme tre tallene."
+      }
+     ],
+     "niva": 1
     },
     {
      "id": "mat-4-1-4",
@@ -88,7 +129,18 @@
      "forklaring": {
       "nn": "300 + 400 = 700",
       "nb": "300 + 400 = 700"
-     }
+     },
+     "hjelp": [
+      {
+       "nn": "Rund av tala til heile hundrarar.",
+       "nb": "Rund av tallene til hele hundrere."
+      },
+      {
+       "nn": "300 + 400",
+       "nb": "300 + 400"
+      }
+     ],
+     "niva": 3
     },
     {
      "id": "mat-4-1-5",
@@ -101,7 +153,18 @@
      "eining": {
       "nn": "hjørne",
       "nb": "hjørner"
-     }
+     },
+     "hjelp": [
+      {
+       "nn": "Det er 4 hjørne oppe.",
+       "nb": "Det er 4 hjørner oppe."
+      },
+      {
+       "nn": "Og like mange nede.",
+       "nb": "Og like mange nede."
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "mat-4-1-6",
@@ -124,7 +187,18 @@
        "nb": "en teskje"
       }
      ],
-     "fasit": 1
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Ein liter er omtrent så mykje som fire glas.",
+       "nb": "En liter er omtrent så mye som fire glass."
+      },
+      {
+       "nn": "Kva har du i kjøleskåpet?",
+       "nb": "Hva har du i kjøleskapet?"
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "mat-4-1-7",
@@ -137,9 +211,21 @@
      "forklaring": {
       "nn": "3 + 5 + 5 + 5 + 5 = 23. Ei slik gjentaking kallar vi ei løkke.",
       "nb": "3 + 5 + 5 + 5 + 5 = 23. En slik gjentakelse kaller vi en løkke."
-     }
+     },
+     "hjelp": [
+      {
+       "nn": "Skriv ned talet etter kvar gong: 8, 13 …",
+       "nb": "Skriv ned tallet etter hver gang: 8, 13 …"
+      },
+      {
+       "nn": "Du skal leggje til 5 to gonger til.",
+       "nb": "Du skal legge til 5 to ganger til."
+      }
+     ],
+     "niva": 3
     }
-   ]
+   ],
+   "ikon": "➗"
   },
   {
    "id": "nor-4-1",
@@ -151,7 +237,12 @@
    "kompetansemaal": {
     "kode": "NOR01-08",
     "etterTrinn": 4,
-    "tekst": "Bøye verb, substantiv og adjektiv, skilje fakta og meiningar, og samanlikne bokmål og nynorsk"
+    "tekst": "Bøye verb, substantiv og adjektiv, skilje fakta og meiningar, og samanlikne bokmål og nynorsk",
+    "km": [
+     "KM14159",
+     "KM14163",
+     "KM14161"
+    ]
    },
    "oppgaver": [
     {
@@ -212,7 +303,18 @@
         "nb": "noe"
        }
       ]
-     ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Orda på venstre side er nynorsk.",
+       "nb": "Ordene på venstre side er nynorsk."
+      },
+      {
+       "nn": "«Korleis» spør om måten noko skjer på.",
+       "nb": "«Korleis» spør om måten noe skjer på."
+      }
+     ],
+     "niva": 1
     },
     {
      "id": "nor-4-1-2",
@@ -234,7 +336,18 @@
        "nn": "har skrive",
        "nb": "har skrevet"
       }
-     ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Byrj med det som skjer no.",
+       "nb": "Begynn med det som skjer nå."
+      },
+      {
+       "nn": "«Har» står i den siste forma.",
+       "nb": "«Har» står i den siste formen."
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "nor-4-1-3",
@@ -258,7 +371,18 @@
       }
      ],
      "fasit": 0,
-     "maal": "nn"
+     "maal": "nn",
+     "hjelp": [
+      {
+       "nn": "Hankjønnsord på nynorsk får oftast -ar i fleirtal.",
+       "nb": "Hankjønnsord på nynorsk får oftast -ar i fleirtal."
+      },
+      {
+       "nn": "Sjå på vokalen i endinga.",
+       "nb": "Sjå på vokalen i endinga."
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "nor-4-1-4",
@@ -282,7 +406,18 @@
       }
      ],
      "fasit": 0,
-     "maal": "nb"
+     "maal": "nb",
+     "hjelp": [
+      {
+       "nn": "Hankjønnsord på bokmål får oftest -er i flertall.",
+       "nb": "Hankjønnsord på bokmål får oftest -er i flertall."
+      },
+      {
+       "nn": "Se på vokalen i endelsen.",
+       "nb": "Se på vokalen i endelsen."
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "nor-4-1-5",
@@ -309,7 +444,18 @@
      "forklaring": {
       "nn": "Spør: Kven er det som et?",
       "nb": "Spør: Hvem er det som spiser?"
-     }
+     },
+     "hjelp": [
+      {
+       "nn": "Finn verbet først: Kva blir gjort?",
+       "nb": "Finn verbet først: Hva blir gjort?"
+      },
+      {
+       "nn": "Kven gjer det?",
+       "nb": "Hvem gjør det?"
+      }
+     ],
+     "niva": 3
     },
     {
      "id": "nor-4-1-6",
@@ -332,7 +478,18 @@
        "nb": "Vann fryser ved 0 grader."
       }
      ],
-     "fasit": 2
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Eit faktum kan sjekkast.",
+       "nb": "Et faktum kan sjekkes."
+      },
+      {
+       "nn": "Ordet «bør» og «finast» viser meiningar.",
+       "nb": "Ordet «bør» og «finest» viser meninger."
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "nor-4-1-7",
@@ -358,9 +515,21 @@
        "nn": "Snipp, snapp, snute",
        "nb": "Snipp, snapp, snute"
       }
-     ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Kva setning byrjar eventyr med?",
+       "nb": "Hvilken setning begynner eventyr med?"
+      },
+      {
+       "nn": "«Snute» er heilt slutt.",
+       "nb": "«Snute» er helt slutt."
+      }
+     ],
+     "niva": 3
     }
-   ]
+   ],
+   "ikon": "🔤"
   },
   {
    "id": "eng-4-1",
@@ -372,7 +541,12 @@
    "kompetansemaal": {
     "kode": "ENG01-06",
     "etterTrinn": 4,
-    "tekst": "Kjenne att ordklassar, følgje enkle skrivereglar og kjenne tradisjonar i engelskspråklege land"
+    "tekst": "Kjenne att ordklassar, følgje enkle skrivereglar og kjenne tradisjonar i engelskspråklege land",
+    "km": [
+     "KM13344",
+     "KM13345",
+     "KM13353"
+    ]
    },
    "oppgaver": [
     {
@@ -396,7 +570,18 @@
        "nb": "house"
       }
      ],
-     "fasit": 0
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Eit verb er noko du gjer.",
+       "nb": "Et verb er noe du gjør."
+      },
+      {
+       "nn": "Prøv å setje «to» framfor.",
+       "nb": "Prøv å sette «to» framfor."
+      }
+     ],
+     "niva": 1
     },
     {
      "id": "eng-4-1-2",
@@ -423,7 +608,18 @@
      "forklaring": {
       "nn": "He, she og it får -s på verbet.",
       "nb": "He, she og it får -s på verbet."
-     }
+     },
+     "hjelp": [
+      {
+       "nn": "He, she og it treng ein ekstra bokstav på verbet.",
+       "nb": "He, she og it trenger en ekstra bokstav på verbet."
+      },
+      {
+       "nn": "«Every day» tyder at det er vanleg notid.",
+       "nb": "«Every day» betyr at det er vanlig nåtid."
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "eng-4-1-3",
@@ -473,7 +669,18 @@
         "nb": "slow"
        }
       ]
-     ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Ta eitt ord om gongen.",
+       "nb": "Ta ett ord om gangen."
+      },
+      {
+       "nn": "«Young» tyder ung.",
+       "nb": "«Young» betyr ung."
+      }
+     ],
+     "niva": 1
     },
     {
      "id": "eng-4-1-4",
@@ -504,7 +711,18 @@
      "les": {
       "tekst": "It's half past four.",
       "sprak": "en"
-     }
+     },
+     "hjelp": [
+      {
+       "nn": "«Past» tyder over.",
+       "nb": "«Past» betyr over."
+      },
+      {
+       "nn": "Half past four: ein halv time over fire.",
+       "nb": "Half past four: en halv time over fire."
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "eng-4-1-5",
@@ -531,7 +749,18 @@
      "forklaring": {
       "nn": "Halloween er 31. oktober.",
       "nb": "Halloween er 31. oktober."
-     }
+     },
+     "hjelp": [
+      {
+       "nn": "Familien et kalkun.",
+       "nb": "Familien spiser kalkun."
+      },
+      {
+       "nn": "I ordet finn du «thank», takk.",
+       "nb": "I ordet finner du «thank», takk."
+      }
+     ],
+     "niva": 3
     },
     {
      "id": "eng-4-1-6",
@@ -561,9 +790,21 @@
        "nn": "here",
        "nb": "here"
       }
-     ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Setninga byrjar med «There are».",
+       "nb": "Setningen begynner med «There are»."
+      },
+      {
+       "nn": "«Here» viser kvar, og står sist.",
+       "nb": "«Here» viser hvor, og står sist."
+      }
+     ],
+     "niva": 2
     }
-   ]
+   ],
+   "ikon": "🏃"
   },
   {
    "id": "sam-4-1",
@@ -575,7 +816,14 @@
    "kompetansemaal": {
     "kode": "SAF01-05",
     "etterTrinn": 4,
-    "tekst": "Demokrati, samisk kultur, personleg økonomi, personvern og kvar ein får hjelp"
+    "tekst": "Demokrati, samisk kultur, personleg økonomi, personvern og kvar ein får hjelp",
+    "km": [
+     "KM14671",
+     "KM14680",
+     "KM14675",
+     "KM14676",
+     "KM14677"
+    ]
    },
    "oppgaver": [
     {
@@ -599,7 +847,18 @@
        "nb": "Fylkestinget"
       }
      ],
-     "fasit": 1
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Ordet har namnet på folket i seg.",
+       "nb": "Ordet har navnet på folket i seg."
+      },
+      {
+       "nn": "Det ligg i Karasjok.",
+       "nb": "Det ligger i Karasjok."
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "sam-4-1-2",
@@ -622,7 +881,18 @@
        "nb": "De har et eget flagg"
       }
      ],
-     "fasit": 1
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Urfolk handlar om historia til eit område.",
+       "nb": "Urfolk handler om historien til et område."
+      },
+      {
+       "nn": "Kven var der først?",
+       "nb": "Hvem var der først?"
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "sam-4-1-3",
@@ -645,7 +915,18 @@
        "nb": "Kjøpe noe annet du ikke trenger"
       }
      ],
-     "fasit": 1
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Du manglar 150 kroner.",
+       "nb": "Du mangler 150 kroner."
+      },
+      {
+       "nn": "Korleis får du dei utan å skulde nokon pengar?",
+       "nb": "Hvordan får du dem uten å skylde noen penger?"
+      }
+     ],
+     "niva": 1
     },
     {
      "id": "sam-4-1-4",
@@ -668,7 +949,18 @@
        "nb": "Legge på et filter"
       }
      ],
-     "fasit": 1
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Kven bestemmer over sitt eige bilete?",
+       "nb": "Hvem bestemmer over sitt eget bilde?"
+      },
+      {
+       "nn": "Du må snakke med venen først.",
+       "nb": "Du må snakke med vennen først."
+      }
+     ],
+     "niva": 1
     },
     {
      "id": "sam-4-1-5",
@@ -708,7 +1000,18 @@
         "nb": "113"
        }
       ]
-     ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Nummera kjem i rekkje: 110, 112, 113.",
+       "nb": "Numrene kommer i rekke: 110, 112, 113."
+      },
+      {
+       "nn": "Brann har det lågaste nummeret.",
+       "nb": "Brann har det laveste nummeret."
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "sam-4-1-6",
@@ -728,10 +1031,21 @@
       },
       {
        "nn": "Éin person bestemmer alt",
-       "nb": "Éin person bestemmer alt"
+       "nb": "Én person bestemmer alt"
       }
      ],
-     "fasit": 1
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "«Demos» tyder folk på gresk.",
+       "nb": "«Demos» betyr folk på gresk."
+      },
+      {
+       "nn": "Kven er med når vi har val?",
+       "nb": "Hvem er med når vi har valg?"
+      }
+     ],
+     "niva": 3
     },
     {
      "id": "sam-4-1-7",
@@ -758,9 +1072,21 @@
      "forklaring": {
       "nn": "Det er aldri di skuld. Alarmtelefonen for barn og unge er 116 111.",
       "nb": "Det er aldri din skyld. Alarmtelefonen for barn og unge er 116 111."
-     }
+     },
+     "hjelp": [
+      {
+       "nn": "Du treng ikkje bere det aleine.",
+       "nb": "Du trenger ikke bære det alene."
+      },
+      {
+       "nn": "Kven kan hjelpe deg?",
+       "nb": "Hvem kan hjelpe deg?"
+      }
+     ],
+     "niva": 1
     }
-   ]
+   ],
+   "ikon": "🏛️"
   },
   {
    "id": "nat-4-1",
@@ -772,7 +1098,14 @@
    "kompetansemaal": {
     "kode": "NAT01-05",
     "etterTrinn": 4,
-    "tekst": "Hypotesar, energi, berekraftig bruk av naturen, dyrevelferd og kroppen sitt forsvar"
+    "tekst": "Hypotesar, energi, berekraftig bruk av naturen, dyrevelferd og kroppen sitt forsvar",
+    "km": [
+     "KM13816",
+     "KM13824",
+     "KM13825",
+     "KM13826",
+     "KM13830"
+    ]
    },
    "oppgaver": [
     {
@@ -796,7 +1129,18 @@
        "nb": "Et fasitsvar"
       }
      ],
-     "fasit": 1
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Ein forskar lagar han før forsøket.",
+       "nb": "En forsker lager den før forsøket."
+      },
+      {
+       "nn": "Du trur noko, men veit det ikkje enno.",
+       "nb": "Du tror noe, men vet det ikke ennå."
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "nat-4-1-2",
@@ -822,7 +1166,18 @@
        "nn": "🥛 mjølk til deg",
        "nb": "🥛 melk til deg"
       }
-     ]
+     ],
+     "hjelp": [
+      {
+       "nn": "All energi på garden kjem først frå himmelen.",
+       "nb": "All energi på gården kommer først fra himmelen."
+      },
+      {
+       "nn": "Kva et kua?",
+       "nb": "Hva spiser kua?"
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "nat-4-1-3",
@@ -845,7 +1200,18 @@
        "nb": "håret"
       }
      ],
-     "fasit": 0
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Kva dekkjer heile deg?",
+       "nb": "Hva dekker hele deg?"
+      },
+      {
+       "nn": "Når du får sår, er det hòl i dette vernet.",
+       "nb": "Når du får sår, er det hull i dette vernet."
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "nat-4-1-4",
@@ -868,7 +1234,18 @@
        "nb": "Det blir flere av dem"
       }
      ],
-     "fasit": 1
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Kva treng dyr for å leve? Mat, vatn og …",
+       "nb": "Hva trenger dyr for å leve? Mat, vann og …"
+      },
+      {
+       "nn": "Kva skjer om skogen forsvinn?",
+       "nb": "Hva skjer om skogen forsvinner?"
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "nat-4-1-5",
@@ -891,7 +1268,18 @@
        "nb": "Dyret er alltid alene"
       }
      ],
-     "fasit": 0
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Kva treng eit dyr for å ha det godt?",
+       "nb": "Hva trenger et dyr for å ha det godt?"
+      },
+      {
+       "nn": "Tenk på behova: mat, plass og selskap.",
+       "nb": "Tenk på behovene: mat, plass og selskap."
+      }
+     ],
+     "niva": 1
     },
     {
      "id": "nat-4-1-6",
@@ -941,9 +1329,21 @@
         "nb": "lengde"
        }
       ]
-     ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Lengd måler du i centimeter.",
+       "nb": "Lengde måler du i centimeter."
+      },
+      {
+       "nn": "Temperatur måler du i grader.",
+       "nb": "Temperatur måler du i grader."
+      }
+     ],
+     "niva": 3
     }
-   ]
+   ],
+   "ikon": "🔬"
   },
   {
    "id": "kro-4-1",
@@ -955,7 +1355,12 @@
    "kompetansemaal": {
     "kode": "KRO01-06",
     "etterTrinn": 4,
-    "tekst": "Utforske og utvikle rørsler, balanse og ballkjensle i leik og aktivitet"
+    "tekst": "Utforske og utvikle rørsler, balanse og ballkjensle i leik og aktivitet",
+    "km": [
+     "KM13566",
+     "KM13567",
+     "KM13568"
+    ]
    },
    "oppgaver": [
     {
@@ -1015,7 +1420,8 @@
      "ikon": "🏃",
      "sekund": 20
     }
-   ]
+   ],
+   "ikon": "🪢"
   },
   {
    "id": "kro-4-2",
@@ -1027,7 +1433,12 @@
    "kompetansemaal": {
     "kode": "KRO01-06",
     "etterTrinn": 4,
-    "tekst": "Bruke kart, følgje trafikkreglar og ferdast trygt i naturen og ved vatn"
+    "tekst": "Bruke kart, følgje trafikkreglar og ferdast trygt i naturen og ved vatn",
+    "km": [
+     "KM13573",
+     "KM13574",
+     "KM13575"
+    ]
    },
    "oppgaver": [
     {
@@ -1051,7 +1462,18 @@
        "nb": "skog"
       }
      ],
-     "fasit": 0
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Tenk på sjøen.",
+       "nb": "Tenk på sjøen."
+      },
+      {
+       "nn": "Grøn eller kvit er ofte skog og ope land.",
+       "nb": "Grønn eller hvit er ofte skog og åpent land."
+      }
+     ],
+     "niva": 1
     },
     {
      "id": "kro-4-2-2",
@@ -1074,7 +1496,18 @@
        "nb": "øst"
       }
      ],
-     "fasit": 0
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Sjå på kompassteikninga i hjørnet av kartet.",
+       "nb": "Se på kompasstegningen i hjørnet av kartet."
+      },
+      {
+       "nn": "N står for …",
+       "nb": "N står for …"
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "kro-4-2-3",
@@ -1097,7 +1530,18 @@
        "nb": "sola"
       }
      ],
-     "fasit": 0
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Nåla blir dregen mot den eine polen.",
+       "nb": "Nåla blir trukket mot den ene polen."
+      },
+      {
+       "nn": "Det er polen som er nærast Noreg.",
+       "nb": "Det er polen som er nærmest Norge."
+      }
+     ],
+     "niva": 2
     },
     {
      "id": "kro-4-2-4",
@@ -1137,7 +1581,18 @@
         "nb": "113"
        }
       ]
-     ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Nummera kjem i rekkje: 110, 112, 113.",
+       "nb": "Numrene kommer i rekke: 110, 112, 113."
+      },
+      {
+       "nn": "Brann har det lågaste.",
+       "nb": "Brann har det laveste."
+      }
+     ],
+     "niva": 1
     },
     {
      "id": "kro-4-2-5",
@@ -1159,7 +1614,18 @@
        "nn": "Hjelp personen inn til land",
        "nb": "Hjelp personen inn til land"
       }
-     ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Fleire må få vite det.",
+       "nb": "Flere må få vite det."
+      },
+      {
+       "nn": "Du skal ikkje hoppe uti, men kva kan du kaste?",
+       "nb": "Du skal ikke hoppe uti, men hva kan du kaste?"
+      }
+     ],
+     "niva": 3
     },
     {
      "id": "kro-4-2-6",
@@ -1182,9 +1648,4914 @@
        "nb": "sykle fortere"
       }
      ],
-     "fasit": 0
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Andre må skjøne kva du har tenkt.",
+       "nb": "Andre må skjønne hva du har tenkt."
+      },
+      {
+       "nn": "Kva kan du bruke når du ikkje har blinklys?",
+       "nb": "Hva kan du bruke når du ikke har blinklys?"
+      }
+     ],
+     "niva": 2
     }
-   ]
+   ],
+   "ikon": "🧭"
+  },
+  {
+   "id": "mat-4-2",
+   "fag": "matematikk",
+   "tittel": {
+    "nn": "Gongetabellen",
+    "nb": "Gangetabellen"
+   },
+   "kompetansemaal": {
+    "kode": "MAT01-06",
+    "etterTrinn": 4,
+    "tekst": "Utforske multiplikasjon og rekne med store og små tal",
+    "km": [
+     "KM13258",
+     "KM13260"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "mat-4-2-1",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "6 · 7 = ?",
+      "nb": "6 · 7 = ?"
+     },
+     "fasit": 42,
+     "hjelp": [
+      {
+       "nn": "Start med 5 · 7 = 35.",
+       "nb": "Start med 5 · 7 = 35."
+      },
+      {
+       "nn": "Legg til éin 7-ar til.",
+       "nb": "Legg til én 7-er til."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "mat-4-2-2",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "8 · 4 = ?",
+      "nb": "8 · 4 = ?"
+     },
+     "fasit": 32,
+     "hjelp": [
+      {
+       "nn": "Doble to gonger: 2 · 8 = 16.",
+       "nb": "Doble to ganger: 2 · 8 = 16."
+      },
+      {
+       "nn": "Doble 16.",
+       "nb": "Doble 16."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "mat-4-2-3",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "9 · 6 = ?",
+      "nb": "9 · 6 = ?"
+     },
+     "fasit": 54,
+     "hjelp": [
+      {
+       "nn": "10 · 6 = 60.",
+       "nb": "10 · 6 = 60."
+      },
+      {
+       "nn": "Ta bort éin 6-ar.",
+       "nb": "Ta bort én 6-er."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "mat-4-2-4",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "12 · 5 = ?",
+      "nb": "12 · 5 = ?"
+     },
+     "fasit": 60,
+     "hjelp": [
+      {
+       "nn": "Del opp 12 i 10 og 2.",
+       "nb": "Del opp 12 i 10 og 2."
+      },
+      {
+       "nn": "10 · 5 = 50 og 2 · 5 = 10. Legg saman.",
+       "nb": "10 · 5 = 50 og 2 · 5 = 10. Legg sammen."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "mat-4-2-5",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Kva tal manglar? __ · 8 = 56",
+      "nb": "Hvilket tall mangler? __ · 8 = 56"
+     },
+     "fasit": 7,
+     "hjelp": [
+      {
+       "nn": "5 · 8 = 40.",
+       "nb": "5 · 8 = 40."
+      },
+      {
+       "nn": "Det manglar 16. Kor mange 8-arar er det?",
+       "nb": "Det mangler 16. Hvor mange 8-ere er det?"
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "mat-4-2-6",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Ei kasse har 24 flasker. Kor mange flasker er det i 3 kassar?",
+      "nb": "En kasse har 24 flasker. Hvor mange flasker er det i 3 kasser?"
+     },
+     "fasit": 72,
+     "eining": {
+      "nn": "flasker",
+      "nb": "flasker"
+     },
+     "hjelp": [
+      {
+       "nn": "Del opp 24 i 20 og 4.",
+       "nb": "Del opp 24 i 20 og 4."
+      },
+      {
+       "nn": "3 · 20 = 60 og 3 · 4 = 12. Legg saman.",
+       "nb": "3 · 20 = 60 og 3 · 4 = 12. Legg sammen."
+      }
+     ],
+     "forklaring": {
+      "nn": "3 · 24 = 72",
+      "nb": "3 · 24 = 72"
+     },
+     "niva": 3
+    }
+   ],
+   "ikon": "✖️"
+  },
+  {
+   "id": "mat-4-3",
+   "fag": "matematikk",
+   "tittel": {
+    "nn": "Dele likt",
+    "nb": "Dele likt"
+   },
+   "kompetansemaal": {
+    "kode": "MAT01-06",
+    "etterTrinn": 4,
+    "tekst": "Utforske og forklare samanhengen mellom dei fire rekneartane",
+    "km": [
+     "KM13255",
+     "KM13257",
+     "KM13258"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "mat-4-3-1",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "18 : 3 = ?",
+      "nb": "18 : 3 = ?"
+     },
+     "fasit": 6,
+     "hjelp": [
+      {
+       "nn": "Kva gonger 3 blir 18?",
+       "nb": "Hva ganger 3 blir 18?"
+      },
+      {
+       "nn": "5 · 3 = 15. Gå éin 3-ar vidare.",
+       "nb": "5 · 3 = 15. Gå én 3-er videre."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "mat-4-3-2",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "45 : 5 = ?",
+      "nb": "45 : 5 = ?"
+     },
+     "fasit": 9,
+     "hjelp": [
+      {
+       "nn": "Tel med 5 om gongen til 45.",
+       "nb": "Tell med 5 om gangen til 45."
+      },
+      {
+       "nn": "10 · 5 = 50. Det er éin 5-ar for mykje.",
+       "nb": "10 · 5 = 50. Det er én 5-er for mye."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "mat-4-3-3",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "27 elevar skal stå i 3 like lange rader. Kor mange er det i kvar rad?",
+      "nb": "27 elever skal stå i 3 like lange rader. Hvor mange er det i hver rad?"
+     },
+     "fasit": 9,
+     "eining": {
+      "nn": "elevar",
+      "nb": "elever"
+     },
+     "hjelp": [
+      {
+       "nn": "Skriv stykket: 27 : 3.",
+       "nb": "Skriv stykket: 27 : 3."
+      },
+      {
+       "nn": "Kva gonger 3 blir 27?",
+       "nb": "Hva ganger 3 blir 27?"
+      }
+     ],
+     "forklaring": {
+      "nn": "27 : 3 = 9",
+      "nb": "27 : 3 = 9"
+     },
+     "niva": 2
+    },
+    {
+     "id": "mat-4-3-4",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "48 : 8 = ?",
+      "nb": "48 : 8 = ?"
+     },
+     "fasit": 6,
+     "hjelp": [
+      {
+       "nn": "5 · 8 = 40.",
+       "nb": "5 · 8 = 40."
+      },
+      {
+       "nn": "Kor mange 8-arar til treng du for å nå 48?",
+       "nb": "Hvor mange 8-ere til trenger du for å nå 48?"
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "mat-4-3-5",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Du deler 17 kort likt på 5 venar. Kor mange kort blir til overs?",
+      "nb": "Du deler 17 kort likt på 5 venner. Hvor mange kort blir til overs?"
+     },
+     "fasit": 2,
+     "eining": {
+      "nn": "kort",
+      "nb": "kort"
+     },
+     "hjelp": [
+      {
+       "nn": "Kor mange får kvar? 3 · 5 = 15.",
+       "nb": "Hvor mange får hver? 3 · 5 = 15."
+      },
+      {
+       "nn": "Kor mange er att av dei 17?",
+       "nb": "Hvor mange er igjen av de 17?"
+      }
+     ],
+     "forklaring": {
+      "nn": "5 · 3 = 15 og 17 − 15 = 2",
+      "nb": "5 · 3 = 15 og 17 − 15 = 2"
+     },
+     "niva": 3
+    },
+    {
+     "id": "mat-4-3-6",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "84 : 4 = ?",
+      "nb": "84 : 4 = ?"
+     },
+     "fasit": 21,
+     "hjelp": [
+      {
+       "nn": "Å dele på 4 er å halvere to gonger.",
+       "nb": "Å dele på 4 er å halvere to ganger."
+      },
+      {
+       "nn": "Halvparten av 84 er 42. Halver éin gong til.",
+       "nb": "Halvparten av 84 er 42. Halver én gang til."
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "➗"
+  },
+  {
+   "id": "mat-4-4",
+   "fag": "matematikk",
+   "tittel": {
+    "nn": "Store tal og overslag",
+    "nb": "Store tall og overslag"
+   },
+   "kompetansemaal": {
+    "kode": "MAT01-06",
+    "etterTrinn": 4,
+    "tekst": "Representere og bruke store tal, og gjere overslag",
+    "km": [
+     "KM13259"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "mat-4-4-1",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Kva tal er 3 tusenarar, 0 hundrarar, 5 tiarar og 2 einarar?",
+      "nb": "Hvilket tall er 3 tusener, 0 hundrere, 5 tiere og 2 enere?"
+     },
+     "fasit": 3052,
+     "hjelp": [
+      {
+       "nn": "Skriv sifra i rekkjefølgje.",
+       "nb": "Skriv sifrene i rekkefølge."
+      },
+      {
+       "nn": "Hugs 0 på hundrarplassen.",
+       "nb": "Husk 0 på hundrerplassen."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "mat-4-4-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva tal er størst?",
+      "nb": "Hvilket tall er størst?"
+     },
+     "alternativ": [
+      {
+       "nn": "4130",
+       "nb": "4130"
+      },
+      {
+       "nn": "4310",
+       "nb": "4310"
+      },
+      {
+       "nn": "3999",
+       "nb": "3999"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Samanlikn tusenarane først.",
+       "nb": "Sammenlign tusenerne først."
+      },
+      {
+       "nn": "Er dei like, ser du på hundrarane.",
+       "nb": "Er de like, ser du på hundrerne."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "mat-4-4-3",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Rund av 2 749 til nærmaste hundrar.",
+      "nb": "Rund av 2 749 til nærmeste hundrer."
+     },
+     "fasit": 2700,
+     "hjelp": [
+      {
+       "nn": "Talet ligg mellom 2700 og 2800.",
+       "nb": "Tallet ligger mellom 2700 og 2800."
+      },
+      {
+       "nn": "Sjå på tiaren. Er han 5 eller meir, rundar du opp.",
+       "nb": "Se på tieren. Er den 5 eller mer, runder du opp."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "mat-4-4-4",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "10 · 36 = ?",
+      "nb": "10 · 36 = ?"
+     },
+     "fasit": 360,
+     "hjelp": [
+      {
+       "nn": "Når du gongar med 10, blir alt ti gonger større.",
+       "nb": "Når du ganger med 10, blir alt ti ganger større."
+      },
+      {
+       "nn": "36 einarar blir til 36 tiarar.",
+       "nb": "36 enere blir til 36 tiere."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "mat-4-4-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Omtrent kor mykje er 51 · 4?",
+      "nb": "Omtrent hvor mye er 51 · 4?"
+     },
+     "alternativ": [
+      {
+       "nn": "400",
+       "nb": "400"
+      },
+      {
+       "nn": "200",
+       "nb": "200"
+      },
+      {
+       "nn": "100",
+       "nb": "100"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Rund av 51 til 50.",
+       "nb": "Rund av 51 til 50."
+      },
+      {
+       "nn": "50 · 2 = 100. Doble det.",
+       "nb": "50 · 2 = 100. Doble det."
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "mat-4-4-6",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "1000 − 350 = ?",
+      "nb": "1000 − 350 = ?"
+     },
+     "fasit": 650,
+     "hjelp": [
+      {
+       "nn": "Ta bort 300 først: 1000 − 300 = 700.",
+       "nb": "Ta bort 300 først: 1000 − 300 = 700."
+      },
+      {
+       "nn": "Ta så bort 50.",
+       "nb": "Ta så bort 50."
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "🔢"
+  },
+  {
+   "id": "mat-4-5",
+   "fag": "matematikk",
+   "tittel": {
+    "nn": "Figurar, omkrins og volum",
+    "nb": "Figurer, omkrets og volum"
+   },
+   "kompetansemaal": {
+    "kode": "MAT01-06",
+    "etterTrinn": 4,
+    "tekst": "Utforske figurar, areal, omkrins og volum",
+    "km": [
+     "KM13261",
+     "KM13264"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "mat-4-5-1",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Eit rektangel er 6 cm langt og 4 cm breitt. Kva er omkrinsen?",
+      "nb": "Et rektangel er 6 cm langt og 4 cm bredt. Hva er omkretsen?"
+     },
+     "fasit": 20,
+     "eining": {
+      "nn": "cm",
+      "nb": "cm"
+     },
+     "hjelp": [
+      {
+       "nn": "Omkrinsen er vegen rundt heile figuren.",
+       "nb": "Omkretsen er veien rundt hele figuren."
+      },
+      {
+       "nn": "6 + 4 + 6 + 4",
+       "nb": "6 + 4 + 6 + 4"
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "mat-4-5-2",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Kor mange kantar har ein trekant?",
+      "nb": "Hvor mange kanter har en trekant?"
+     },
+     "fasit": 3,
+     "eining": {
+      "nn": "kantar",
+      "nb": "kanter"
+     },
+     "hjelp": [
+      {
+       "nn": "Sjå på det første leddet i ordet.",
+       "nb": "Se på det første leddet i ordet."
+      },
+      {
+       "nn": "Teikn han og tel strekane.",
+       "nb": "Tegn den og tell strekene."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "mat-4-5-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva vinkel er rett?",
+      "nb": "Hvilken vinkel er rett?"
+     },
+     "alternativ": [
+      {
+       "nn": "ei open vifte",
+       "nb": "en åpen vifte"
+      },
+      {
+       "nn": "hjørnet på eit ark",
+       "nb": "hjørnet på et ark"
+      },
+      {
+       "nn": "ein spiss istapp",
+       "nb": "en spiss istapp"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Ein rett vinkel er på 90 grader.",
+       "nb": "En rett vinkel er på 90 grader."
+      },
+      {
+       "nn": "Kva har form som ein L?",
+       "nb": "Hva har form som en L?"
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "mat-4-5-4",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Ei eske er 3 klossar lang, 2 brei og 2 høg. Kor mange klossar får plass?",
+      "nb": "En eske er 3 klosser lang, 2 bred og 2 høy. Hvor mange klosser får plass?"
+     },
+     "fasit": 12,
+     "eining": {
+      "nn": "klossar",
+      "nb": "klosser"
+     },
+     "hjelp": [
+      {
+       "nn": "Laget nedst har 3 · 2 = 6 klossar.",
+       "nb": "Laget nederst har 3 · 2 = 6 klosser."
+      },
+      {
+       "nn": "Det er 2 slike lag.",
+       "nb": "Det er 2 slike lag."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "mat-4-5-5",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Kor mange flater har ein terning?",
+      "nb": "Hvor mange flater har en terning?"
+     },
+     "fasit": 6,
+     "eining": {
+      "nn": "flater",
+      "nb": "flater"
+     },
+     "hjelp": [
+      {
+       "nn": "Kvar flate på terningen har sitt tal på prikkar.",
+       "nb": "Hver flate på terningen har sitt tall på prikker."
+      },
+      {
+       "nn": "Kva er det høgaste talet du kan kaste?",
+       "nb": "Hva er det høyeste tallet du kan kaste?"
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "mat-4-5-6",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Kor mange desiliter er det i éin liter?",
+      "nb": "Hvor mange desiliter er det i én liter?"
+     },
+     "fasit": 10,
+     "eining": {
+      "nn": "dl",
+      "nb": "dl"
+     },
+     "hjelp": [
+      {
+       "nn": "«Desi» tyder tidel.",
+       "nb": "«Desi» betyr tidel."
+      },
+      {
+       "nn": "Kor mange tidelar er det i ein heil?",
+       "nb": "Hvor mange tideler er det i en hel?"
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "📏"
+  },
+  {
+   "id": "nor-4-2",
+   "fag": "norsk",
+   "tittel": {
+    "nn": "Fakta, meining og kjelder",
+    "nb": "Fakta, mening og kilder"
+   },
+   "kompetansemaal": {
+    "kode": "NOR01-08",
+    "etterTrinn": 4,
+    "tekst": "Skilje mellom meiningar og fakta og vurdere informasjon",
+    "km": [
+     "KM14163"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "nor-4-2-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva setning er ei meining?",
+      "nb": "Hvilken setning er en mening?"
+     },
+     "alternativ": [
+      {
+       "nn": "Ei veke har sju dagar.",
+       "nb": "En uke har sju dager."
+      },
+      {
+       "nn": "Is er frose vatn.",
+       "nb": "Is er frosset vann."
+      },
+      {
+       "nn": "Sjokolade er betre enn vanilje.",
+       "nb": "Sjokolade er bedre enn vanilje."
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Ei meining kan folk vere ueinige om.",
+       "nb": "En mening kan folk være uenige om."
+      },
+      {
+       "nn": "Kva setning kan du ikkje sjekke i ei faktabok?",
+       "nb": "Hvilken setning kan du ikke sjekke i en faktabok?"
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nor-4-2-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kvar finn du sikrast fakta om kvalar?",
+      "nb": "Hvor finner du sikrest fakta om hvaler?"
+     },
+     "alternativ": [
+      {
+       "nn": "i eit eventyr",
+       "nb": "i et eventyr"
+      },
+      {
+       "nn": "i eit leksikon",
+       "nb": "i et leksikon"
+      },
+      {
+       "nn": "i ein vits",
+       "nb": "i en vits"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Nokon må ha sjekka at det er sant.",
+       "nb": "Noen må ha sjekket at det er sant."
+      },
+      {
+       "nn": "Kva tekst er laga for å informere?",
+       "nb": "Hvilken tekst er laget for å informere?"
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nor-4-2-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er ei overskrift til for?",
+      "nb": "Hva er en overskrift til for?"
+     },
+     "alternativ": [
+      {
+       "nn": "Ho fortel kva teksten handlar om",
+       "nb": "Den forteller hva teksten handler om"
+      },
+      {
+       "nn": "Ho gøymer svaret",
+       "nb": "Den gjemmer svaret"
+      },
+      {
+       "nn": "Ho seier kor lang teksten er",
+       "nb": "Den sier hvor lang teksten er"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Kva les du først i avisa?",
+       "nb": "Hva leser du først i avisa?"
+      },
+      {
+       "nn": "Kva hjelper det deg med?",
+       "nb": "Hva hjelper det deg med?"
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nor-4-2-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er ein kjelde?",
+      "nb": "Hva er en kilde?"
+     },
+     "alternativ": [
+      {
+       "nn": "der du fann informasjonen",
+       "nb": "der du fant informasjonen"
+      },
+      {
+       "nn": "det siste ordet i teksten",
+       "nb": "det siste ordet i teksten"
+      },
+      {
+       "nn": "eit skiljeteikn",
+       "nb": "et skilletegn"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Ordet brukar vi òg om der vatn kjem fram.",
+       "nb": "Ordet bruker vi også om der vann kommer fram."
+      },
+      {
+       "nn": "Kvar kom kunnskapen frå?",
+       "nb": "Hvor kom kunnskapen fra?"
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nor-4-2-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva ord viser at nokon er usikker?",
+      "nb": "Hvilket ord viser at noen er usikker?"
+     },
+     "alternativ": [
+      {
+       "nn": "kanskje",
+       "nb": "kanskje"
+      },
+      {
+       "nn": "alltid",
+       "nb": "alltid"
+      },
+      {
+       "nn": "aldri",
+       "nb": "aldri"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "«Alltid» og «aldri» er heilt sikre ord.",
+       "nb": "«Alltid» og «aldri» er helt sikre ord."
+      },
+      {
+       "nn": "Kva seier du når du ikkje har bestemt deg?",
+       "nb": "Hva sier du når du ikke har bestemt deg?"
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "nor-4-2-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "«Alle veit at dette er best!» Kva er problemet med setninga?",
+      "nb": "«Alle vet at dette er best!» Hva er problemet med setningen?"
+     },
+     "alternativ": [
+      {
+       "nn": "Ho er for lang",
+       "nb": "Den er for lang"
+      },
+      {
+       "nn": "Ho manglar verb",
+       "nb": "Den mangler verb"
+      },
+      {
+       "nn": "Ho gir ingen grunn",
+       "nb": "Den gir ingen grunn"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Spør: Korleis veit du det?",
+       "nb": "Spør: Hvordan vet du det?"
+      },
+      {
+       "nn": "Får du noko svar i setninga?",
+       "nb": "Får du noe svar i setningen?"
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "📰"
+  },
+  {
+   "id": "nor-4-3",
+   "fag": "norsk",
+   "tittel": {
+    "nn": "Nynorsk, bokmål og samisk",
+    "nb": "Nynorsk, bokmål og samisk"
+   },
+   "kompetansemaal": {
+    "kode": "NOR01-08",
+    "etterTrinn": 4,
+    "tekst": "Samanlikne ord på bokmål, nynorsk og samisk",
+    "km": [
+     "KM14168",
+     "KM14161"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "nor-4-3-1",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Same ord på nynorsk og bokmål.",
+      "nb": "Samme ord på nynorsk og bokmål."
+     },
+     "par": [
+      [
+       {
+        "nn": "heim",
+        "nb": "heim"
+       },
+       {
+        "nn": "hjem",
+        "nb": "hjem"
+       }
+      ],
+      [
+       {
+        "nn": "mjølk",
+        "nb": "mjølk"
+       },
+       {
+        "nn": "melk",
+        "nb": "melk"
+       }
+      ],
+      [
+       {
+        "nn": "berre",
+        "nb": "berre"
+       },
+       {
+        "nn": "bare",
+        "nb": "bare"
+       }
+      ],
+      [
+       {
+        "nn": "nokre",
+        "nb": "nokre"
+       },
+       {
+        "nn": "noen",
+        "nb": "noen"
+       }
+      ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Sei orda høgt. Mange liknar.",
+       "nb": "Si ordene høyt. Mange ligner."
+      },
+      {
+       "nn": "Mjølk kjem frå kua på begge språka.",
+       "nb": "Mjølk kommer fra kua på begge språkene."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nor-4-3-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er «ikke» på nynorsk?",
+      "nb": "Hva er «ikke» på nynorsk?"
+     },
+     "alternativ": [
+      {
+       "nn": "icke",
+       "nb": "icke"
+      },
+      {
+       "nn": "inte",
+       "nb": "inte"
+      },
+      {
+       "nn": "ikkje",
+       "nb": "ikkje"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "På svensk seier dei «inte».",
+       "nb": "På svensk sier de «inte»."
+      },
+      {
+       "nn": "På nynorsk kjem det ein kj-lyd i midten.",
+       "nb": "På nynorsk kommer det en kj-lyd i midten."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nor-4-3-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er det nynorske ordet «høyre» på bokmål?",
+      "nb": "Hva er det nynorske ordet «høyre» på bokmål?"
+     },
+     "alternativ": [
+      {
+       "nn": "høre",
+       "nb": "høre"
+      },
+      {
+       "nn": "høgre",
+       "nb": "høgre"
+      },
+      {
+       "nn": "hår",
+       "nb": "hår"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Du gjer det med øyra.",
+       "nb": "Du gjør det med ørene."
+      },
+      {
+       "nn": "Bokmål har ofte éin vokal der nynorsk har to.",
+       "nb": "Bokmål har ofte én vokal der nynorsk har to."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nor-4-3-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er «jeg kommer» på nynorsk?",
+      "nb": "Hva er «jeg kommer» på nynorsk?"
+     },
+     "alternativ": [
+      {
+       "nn": "eg kjem",
+       "nb": "eg kjem"
+      },
+      {
+       "nn": "jeg kjem",
+       "nb": "jeg kjem"
+      },
+      {
+       "nn": "eg kommer",
+       "nb": "eg kommer"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Begge orda må vere på nynorsk.",
+       "nb": "Begge ordene må være på nynorsk."
+      },
+      {
+       "nn": "«Jeg» blir «eg».",
+       "nb": "«Jeg» blir «eg»."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nor-4-3-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva tyder det samiske ordet «giitu»?",
+      "nb": "Hva betyr det samiske ordet «giitu»?"
+     },
+     "alternativ": [
+      {
+       "nn": "takk",
+       "nb": "takk"
+      },
+      {
+       "nn": "hei",
+       "nb": "hei"
+      },
+      {
+       "nn": "ha det",
+       "nb": "ha det"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Du seier det når du har fått noko.",
+       "nb": "Du sier det når du har fått noe."
+      },
+      {
+       "nn": "På engelsk heiter det «thank you».",
+       "nb": "På engelsk heter det «thank you»."
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "nor-4-3-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva språk er offisielle i Noreg?",
+      "nb": "Hvilke språk er offisielle i Norge?"
+     },
+     "alternativ": [
+      {
+       "nn": "norsk og samisk",
+       "nb": "norsk og samisk"
+      },
+      {
+       "nn": "norsk og dansk",
+       "nb": "norsk og dansk"
+      },
+      {
+       "nn": "norsk og engelsk",
+       "nb": "norsk og engelsk"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "To språk har ein eigen plass i lova.",
+       "nb": "To språk har en egen plass i loven."
+      },
+      {
+       "nn": "Det eine er språket til urfolket.",
+       "nb": "Det ene er språket til urfolket."
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "🗣️"
+  },
+  {
+   "id": "nor-4-4",
+   "fag": "norsk",
+   "tittel": {
+    "nn": "Ordklassar og bøying",
+    "nb": "Ordklasser og bøying"
+   },
+   "kompetansemaal": {
+    "kode": "NOR01-08",
+    "etterTrinn": 4,
+    "tekst": "Bøye verb, substantiv og adjektiv",
+    "km": [
+     "KM14159"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "nor-4-4-1",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Bøy verbet: å hoppe.",
+      "nb": "Bøy verbet: å hoppe."
+     },
+     "element": [
+      {
+       "nn": "hoppar",
+       "nb": "hopper"
+      },
+      {
+       "nn": "hoppa",
+       "nb": "hoppet"
+      },
+      {
+       "nn": "har hoppa",
+       "nb": "har hoppet"
+      }
+     ],
+     "hjelp": [
+      {
+       "nn": "Byrj med det som skjer no.",
+       "nb": "Begynn med det som skjer nå."
+      },
+      {
+       "nn": "«Har» står framfor den siste forma.",
+       "nb": "«Har» står framfor den siste formen."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nor-4-4-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er «huset»?",
+      "nb": "Hva er «huset»?"
+     },
+     "alternativ": [
+      {
+       "nn": "bestemt form eintal",
+       "nb": "bestemt form entall"
+      },
+      {
+       "nn": "fleirtal",
+       "nb": "flertall"
+      },
+      {
+       "nn": "ubestemt form eintal",
+       "nb": "ubestemt form entall"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Eit hus – huset.",
+       "nb": "Et hus – huset."
+      },
+      {
+       "nn": "Veit vi kva hus det er snakk om?",
+       "nb": "Vet vi hvilket hus det er snakk om?"
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nor-4-4-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er fortid av «å gå»?",
+      "nb": "Hva er fortid av «å gå»?"
+     },
+     "alternativ": [
+      {
+       "nn": "går",
+       "nb": "går"
+      },
+      {
+       "nn": "gjekk",
+       "nb": "gikk"
+      },
+      {
+       "nn": "har gått",
+       "nb": "har gått"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "I dag går eg. I går …",
+       "nb": "I dag går jeg. I går …"
+      },
+      {
+       "nn": "Ordet sluttar på to k-ar.",
+       "nb": "Ordet slutter på to k-er."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nor-4-4-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva ord er eit pronomen?",
+      "nb": "Hvilket ord er et pronomen?"
+     },
+     "alternativ": [
+      {
+       "nn": "fin",
+       "nb": "fin"
+      },
+      {
+       "nn": "ho",
+       "nb": "hun"
+      },
+      {
+       "nn": "hest",
+       "nb": "hest"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Eit pronomen står i staden for eit namn.",
+       "nb": "Et pronomen står i stedet for et navn."
+      },
+      {
+       "nn": "«Kari syng» kan bli «… syng».",
+       "nb": "«Kari synger» kan bli «… synger»."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nor-4-4-5",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Bøy adjektivet: stor.",
+      "nb": "Bøy adjektivet: stor."
+     },
+     "element": [
+      {
+       "nn": "stor",
+       "nb": "stor"
+      },
+      {
+       "nn": "større",
+       "nb": "større"
+      },
+      {
+       "nn": "størst",
+       "nb": "størst"
+      }
+     ],
+     "hjelp": [
+      {
+       "nn": "Det siste ordet brukar vi når ingen er meir.",
+       "nb": "Det siste ordet bruker vi når ingen er mer."
+      },
+      {
+       "nn": "«… enn» høyrer til det i midten.",
+       "nb": "«… enn» hører til det i midten."
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "nor-4-4-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er fleirtal av «ei bok»?",
+      "nb": "Hva er flertall av «en bok»?"
+     },
+     "alternativ": [
+      {
+       "nn": "boker",
+       "nb": "boker"
+      },
+      {
+       "nn": "boka",
+       "nb": "boken"
+      },
+      {
+       "nn": "bøker",
+       "nb": "bøker"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Vokalen endrar seg i fleirtal.",
+       "nb": "Vokalen endrer seg i flertall."
+      },
+      {
+       "nn": "Same mønster: ei rot – røter.",
+       "nb": "Samme mønster: en rot – røtter."
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "🔧"
+  },
+  {
+   "id": "nor-4-5",
+   "fag": "norsk",
+   "tittel": {
+    "nn": "Forteljing og lesing",
+    "nb": "Fortelling og lesing"
+   },
+   "kompetansemaal": {
+    "kode": "NOR01-08",
+    "etterTrinn": 4,
+    "tekst": "Lese og skrive forteljingar med struktur og skildring",
+    "km": [
+     "KM14164",
+     "KM14162"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "nor-4-5-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "«Hjartet hamra, og Ida stirte på døra.» Korleis har Ida det?",
+      "nb": "«Hjertet hamret, og Ida stirte på døra.» Hvordan har Ida det?"
+     },
+     "alternativ": [
+      {
+       "nn": "Ho er redd",
+       "nb": "Hun er redd"
+      },
+      {
+       "nn": "Ho er trøytt",
+       "nb": "Hun er trøtt"
+      },
+      {
+       "nn": "Ho er svolten",
+       "nb": "Hun er sulten"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Kjensla står ikkje rett ut.",
+       "nb": "Følelsen står ikke rett ut."
+      },
+      {
+       "nn": "Når hamrar hjartet ditt?",
+       "nb": "Når hamrer hjertet ditt?"
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nor-4-5-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er ei skildring?",
+      "nb": "Hva er en skildring?"
+     },
+     "alternativ": [
+      {
+       "nn": "å telje ord",
+       "nb": "å telle ord"
+      },
+      {
+       "nn": "å skrive ei liste",
+       "nb": "å skrive en liste"
+      },
+      {
+       "nn": "å fortelje korleis noko ser ut eller kjennest",
+       "nb": "å fortelle hvordan noe ser ut eller føles"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Når du skildrar, ser lesaren det for seg.",
+       "nb": "Når du skildrer, ser leseren det for seg."
+      },
+      {
+       "nn": "Du brukar ofte adjektiv og sansar.",
+       "nb": "Du bruker ofte adjektiver og sanser."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nor-4-5-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva teikn viser at nokon snakkar i ein tekst?",
+      "nb": "Hvilket tegn viser at noen snakker i en tekst?"
+     },
+     "alternativ": [
+      {
+       "nn": "hermeteikn « »",
+       "nb": "anførselstegn « »"
+      },
+      {
+       "nn": "parentes ( )",
+       "nb": "parentes ( )"
+      },
+      {
+       "nn": "komma ,",
+       "nb": "komma ,"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Teikna kjem i par, rundt det som blir sagt.",
+       "nb": "Tegnene kommer i par, rundt det som blir sagt."
+      },
+      {
+       "nn": "Dei ser ut som små vinklar.",
+       "nb": "De ser ut som små vinkler."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nor-4-5-4",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Set delane i rekkjefølgje.",
+      "nb": "Sett delene i rekkefølge."
+     },
+     "element": [
+      {
+       "nn": "Mia mista nøkkelen.",
+       "nb": "Mia mistet nøkkelen."
+      },
+      {
+       "nn": "Ho leita overalt.",
+       "nb": "Hun lette overalt."
+      },
+      {
+       "nn": "Til slutt fann ho han i skoen.",
+       "nb": "Til slutt fant hun den i skoen."
+      },
+      {
+       "nn": "Ho låste opp døra.",
+       "nb": "Hun låste opp døra."
+      }
+     ],
+     "hjelp": [
+      {
+       "nn": "Først må det oppstå eit problem.",
+       "nb": "Først må det oppstå et problem."
+      },
+      {
+       "nn": "Ho må finne nøkkelen før ho kan bruke han.",
+       "nb": "Hun må finne nøkkelen før hun kan bruke den."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nor-4-5-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva start er mest spennande?",
+      "nb": "Hvilken start er mest spennende?"
+     },
+     "alternativ": [
+      {
+       "nn": "Her er teksten min.",
+       "nb": "Her er teksten min."
+      },
+      {
+       "nn": "Plutseleg slokna alle lysa.",
+       "nb": "Plutselig sluknet alle lysene."
+      },
+      {
+       "nn": "Eg skal skrive om ein tur.",
+       "nb": "Jeg skal skrive om en tur."
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Ein god start gjer at du vil lese vidare.",
+       "nb": "En god start gjør at du vil lese videre."
+      },
+      {
+       "nn": "Kvar skjer det noko med ein gong?",
+       "nb": "Hvor skjer det noe med en gang?"
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "nor-4-5-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva bindeord passar? Eg tok jakke, ___ det var kaldt.",
+      "nb": "Hvilket bindeord passer? Jeg tok jakke, ___ det var kaldt."
+     },
+     "alternativ": [
+      {
+       "nn": "fordi",
+       "nb": "fordi"
+      },
+      {
+       "nn": "men",
+       "nb": "men"
+      },
+      {
+       "nn": "eller",
+       "nb": "eller"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Den siste delen gir ein grunn.",
+       "nb": "Den siste delen gir en grunn."
+      },
+      {
+       "nn": "Kva ord svarer på «kvifor»?",
+       "nb": "Hvilket ord svarer på «hvorfor»?"
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "📖"
+  },
+  {
+   "id": "eng-4-2",
+   "fag": "engelsk",
+   "tittel": {
+    "nn": "Dyr og natur",
+    "nb": "Dyr og natur"
+   },
+   "kompetansemaal": {
+    "kode": "ENG01-06",
+    "etterTrinn": 4,
+    "tekst": "Bruke ord om natur og beskrive dyr",
+    "km": [
+     "KM13347",
+     "KM13348"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "eng-4-2-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er «squirrel»?",
+      "nb": "Hva er «squirrel»?"
+     },
+     "alternativ": [
+      {
+       "nn": "ekorn",
+       "nb": "ekorn"
+      },
+      {
+       "nn": "slange",
+       "nb": "slange"
+      },
+      {
+       "nn": "skilpadde",
+       "nb": "skilpadde"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Dyret har stor, lodden hale.",
+       "nb": "Dyret har stor, lodden hale."
+      },
+      {
+       "nn": "Det samlar nøtter.",
+       "nb": "Det samler nøtter."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "eng-4-2-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Which animal is the biggest?",
+      "nb": "Which animal is the biggest?"
+     },
+     "alternativ": [
+      {
+       "nn": "the whale",
+       "nb": "the whale"
+      },
+      {
+       "nn": "the mouse",
+       "nb": "the mouse"
+      },
+      {
+       "nn": "the horse",
+       "nb": "the horse"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "«Biggest» tyder størst.",
+       "nb": "«Biggest» betyr størst."
+      },
+      {
+       "nn": "Dyret lever i havet.",
+       "nb": "Dyret lever i havet."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "eng-4-2-3",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Finn rett tyding.",
+      "nb": "Finn riktig betydning."
+     },
+     "par": [
+      [
+       {
+        "nn": "forest",
+        "nb": "forest"
+       },
+       {
+        "nn": "skog",
+        "nb": "skog"
+       }
+      ],
+      [
+       {
+        "nn": "river",
+        "nb": "river"
+       },
+       {
+        "nn": "elv",
+        "nb": "elv"
+       }
+      ],
+      [
+       {
+        "nn": "mountain",
+        "nb": "mountain"
+       },
+       {
+        "nn": "fjell",
+        "nb": "fjell"
+       }
+      ],
+      [
+       {
+        "nn": "island",
+        "nb": "island"
+       },
+       {
+        "nn": "øy",
+        "nb": "øy"
+       }
+      ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Ei øy har vatn rundt seg.",
+       "nb": "En øy har vann rundt seg."
+      },
+      {
+       "nn": "«Mountain» er høgt. «River» renn.",
+       "nb": "«Mountain» er høyt. «River» renner."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "eng-4-2-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Fyll inn: Birds ___ two wings.",
+      "nb": "Fyll inn: Birds ___ two wings."
+     },
+     "alternativ": [
+      {
+       "nn": "is",
+       "nb": "is"
+      },
+      {
+       "nn": "have",
+       "nb": "have"
+      },
+      {
+       "nn": "has",
+       "nb": "has"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Det er fleire fuglar.",
+       "nb": "Det er flere fugler."
+      },
+      {
+       "nn": "I have, you have, he has, they …",
+       "nb": "I have, you have, he has, they …"
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "eng-4-2-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Fyll inn: A snake ___ legs.",
+      "nb": "Fyll inn: A snake ___ legs."
+     },
+     "alternativ": [
+      {
+       "nn": "doesn't have",
+       "nb": "doesn't have"
+      },
+      {
+       "nn": "not have",
+       "nb": "not have"
+      },
+      {
+       "nn": "don't have",
+       "nb": "don't have"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Ei slange er eitt dyr: it.",
+       "nb": "En slange er ett dyr: it."
+      },
+      {
+       "nn": "He, she og it får «does».",
+       "nb": "He, she og it får «does»."
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "eng-4-2-6",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Lag ei setning.",
+      "nb": "Lag en setning."
+     },
+     "element": [
+      {
+       "nn": "The",
+       "nb": "The"
+      },
+      {
+       "nn": "small",
+       "nb": "small"
+      },
+      {
+       "nn": "bird",
+       "nb": "bird"
+      },
+      {
+       "nn": "is",
+       "nb": "is"
+      },
+      {
+       "nn": "singing",
+       "nb": "singing"
+      }
+     ],
+     "hjelp": [
+      {
+       "nn": "Adjektivet står framfor substantivet.",
+       "nb": "Adjektivet står framfor substantivet."
+      },
+      {
+       "nn": "«Is» og «-ing» høyrer saman.",
+       "nb": "«Is» og «-ing» hører sammen."
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "🐾"
+  },
+  {
+   "id": "eng-4-3",
+   "fag": "engelsk",
+   "tittel": {
+    "nn": "I går og i dag",
+    "nb": "I går og i dag"
+   },
+   "kompetansemaal": {
+    "kode": "ENG01-06",
+    "etterTrinn": 4,
+    "tekst": "Bruke verb i notid og fortid",
+    "km": [
+     "KM13345",
+     "KM13344"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "eng-4-3-1",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Finn fortidsforma.",
+      "nb": "Finn fortidsformen."
+     },
+     "par": [
+      [
+       {
+        "nn": "play",
+        "nb": "play"
+       },
+       {
+        "nn": "played",
+        "nb": "played"
+       }
+      ],
+      [
+       {
+        "nn": "is",
+        "nb": "is"
+       },
+       {
+        "nn": "was",
+        "nb": "was"
+       }
+      ],
+      [
+       {
+        "nn": "go",
+        "nb": "go"
+       },
+       {
+        "nn": "went",
+        "nb": "went"
+       }
+      ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Dei fleste verb får -ed i fortid.",
+       "nb": "De fleste verb får -ed i fortid."
+      },
+      {
+       "nn": "To av desse er uregelrette.",
+       "nb": "To av disse er uregelrette."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "eng-4-3-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Fyll inn: Yesterday I ___ at home.",
+      "nb": "Fyll inn: Yesterday I ___ at home."
+     },
+     "alternativ": [
+      {
+       "nn": "is",
+       "nb": "is"
+      },
+      {
+       "nn": "was",
+       "nb": "was"
+      },
+      {
+       "nn": "am",
+       "nb": "am"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Yesterday er i går.",
+       "nb": "Yesterday er i går."
+      },
+      {
+       "nn": "Fortid av «am» er …",
+       "nb": "Fortid av «am» er …"
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "eng-4-3-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Fyll inn: She ___ pizza last night.",
+      "nb": "Fyll inn: She ___ pizza last night."
+     },
+     "alternativ": [
+      {
+       "nn": "eat",
+       "nb": "eat"
+      },
+      {
+       "nn": "ate",
+       "nb": "ate"
+      },
+      {
+       "nn": "eats",
+       "nb": "eats"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Last night er i går kveld. Det er fortid.",
+       "nb": "Last night er i går kveld. Det er fortid."
+      },
+      {
+       "nn": "Eat er uregelrett.",
+       "nb": "Eat er uregelrett."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "eng-4-3-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva setning er i fortid?",
+      "nb": "Hvilken setning er i fortid?"
+     },
+     "alternativ": [
+      {
+       "nn": "We watched a film.",
+       "nb": "We watched a film."
+      },
+      {
+       "nn": "We watch a film.",
+       "nb": "We watch a film."
+      },
+      {
+       "nn": "We are watching a film.",
+       "nb": "We are watching a film."
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Sjå på slutten av verbet.",
+       "nb": "Se på slutten av verbet."
+      },
+      {
+       "nn": "«-ed» tyder ofte fortid.",
+       "nb": "«-ed» betyr ofte fortid."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "eng-4-3-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Fyll inn: I ___ like fish. (Eg likar ikkje fisk)",
+      "nb": "Fyll inn: I ___ like fish. (Jeg liker ikke fisk)"
+     },
+     "alternativ": [
+      {
+       "nn": "don't",
+       "nb": "don't"
+      },
+      {
+       "nn": "doesn't",
+       "nb": "doesn't"
+      },
+      {
+       "nn": "not",
+       "nb": "not"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "«Do not» blir slått saman.",
+       "nb": "«Do not» blir slått sammen."
+      },
+      {
+       "nn": "«Doesn't» brukar vi med he, she og it.",
+       "nb": "«Doesn't» bruker vi med he, she og it."
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "eng-4-3-6",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Set i rekkjefølgje.",
+      "nb": "Sett i rekkefølge."
+     },
+     "element": [
+      {
+       "nn": "yesterday",
+       "nb": "yesterday"
+      },
+      {
+       "nn": "today",
+       "nb": "today"
+      },
+      {
+       "nn": "tomorrow",
+       "nb": "tomorrow"
+      }
+     ],
+     "hjelp": [
+      {
+       "nn": "«Today» er i dag.",
+       "nb": "«Today» er i dag."
+      },
+      {
+       "nn": "I går kjem først.",
+       "nb": "I går kommer først."
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "⏮️"
+  },
+  {
+   "id": "eng-4-4",
+   "fag": "engelsk",
+   "tittel": {
+    "nn": "Engelsk i verda",
+    "nb": "Engelsk i verden"
+   },
+   "kompetansemaal": {
+    "kode": "ENG01-06",
+    "etterTrinn": 4,
+    "tekst": "Kjenne til stader og tradisjonar der engelsk blir brukt",
+    "km": [
+     "KM13353"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "eng-4-4-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er hovudstaden i England?",
+      "nb": "Hva er hovedstaden i England?"
+     },
+     "alternativ": [
+      {
+       "nn": "New York",
+       "nb": "New York"
+      },
+      {
+       "nn": "Paris",
+       "nb": "Paris"
+      },
+      {
+       "nn": "London",
+       "nb": "London"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Big Ben og dei raude bussane er der.",
+       "nb": "Big Ben og de røde bussene er der."
+      },
+      {
+       "nn": "Byen ligg ved elva Themsen.",
+       "nb": "Byen ligger ved elva Themsen."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "eng-4-4-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva land har kenguruar?",
+      "nb": "Hvilket land har kenguruer?"
+     },
+     "alternativ": [
+      {
+       "nn": "Australia",
+       "nb": "Australia"
+      },
+      {
+       "nn": "Canada",
+       "nb": "Canada"
+      },
+      {
+       "nn": "Irland",
+       "nb": "Irland"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Landet ligg på den andre sida av Jorda.",
+       "nb": "Landet ligger på den andre siden av Jorda."
+      },
+      {
+       "nn": "Der er det sommar til jul.",
+       "nb": "Der er det sommer til jul."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "eng-4-4-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva farge har dei kjende telefonkioskane i London?",
+      "nb": "Hvilken farge har de kjente telefonkioskene i London?"
+     },
+     "alternativ": [
+      {
+       "nn": "red",
+       "nb": "red"
+      },
+      {
+       "nn": "green",
+       "nb": "green"
+      },
+      {
+       "nn": "blue",
+       "nb": "blue"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Dei har same farge som dei kjende bussane.",
+       "nb": "De har samme farge som de kjente bussene."
+      },
+      {
+       "nn": "Det er òg fargen på eit modent eple.",
+       "nb": "Det er også fargen på et modent eple."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "eng-4-4-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er «Halloween»?",
+      "nb": "Hva er «Halloween»?"
+     },
+     "alternativ": [
+      {
+       "nn": "ein fotballkamp",
+       "nb": "en fotballkamp"
+      },
+      {
+       "nn": "ein kveld med utkledde barn og gresskar",
+       "nb": "en kveld med utkledde barn og gresskar"
+      },
+      {
+       "nn": "nasjonaldagen i Canada",
+       "nb": "nasjonaldagen i Canada"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Barn seier «trick or treat».",
+       "nb": "Barn sier «trick or treat»."
+      },
+      {
+       "nn": "Dagen er 31. oktober.",
+       "nb": "Dagen er 31. oktober."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "eng-4-4-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "I kva by står Fridomsgudinna?",
+      "nb": "I hvilken by står Frihetsgudinnen?"
+     },
+     "alternativ": [
+      {
+       "nn": "New York",
+       "nb": "New York"
+      },
+      {
+       "nn": "London",
+       "nb": "London"
+      },
+      {
+       "nn": "Sydney",
+       "nb": "Sydney"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Statuen står i USA.",
+       "nb": "Statuen står i USA."
+      },
+      {
+       "nn": "Byen har mange skyskraparar.",
+       "nb": "Byen har mange skyskrapere."
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "eng-4-4-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "I kva land er engelsk eit hovudspråk?",
+      "nb": "I hvilket land er engelsk et hovedspråk?"
+     },
+     "alternativ": [
+      {
+       "nn": "New Zealand",
+       "nb": "New Zealand"
+      },
+      {
+       "nn": "Brasil",
+       "nb": "Brasil"
+      },
+      {
+       "nn": "Kina",
+       "nb": "Kina"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "I Brasil snakkar dei portugisisk.",
+       "nb": "I Brasil snakker de portugisisk."
+      },
+      {
+       "nn": "Sjå etter eit engelsk ord i namnet.",
+       "nb": "Se etter et engelsk ord i navnet."
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "🗺️"
+  },
+  {
+   "id": "eng-4-5",
+   "fag": "engelsk",
+   "tittel": {
+    "nn": "Spør og svar",
+    "nb": "Spør og svar"
+   },
+   "kompetansemaal": {
+    "kode": "ENG01-06",
+    "etterTrinn": 4,
+    "tekst": "Delta i samtalar og stille spørsmål",
+    "km": [
+     "KM13342",
+     "KM13341"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "eng-4-5-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva spørjeord tyder «kvar»?",
+      "nb": "Hvilket spørreord betyr «hvor»?"
+     },
+     "alternativ": [
+      {
+       "nn": "where",
+       "nb": "where"
+      },
+      {
+       "nn": "who",
+       "nb": "who"
+      },
+      {
+       "nn": "when",
+       "nb": "when"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "«Who» er kven.",
+       "nb": "«Who» er hvem."
+      },
+      {
+       "nn": "«When» er når.",
+       "nb": "«When» er når."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "eng-4-5-2",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Finn rett tyding.",
+      "nb": "Finn riktig betydning."
+     },
+     "par": [
+      [
+       {
+        "nn": "what",
+        "nb": "what"
+       },
+       {
+        "nn": "kva",
+        "nb": "hva"
+       }
+      ],
+      [
+       {
+        "nn": "why",
+        "nb": "why"
+       },
+       {
+        "nn": "kvifor",
+        "nb": "hvorfor"
+       }
+      ],
+      [
+       {
+        "nn": "when",
+        "nb": "when"
+       },
+       {
+        "nn": "når",
+        "nb": "når"
+       }
+      ],
+      [
+       {
+        "nn": "who",
+        "nb": "who"
+       },
+       {
+        "nn": "kven",
+        "nb": "hvem"
+       }
+      ]
+     ],
+     "hjelp": [
+      {
+       "nn": "«What is your name?» kjenner du.",
+       "nb": "«What is your name?» kjenner du."
+      },
+      {
+       "nn": "«Why» spør du når du vil ha ein grunn.",
+       "nb": "«Why» spør du når du vil ha en grunn."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "eng-4-5-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "___ is your birthday? – It's in May.",
+      "nb": "___ is your birthday? – It's in May."
+     },
+     "alternativ": [
+      {
+       "nn": "Where",
+       "nb": "Where"
+      },
+      {
+       "nn": "When",
+       "nb": "When"
+      },
+      {
+       "nn": "Who",
+       "nb": "Who"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Svaret er ei tid.",
+       "nb": "Svaret er en tid."
+      },
+      {
+       "nn": "Kva ord spør etter tid?",
+       "nb": "Hvilket ord spør etter tid?"
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "eng-4-5-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "What's the weather like?",
+      "nb": "What's the weather like?"
+     },
+     "alternativ": [
+      {
+       "nn": "It's Monday.",
+       "nb": "It's Monday."
+      },
+      {
+       "nn": "It's mine.",
+       "nb": "It's mine."
+      },
+      {
+       "nn": "It's raining.",
+       "nb": "It's raining."
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "«Weather» tyder vêr.",
+       "nb": "«Weather» betyr vær."
+      },
+      {
+       "nn": "Kva svar handlar om regn eller sol?",
+       "nb": "Hvilket svar handler om regn eller sol?"
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "eng-4-5-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva seier du når du ikkje høyrde?",
+      "nb": "Hva sier du når du ikke hørte?"
+     },
+     "alternativ": [
+      {
+       "nn": "You're welcome.",
+       "nb": "You're welcome."
+      },
+      {
+       "nn": "Happy birthday!",
+       "nb": "Happy birthday!"
+      },
+      {
+       "nn": "Sorry, can you say that again?",
+       "nb": "Sorry, can you say that again?"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "«Again» tyder igjen.",
+       "nb": "«Again» betyr igjen."
+      },
+      {
+       "nn": "Du vil at den andre skal seie det éin gong til.",
+       "nb": "Du vil at den andre skal si det én gang til."
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "eng-4-5-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Nokon seier «Thank you». Kva svarer du?",
+      "nb": "Noen sier «Thank you». Hva svarer du?"
+     },
+     "alternativ": [
+      {
+       "nn": "Yes, please.",
+       "nb": "Yes, please."
+      },
+      {
+       "nn": "I'm sorry.",
+       "nb": "I'm sorry."
+      },
+      {
+       "nn": "You're welcome.",
+       "nb": "You're welcome."
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "På norsk seier vi «ver så god».",
+       "nb": "På norsk sier vi «vær så god»."
+      },
+      {
+       "nn": "«Welcome» tyder òg velkomen.",
+       "nb": "«Welcome» betyr også velkommen."
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "💬"
+  },
+  {
+   "id": "sam-4-2",
+   "fag": "samfunnsfag",
+   "tittel": {
+    "nn": "Landskap og landsdelar",
+    "nb": "Landskap og landsdeler"
+   },
+   "kompetansemaal": {
+    "kode": "SAF01-05",
+    "etterTrinn": 4,
+    "tekst": "Beskrive landskapsformer og geografiske hovudtrekk i Noreg",
+    "km": [
+     "KM14672"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "sam-4-2-1",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Kor mange landsdelar har Noreg?",
+      "nb": "Hvor mange landsdeler har Norge?"
+     },
+     "fasit": 5,
+     "eining": {
+      "nn": "landsdelar",
+      "nb": "landsdeler"
+     },
+     "hjelp": [
+      {
+       "nn": "Nord-Noreg og Trøndelag er to av dei.",
+       "nb": "Nord-Norge og Trøndelag er to av dem."
+      },
+      {
+       "nn": "Så er det aust, vest og sør.",
+       "nb": "Så er det øst, vest og sør."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "sam-4-2-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "I kva landsdel ligg Bergen?",
+      "nb": "I hvilken landsdel ligger Bergen?"
+     },
+     "alternativ": [
+      {
+       "nn": "Austlandet",
+       "nb": "Østlandet"
+      },
+      {
+       "nn": "Vestlandet",
+       "nb": "Vestlandet"
+      },
+      {
+       "nn": "Trøndelag",
+       "nb": "Trøndelag"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Byen ligg ut mot Nordsjøen.",
+       "nb": "Byen ligger ut mot Nordsjøen."
+      },
+      {
+       "nn": "Kva himmelretning er det?",
+       "nb": "Hvilken himmelretning er det?"
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "sam-4-2-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva laga dei norske fjordane?",
+      "nb": "Hva lagde de norske fjordene?"
+     },
+     "alternativ": [
+      {
+       "nn": "vulkanar",
+       "nb": "vulkaner"
+      },
+      {
+       "nn": "folk med spade",
+       "nb": "folk med spade"
+      },
+      {
+       "nn": "isbrear",
+       "nb": "isbreer"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Det skjedde i istidene.",
+       "nb": "Det skjedde i istidene."
+      },
+      {
+       "nn": "Noko tungt og kaldt grov seg ned i fjellet.",
+       "nb": "Noe tungt og kaldt grov seg ned i fjellet."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "sam-4-2-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er den lengste elva i Noreg?",
+      "nb": "Hva er den lengste elva i Norge?"
+     },
+     "alternativ": [
+      {
+       "nn": "Akerselva",
+       "nb": "Akerselva"
+      },
+      {
+       "nn": "Glomma",
+       "nb": "Glomma"
+      },
+      {
+       "nn": "Nidelva",
+       "nb": "Nidelva"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Ho renn gjennom Austlandet.",
+       "nb": "Den renner gjennom Østlandet."
+      },
+      {
+       "nn": "Ho er over 600 kilometer lang og endar ved Fredrikstad.",
+       "nb": "Den er over 600 kilometer lang og ender ved Fredrikstad."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "sam-4-2-5",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva by ligg i kva landsdel?",
+      "nb": "Hvilken by ligger i hvilken landsdel?"
+     },
+     "par": [
+      [
+       {
+        "nn": "Tromsø",
+        "nb": "Tromsø"
+       },
+       {
+        "nn": "Nord-Noreg",
+        "nb": "Nord-Norge"
+       }
+      ],
+      [
+       {
+        "nn": "Stavanger",
+        "nb": "Stavanger"
+       },
+       {
+        "nn": "Vestlandet",
+        "nb": "Vestlandet"
+       }
+      ],
+      [
+       {
+        "nn": "Kristiansand",
+        "nb": "Kristiansand"
+       },
+       {
+        "nn": "Sørlandet",
+        "nb": "Sørlandet"
+       }
+      ],
+      [
+       {
+        "nn": "Lillehammer",
+        "nb": "Lillehammer"
+       },
+       {
+        "nn": "Austlandet",
+        "nb": "Østlandet"
+       }
+      ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Tromsø ligg lengst nord av desse.",
+       "nb": "Tromsø ligger lengst nord av disse."
+      },
+      {
+       "nn": "Kristiansand ligg heilt i sør.",
+       "nb": "Kristiansand ligger helt i sør."
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "sam-4-2-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kvifor er kysten av Noreg mildare enn mange stader like langt nord?",
+      "nb": "Hvorfor er kysten av Norge mildere enn mange steder like langt nord?"
+     },
+     "alternativ": [
+      {
+       "nn": "Havstraumen gir varme",
+       "nb": "Havstrømmen gir varme"
+      },
+      {
+       "nn": "Sola er nærare",
+       "nb": "Sola er nærmere"
+      },
+      {
+       "nn": "Det er mange hus der",
+       "nb": "Det er mange hus der"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Golfstraumen kjem sørfrå.",
+       "nb": "Golfstrømmen kommer sørfra."
+      },
+      {
+       "nn": "Kva har han med seg?",
+       "nb": "Hva har den med seg?"
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "🏔️"
+  },
+  {
+   "id": "sam-4-3",
+   "fag": "samfunnsfag",
+   "tittel": {
+    "nn": "Samisk kultur",
+    "nb": "Samisk kultur"
+   },
+   "kompetansemaal": {
+    "kode": "SAF01-05",
+    "etterTrinn": 4,
+    "tekst": "Utforske samisk kultur og historie",
+    "km": [
+     "KM14671"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "sam-4-3-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva heiter den samiske songen?",
+      "nb": "Hva heter den samiske sangen?"
+     },
+     "alternativ": [
+      {
+       "nn": "opera",
+       "nb": "opera"
+      },
+      {
+       "nn": "joik",
+       "nb": "joik"
+      },
+      {
+       "nn": "rap",
+       "nb": "rap"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Han kan handle om ein person, eit dyr eller ein plass.",
+       "nb": "Den kan handle om en person, et dyr eller en plass."
+      },
+      {
+       "nn": "Ordet har fire bokstavar.",
+       "nb": "Ordet har fire bokstaver."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "sam-4-3-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva dyr er viktig i samisk kultur?",
+      "nb": "Hvilket dyr er viktig i samisk kultur?"
+     },
+     "alternativ": [
+      {
+       "nn": "kamel",
+       "nb": "kamel"
+      },
+      {
+       "nn": "rein",
+       "nb": "rein"
+      },
+      {
+       "nn": "struts",
+       "nb": "struts"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Dyret har gevir og tåler kulde godt.",
+       "nb": "Dyret har gevir og tåler kulde godt."
+      },
+      {
+       "nn": "Samiske familiar flyttar med flokken.",
+       "nb": "Samiske familier flytter med flokken."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "sam-4-3-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er ein lavvo?",
+      "nb": "Hva er en lavvo?"
+     },
+     "alternativ": [
+      {
+       "nn": "ein båt",
+       "nb": "en båt"
+      },
+      {
+       "nn": "eit telt",
+       "nb": "et telt"
+      },
+      {
+       "nn": "ei lue",
+       "nb": "en lue"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Du kan ha bål i midten.",
+       "nb": "Du kan ha bål i midten."
+      },
+      {
+       "nn": "Det er forma som ei kjegle.",
+       "nb": "Det er formet som en kjegle."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "sam-4-3-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "I kva fire land bur samane?",
+      "nb": "I hvilke fire land bor samene?"
+     },
+     "alternativ": [
+      {
+       "nn": "Noreg, Danmark, Island og Irland",
+       "nb": "Norge, Danmark, Island og Irland"
+      },
+      {
+       "nn": "Noreg, Sverige, Finland og Russland",
+       "nb": "Norge, Sverige, Finland og Russland"
+      },
+      {
+       "nn": "Sverige, Polen, Tyskland og Russland",
+       "nb": "Sverige, Polen, Tyskland og Russland"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Området heiter Sápmi og ligg i nord.",
+       "nb": "Området heter Sápmi og ligger i nord."
+      },
+      {
+       "nn": "Dei fire landa ligg ved sida av kvarandre.",
+       "nb": "De fire landene ligger ved siden av hverandre."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "sam-4-3-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva heiter området der samane har budd i lange tider?",
+      "nb": "Hva heter området der samene har bodd i lange tider?"
+     },
+     "alternativ": [
+      {
+       "nn": "Sápmi",
+       "nb": "Sápmi"
+      },
+      {
+       "nn": "Jotunheimen",
+       "nb": "Jotunheimen"
+      },
+      {
+       "nn": "Svalbard",
+       "nb": "Svalbard"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Ordet liknar på «same».",
+       "nb": "Ordet ligner på «same»."
+      },
+      {
+       "nn": "Det strekkjer seg over fire land.",
+       "nb": "Det strekker seg over fire land."
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "sam-4-3-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kvar ligg Sametinget i Noreg?",
+      "nb": "Hvor ligger Sametinget i Norge?"
+     },
+     "alternativ": [
+      {
+       "nn": "Karasjok",
+       "nb": "Karasjok"
+      },
+      {
+       "nn": "Oslo",
+       "nb": "Oslo"
+      },
+      {
+       "nn": "Bergen",
+       "nb": "Bergen"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Byen ligg i Finnmark.",
+       "nb": "Byen ligger i Finnmark."
+      },
+      {
+       "nn": "Den andre kjende samiske staden der er Kautokeino.",
+       "nb": "Den andre kjente samiske stedet der er Kautokeino."
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "❄️"
+  },
+  {
+   "id": "sam-4-4",
+   "fag": "samfunnsfag",
+   "tittel": {
+    "nn": "Pengar og forbruk",
+    "nb": "Penger og forbruk"
+   },
+   "kompetansemaal": {
+    "kode": "SAF01-05",
+    "etterTrinn": 4,
+    "tekst": "Reflektere over personleg økonomi, forbruk og reklame",
+    "km": [
+     "KM14680"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "sam-4-4-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er å spare?",
+      "nb": "Hva er å spare?"
+     },
+     "alternativ": [
+      {
+       "nn": "å bruke alt med ein gong",
+       "nb": "å bruke alt med en gang"
+      },
+      {
+       "nn": "å låne bort alt",
+       "nb": "å låne bort alt"
+      },
+      {
+       "nn": "å ta vare på pengar til seinare",
+       "nb": "å ta vare på penger til senere"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Tenk på ei sparebøsse.",
+       "nb": "Tenk på en sparebøsse."
+      },
+      {
+       "nn": "Når brukar du pengane?",
+       "nb": "Når bruker du pengene?"
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "sam-4-4-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er målet med reklame?",
+      "nb": "Hva er målet med reklame?"
+     },
+     "alternativ": [
+      {
+       "nn": "at du skal kjøpe noko",
+       "nb": "at du skal kjøpe noe"
+      },
+      {
+       "nn": "at du skal lære å lese",
+       "nb": "at du skal lære å lese"
+      },
+      {
+       "nn": "at du skal sove godt",
+       "nb": "at du skal sove godt"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Kven betaler for reklamen?",
+       "nb": "Hvem betaler for reklamen?"
+      },
+      {
+       "nn": "Kva vil dei at du skal gjere?",
+       "nb": "Hva vil de at du skal gjøre?"
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "sam-4-4-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva treng du mest?",
+      "nb": "Hva trenger du mest?"
+     },
+     "alternativ": [
+      {
+       "nn": "mat og klede",
+       "nb": "mat og klær"
+      },
+      {
+       "nn": "fleire leikar",
+       "nb": "flere leker"
+      },
+      {
+       "nn": "ny mobil kvart år",
+       "nb": "ny mobil hvert år"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Det er skilnad på å ønskje seg noko og å trenge noko.",
+       "nb": "Det er forskjell på å ønske seg noe og å trenge noe."
+      },
+      {
+       "nn": "Kva klarer du deg ikkje utan?",
+       "nb": "Hva klarer du deg ikke uten?"
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "sam-4-4-4",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Lea sparer 50 kroner i veka. Kor mange veker tek det å spare 300 kroner?",
+      "nb": "Lea sparer 50 kroner i uka. Hvor mange uker tar det å spare 300 kroner?"
+     },
+     "fasit": 6,
+     "eining": {
+      "nn": "veker",
+      "nb": "uker"
+     },
+     "hjelp": [
+      {
+       "nn": "Etter 2 veker har ho 100 kroner.",
+       "nb": "Etter 2 uker har hun 100 kroner."
+      },
+      {
+       "nn": "Kor mange 100-lappar treng ho?",
+       "nb": "Hvor mange 100-lapper trenger hun?"
+      }
+     ],
+     "forklaring": {
+      "nn": "6 · 50 = 300",
+      "nb": "6 · 50 = 300"
+     },
+     "niva": 2
+    },
+    {
+     "id": "sam-4-4-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kvifor betaler vaksne skatt?",
+      "nb": "Hvorfor betaler voksne skatt?"
+     },
+     "alternativ": [
+      {
+       "nn": "for å gjere kongen rik",
+       "nb": "for å gjøre kongen rik"
+      },
+      {
+       "nn": "for moro skuld",
+       "nb": "for moro skyld"
+      },
+      {
+       "nn": "for å betale for skular, sjukehus og vegar",
+       "nb": "for å betale for skoler, sykehus og veier"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Kven betaler læraren din?",
+       "nb": "Hvem betaler læreren din?"
+      },
+      {
+       "nn": "Vi spleisar på noko alle treng.",
+       "nb": "Vi spleiser på noe alle trenger."
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "sam-4-4-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er mest miljøvenleg når sykkelen er øydelagd?",
+      "nb": "Hva er mest miljøvennlig når sykkelen er ødelagt?"
+     },
+     "alternativ": [
+      {
+       "nn": "kjøpe ny",
+       "nb": "kjøpe ny"
+      },
+      {
+       "nn": "reparere han",
+       "nb": "reparere den"
+      },
+      {
+       "nn": "kaste han i skogen",
+       "nb": "kaste den i skogen"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Å lage nye ting brukar mykje energi.",
+       "nb": "Å lage nye ting bruker mye energi."
+      },
+      {
+       "nn": "Korleis kan sykkelen vare lenger?",
+       "nb": "Hvordan kan sykkelen vare lenger?"
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "💰"
+  },
+  {
+   "id": "sam-4-5",
+   "fag": "samfunnsfag",
+   "tittel": {
+    "nn": "Menneskerettar og mangfald",
+    "nb": "Menneskerettigheter og mangfold"
+   },
+   "kompetansemaal": {
+    "kode": "SAF01-05",
+    "etterTrinn": 4,
+    "tekst": "Samtale om barnekonvensjonen, mangfald og likeverd",
+    "km": [
+     "KM14670",
+     "KM14668"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "sam-4-5-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er barnekonvensjonen?",
+      "nb": "Hva er barnekonvensjonen?"
+     },
+     "alternativ": [
+      {
+       "nn": "ei leikegrind",
+       "nb": "en lekegrind"
+      },
+      {
+       "nn": "ein barnefilm",
+       "nb": "en barnefilm"
+      },
+      {
+       "nn": "ein avtale om rettane til barn",
+       "nb": "en avtale om rettighetene til barn"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "FN laga han i 1989.",
+       "nb": "FN lagde den i 1989."
+      },
+      {
+       "nn": "Nesten alle land har lova å følgje han.",
+       "nb": "Nesten alle land har lovet å følge den."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "sam-4-5-2",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Opp til kva alder er du barn etter barnekonvensjonen?",
+      "nb": "Opp til hvilken alder er du barn etter barnekonvensjonen?"
+     },
+     "fasit": 18,
+     "eining": {
+      "nn": "år",
+      "nb": "år"
+     },
+     "hjelp": [
+      {
+       "nn": "Då blir du òg myndig i Noreg.",
+       "nb": "Da blir du også myndig i Norge."
+      },
+      {
+       "nn": "Det er same alder som for å kunne røyste ved val.",
+       "nb": "Det er samme alder som for å kunne stemme ved valg."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "sam-4-5-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er diskriminering?",
+      "nb": "Hva er diskriminering?"
+     },
+     "alternativ": [
+      {
+       "nn": "å vere ueinig",
+       "nb": "å være uenig"
+      },
+      {
+       "nn": "å vinne eit spel",
+       "nb": "å vinne et spill"
+      },
+      {
+       "nn": "å behandle nokon dårlegare på grunn av kven dei er",
+       "nb": "å behandle noen dårligere på grunn av hvem de er"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Det kan handle om hudfarge, tru eller funksjonshemming.",
+       "nb": "Det kan handle om hudfarge, tro eller funksjonshemming."
+      },
+      {
+       "nn": "Er det rettferdig?",
+       "nb": "Er det rettferdig?"
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "sam-4-5-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "To i klassen snakkar ulike språk heime. Kva er det?",
+      "nb": "To i klassen snakker ulike språk hjemme. Hva er det?"
+     },
+     "alternativ": [
+      {
+       "nn": "eit problem for alle",
+       "nb": "et problem for alle"
+      },
+      {
+       "nn": "forbode",
+       "nb": "forbudt"
+      },
+      {
+       "nn": "ein fordel: dei kan to språk",
+       "nb": "en fordel: de kan to språk"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Kor mange språk kan dei då til saman med norsk?",
+       "nb": "Hvor mange språk kan de da til sammen med norsk?"
+      },
+      {
+       "nn": "Kva kan andre lære av dei?",
+       "nb": "Hva kan andre lære av dem?"
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "sam-4-5-5",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva religion høyrer bygget til?",
+      "nb": "Hvilken religion hører bygget til?"
+     },
+     "par": [
+      [
+       {
+        "nn": "kyrkje",
+        "nb": "kirke"
+       },
+       {
+        "nn": "kristendom",
+        "nb": "kristendom"
+       }
+      ],
+      [
+       {
+        "nn": "moské",
+        "nb": "moské"
+       },
+       {
+        "nn": "islam",
+        "nb": "islam"
+       }
+      ],
+      [
+       {
+        "nn": "synagoge",
+        "nb": "synagoge"
+       },
+       {
+        "nn": "jødedom",
+        "nb": "jødedom"
+       }
+      ]
+     ],
+     "hjelp": [
+      {
+       "nn": "I ein moské er det eit bønnerom og ofte eit tårn som heiter minaret.",
+       "nb": "I en moské er det et bønnerom og ofte et tårn som heter minaret."
+      },
+      {
+       "nn": "Jødar går i synagogen på sabbaten.",
+       "nb": "Jøder går i synagogen på sabbaten."
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "sam-4-5-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva gjer FN?",
+      "nb": "Hva gjør FN?"
+     },
+     "alternativ": [
+      {
+       "nn": "sel mat",
+       "nb": "selger mat"
+      },
+      {
+       "nn": "lagar fotballreglar",
+       "nb": "lager fotballregler"
+      },
+      {
+       "nn": "arbeider for fred og samarbeid mellom land",
+       "nb": "arbeider for fred og samarbeid mellom land"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Bokstavane står for «Dei sameinte nasjonane».",
+       "nb": "Bokstavene står for «De forente nasjoner»."
+      },
+      {
+       "nn": "Nesten alle land er med.",
+       "nb": "Nesten alle land er med."
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "🤝"
+  },
+  {
+   "id": "nat-4-2",
+   "fag": "naturfag",
+   "tittel": {
+    "nn": "Energi og straum",
+    "nb": "Energi og strøm"
+   },
+   "kompetansemaal": {
+    "kode": "NAT01-05",
+    "etterTrinn": 4,
+    "tekst": "Utforske energikjelder og energibruk i kvardagen",
+    "km": [
+     "KM13824"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "nat-4-2-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kvar kjem det meste av straumen i Noreg frå?",
+      "nb": "Hvor kommer det meste av strømmen i Norge fra?"
+     },
+     "alternativ": [
+      {
+       "nn": "vasskraft",
+       "nb": "vannkraft"
+      },
+      {
+       "nn": "kol",
+       "nb": "kull"
+      },
+      {
+       "nn": "solbriller",
+       "nb": "solbriller"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Landet har mange fossar og høge fjell.",
+       "nb": "Landet har mange fosser og høye fjell."
+      },
+      {
+       "nn": "Noko renn nedover og driv ein turbin.",
+       "nb": "Noe renner nedover og driver en turbin."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nat-4-2-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er ei fornybar energikjelde?",
+      "nb": "Hva er en fornybar energikilde?"
+     },
+     "alternativ": [
+      {
+       "nn": "kol",
+       "nb": "kull"
+      },
+      {
+       "nn": "olje",
+       "nb": "olje"
+      },
+      {
+       "nn": "vind",
+       "nb": "vind"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Fornybar tyder at det kjem nytt heile tida.",
+       "nb": "Fornybar betyr at det kommer nytt hele tiden."
+      },
+      {
+       "nn": "Kva blir ikkje brukt opp?",
+       "nb": "Hva blir ikke brukt opp?"
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nat-4-2-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva må til for at ei lyspære skal lyse?",
+      "nb": "Hva må til for at en lyspære skal lyse?"
+     },
+     "alternativ": [
+      {
+       "nn": "ein slutta krins",
+       "nb": "en sluttet krets"
+      },
+      {
+       "nn": "ein magnet i lomma",
+       "nb": "en magnet i lomma"
+      },
+      {
+       "nn": "ei open bok",
+       "nb": "en åpen bok"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Straumen må kunne gå heilt rundt.",
+       "nb": "Strømmen må kunne gå helt rundt."
+      },
+      {
+       "nn": "Kva skjer når du slår av brytaren?",
+       "nb": "Hva skjer når du slår av bryteren?"
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nat-4-2-4",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kvar får dei energi frå?",
+      "nb": "Hvor får de energi fra?"
+     },
+     "par": [
+      [
+       {
+        "nn": "bil",
+        "nb": "bil"
+       },
+       {
+        "nn": "bensin eller batteri",
+        "nb": "bensin eller batteri"
+       }
+      ],
+      [
+       {
+        "nn": "plante",
+        "nb": "plante"
+       },
+       {
+        "nn": "sola",
+        "nb": "sola"
+       }
+      ],
+      [
+       {
+        "nn": "menneske",
+        "nb": "menneske"
+       },
+       {
+        "nn": "mat",
+        "nb": "mat"
+       }
+      ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Kva må du ha for å orke å springe?",
+       "nb": "Hva må du ha for å orke å løpe?"
+      },
+      {
+       "nn": "Planten treng lys.",
+       "nb": "Planta trenger lys."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nat-4-2-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Korleis kan du spare straum?",
+      "nb": "Hvordan kan du spare strøm?"
+     },
+     "alternativ": [
+      {
+       "nn": "la TV-en stå på",
+       "nb": "la TV-en stå på"
+      },
+      {
+       "nn": "opne vindauget med omnen på",
+       "nb": "åpne vinduet med ovnen på"
+      },
+      {
+       "nn": "slå av lyset når du går ut",
+       "nb": "slå av lyset når du går ut"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Kva brukar straum utan at nokon har nytte av det?",
+       "nb": "Hva bruker strøm uten at noen har nytte av det?"
+      },
+      {
+       "nn": "Tenk på rommet når ingen er der.",
+       "nb": "Tenk på rommet når ingen er der."
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "nat-4-2-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kvifor er det farleg med straum og vatn?",
+      "nb": "Hvorfor er det farlig med strøm og vann?"
+     },
+     "alternativ": [
+      {
+       "nn": "Vatn er kaldt",
+       "nb": "Vann er kaldt"
+      },
+      {
+       "nn": "Vatn med salt i leier straum",
+       "nb": "Vann med salt i leder strøm"
+      },
+      {
+       "nn": "Vatn slår av straumen",
+       "nb": "Vann slår av strømmen"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Hårfønar og badekar høyrer ikkje saman.",
+       "nb": "Hårføner og badekar hører ikke sammen."
+      },
+      {
+       "nn": "Straumen kan gå gjennom vatnet og inn i deg.",
+       "nb": "Strømmen kan gå gjennom vannet og inn i deg."
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "⚡"
+  },
+  {
+   "id": "nat-4-3",
+   "fag": "naturfag",
+   "tittel": {
+    "nn": "Arv og tilpassing",
+    "nb": "Arv og tilpasning"
+   },
+   "kompetansemaal": {
+    "kode": "NAT01-05",
+    "etterTrinn": 4,
+    "tekst": "Utforske tilpassingar og livssyklusar",
+    "km": [
+     "KM13825"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "nat-4-3-1",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Set livssyklusen til frosken i rekkjefølgje.",
+      "nb": "Sett livssyklusen til frosken i rekkefølge."
+     },
+     "element": [
+      {
+       "nn": "egg",
+       "nb": "egg"
+      },
+      {
+       "nn": "rumpetroll",
+       "nb": "rumpetroll"
+      },
+      {
+       "nn": "frosk",
+       "nb": "frosk"
+      }
+     ],
+     "hjelp": [
+      {
+       "nn": "Det startar i ei geléklump i vatnet.",
+       "nb": "Det starter i en geléklump i vannet."
+      },
+      {
+       "nn": "Rumpetrollet har hale, men ingen bein i starten.",
+       "nb": "Rumpetrollet har hale, men ingen bein i starten."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nat-4-3-2",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Set livssyklusen til sommarfuglen i rekkjefølgje.",
+      "nb": "Sett livssyklusen til sommerfuglen i rekkefølge."
+     },
+     "element": [
+      {
+       "nn": "egg",
+       "nb": "egg"
+      },
+      {
+       "nn": "larve",
+       "nb": "larve"
+      },
+      {
+       "nn": "puppe",
+       "nb": "puppe"
+      },
+      {
+       "nn": "sommarfugl",
+       "nb": "sommerfugl"
+      }
+     ],
+     "hjelp": [
+      {
+       "nn": "Larven kjem ut av egget.",
+       "nb": "Larven kommer ut av egget."
+      },
+      {
+       "nn": "I puppa skjer den store forvandlinga.",
+       "nb": "I puppen skjer den store forvandlingen."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nat-4-3-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kvifor har kaktusen piggar i staden for blad?",
+      "nb": "Hvorfor har kaktusen pigger i stedet for blader?"
+     },
+     "alternativ": [
+      {
+       "nn": "For å miste mindre vatn",
+       "nb": "For å miste mindre vann"
+      },
+      {
+       "nn": "For å flyge",
+       "nb": "For å fly"
+      },
+      {
+       "nn": "For å vere fin",
+       "nb": "For å være fin"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Kvar veks kaktusen? Der er det tørt.",
+       "nb": "Hvor vokser kaktusen? Der er det tørt."
+      },
+      {
+       "nn": "Vatn forsvinn lett frå store blad.",
+       "nb": "Vann forsvinner lett fra store blader."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nat-4-3-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er kamuflasje?",
+      "nb": "Hva er kamuflasje?"
+     },
+     "alternativ": [
+      {
+       "nn": "når eit dyr liknar på omgivnadene",
+       "nb": "når et dyr ligner på omgivelsene"
+      },
+      {
+       "nn": "når eit dyr syng",
+       "nb": "når et dyr synger"
+      },
+      {
+       "nn": "når eit dyr søv om vinteren",
+       "nb": "når et dyr sover om vinteren"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Tenk på rypa som er kvit i snøen.",
+       "nb": "Tenk på rypa som er hvit i snøen."
+      },
+      {
+       "nn": "Kvifor er det vanskeleg å få auge på henne?",
+       "nb": "Hvorfor er det vanskelig å få øye på den?"
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nat-4-3-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva kan du arve frå foreldra dine?",
+      "nb": "Hva kan du arve fra foreldrene dine?"
+     },
+     "alternativ": [
+      {
+       "nn": "å kunne sykle",
+       "nb": "å kunne sykle"
+      },
+      {
+       "nn": "favorittsongen din",
+       "nb": "favorittsangen din"
+      },
+      {
+       "nn": "augefarge",
+       "nb": "øyefarge"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Noko er du fødd med, og noko lærer du.",
+       "nb": "Noe er du født med, og noe lærer du."
+      },
+      {
+       "nn": "Kva kan du ikkje øve deg til?",
+       "nb": "Hva kan du ikke øve deg til?"
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "nat-4-3-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva dyregruppe har fjør og legg egg?",
+      "nb": "Hvilken dyregruppe har fjør og legger egg?"
+     },
+     "alternativ": [
+      {
+       "nn": "pattedyr",
+       "nb": "pattedyr"
+      },
+      {
+       "nn": "fuglar",
+       "nb": "fugler"
+      },
+      {
+       "nn": "amfibium",
+       "nb": "amfibier"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Dei fleste kan flyge.",
+       "nb": "De fleste kan fly."
+      },
+      {
+       "nn": "Pingvinen er òg med i gruppa.",
+       "nb": "Pingvinen er også med i gruppa."
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "🦎"
+  },
+  {
+   "id": "nat-4-4",
+   "fag": "naturfag",
+   "tittel": {
+    "nn": "Stoff og blandingar",
+    "nb": "Stoff og blandinger"
+   },
+   "kompetansemaal": {
+    "kode": "NAT01-05",
+    "etterTrinn": 4,
+    "tekst": "Utforske og beskrive eigenskapar ved stoff",
+    "km": [
+     "KM13822"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "nat-4-4-1",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Er det fast stoff, væske eller gass?",
+      "nb": "Er det fast stoff, væske eller gass?"
+     },
+     "par": [
+      [
+       {
+        "nn": "stein",
+        "nb": "stein"
+       },
+       {
+        "nn": "fast stoff",
+        "nb": "fast stoff"
+       }
+      ],
+      [
+       {
+        "nn": "saft",
+        "nb": "saft"
+       },
+       {
+        "nn": "væske",
+        "nb": "væske"
+       }
+      ],
+      [
+       {
+        "nn": "luft",
+        "nb": "luft"
+       },
+       {
+        "nn": "gass",
+        "nb": "gass"
+       }
+      ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Væske kan du helle i eit glas.",
+       "nb": "Væske kan du helle i et glass."
+      },
+      {
+       "nn": "Gass breier seg utover i heile rommet.",
+       "nb": "Gass sprer seg utover i hele rommet."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nat-4-4-2",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Ved kva temperatur kokar vatn ved havnivå?",
+      "nb": "Ved hvilken temperatur koker vann ved havnivå?"
+     },
+     "fasit": 100,
+     "eining": {
+      "nn": "grader",
+      "nb": "grader"
+     },
+     "hjelp": [
+      {
+       "nn": "Det er mykje varmare enn badevatn.",
+       "nb": "Det er mye varmere enn badevann."
+      },
+      {
+       "nn": "Skalaen er laga slik at is smeltar ved 0. Talet er rundt.",
+       "nb": "Skalaen er laget slik at is smelter ved 0. Tallet er rundt."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nat-4-4-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Korleis får du salt ut av saltvatn?",
+      "nb": "Hvordan får du salt ut av saltvann?"
+     },
+     "alternativ": [
+      {
+       "nn": "riste glaset",
+       "nb": "riste glasset"
+      },
+      {
+       "nn": "la vatnet fordampe",
+       "nb": "la vannet fordampe"
+      },
+      {
+       "nn": "fryse handa",
+       "nb": "fryse hånda"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Vatn kan bli til damp, men det kan ikkje saltet.",
+       "nb": "Vann kan bli til damp, men det kan ikke saltet."
+      },
+      {
+       "nn": "Kva ligg att i gryta når alt har kokt bort?",
+       "nb": "Hva ligger igjen i gryta når alt har kokt bort?"
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nat-4-4-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva skil sand frå vatn?",
+      "nb": "Hva skiller sand fra vann?"
+     },
+     "alternativ": [
+      {
+       "nn": "ein magnet",
+       "nb": "en magnet"
+      },
+      {
+       "nn": "eit termometer",
+       "nb": "et termometer"
+      },
+      {
+       "nn": "eit filter",
+       "nb": "et filter"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Sandkorna er større enn hòla.",
+       "nb": "Sandkornene er større enn hullene."
+      },
+      {
+       "nn": "Tenk på kaffetraktaren.",
+       "nb": "Tenk på kaffetrakteren."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nat-4-4-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva materiale er best til regnjakke?",
+      "nb": "Hvilket materiale er best til regnjakke?"
+     },
+     "alternativ": [
+      {
+       "nn": "vasstett plast",
+       "nb": "vanntett plast"
+      },
+      {
+       "nn": "ull",
+       "nb": "ull"
+      },
+      {
+       "nn": "papir",
+       "nb": "papir"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Kva slepp ikkje vatn gjennom?",
+       "nb": "Hva slipper ikke vann gjennom?"
+      },
+      {
+       "nn": "Papir blir mjukt og går sund.",
+       "nb": "Papir blir mykt og går i stykker."
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "nat-4-4-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva flyt oppå vatnet når du blandar dei?",
+      "nb": "Hva flyter oppå vannet når du blander dem?"
+     },
+     "alternativ": [
+      {
+       "nn": "olje",
+       "nb": "olje"
+      },
+      {
+       "nn": "salt",
+       "nb": "salt"
+      },
+      {
+       "nn": "sirup",
+       "nb": "sirup"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Dette stoffet blandar seg ikkje med vatn.",
+       "nb": "Dette stoffet blander seg ikke med vann."
+      },
+      {
+       "nn": "Du kan ha det i steikepanna.",
+       "nb": "Du kan ha det i stekepanna."
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "🧪"
+  },
+  {
+   "id": "nat-4-5",
+   "fag": "naturfag",
+   "tittel": {
+    "nn": "Jorda og verdsrommet",
+    "nb": "Jorda og verdensrommet"
+   },
+   "kompetansemaal": {
+    "kode": "NAT01-05",
+    "etterTrinn": 4,
+    "tekst": "Beskrive jorda, månen og solsystemet",
+    "km": [
+     "KM13818"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "nat-4-5-1",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Kor mange planetar er det i solsystemet vårt?",
+      "nb": "Hvor mange planeter er det i solsystemet vårt?"
+     },
+     "fasit": 8,
+     "eining": {
+      "nn": "planetar",
+      "nb": "planeter"
+     },
+     "hjelp": [
+      {
+       "nn": "Pluto er ikkje rekna med lenger.",
+       "nb": "Pluto er ikke regnet med lenger."
+      },
+      {
+       "nn": "Merkur, Venus, Jorda, Mars, Jupiter, Saturn, Uranus og …",
+       "nb": "Merkur, Venus, Jorda, Mars, Jupiter, Saturn, Uranus og …"
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nat-4-5-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva heiter det inste laget av Jorda?",
+      "nb": "Hva heter det innerste laget av Jorda?"
+     },
+     "alternativ": [
+      {
+       "nn": "kjernen",
+       "nb": "kjernen"
+      },
+      {
+       "nn": "skorpa",
+       "nb": "skorpa"
+      },
+      {
+       "nn": "havet",
+       "nb": "havet"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Jorda har lag som eit eple.",
+       "nb": "Jorda har lag som et eple."
+      },
+      {
+       "nn": "Skorpa er ytst. Kva er i midten av eplet?",
+       "nb": "Skorpa er ytterst. Hva er i midten av eplet?"
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "nat-4-5-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Omtrent kor lang tid brukar månen på å gå rundt Jorda?",
+      "nb": "Omtrent hvor lang tid bruker månen på å gå rundt Jorda?"
+     },
+     "alternativ": [
+      {
+       "nn": "ein månad",
+       "nb": "en måned"
+      },
+      {
+       "nn": "ein dag",
+       "nb": "en dag"
+      },
+      {
+       "nn": "eit år",
+       "nb": "et år"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Ordet er i slekt med «måne».",
+       "nb": "Ordet er i slekt med «måne»."
+      },
+      {
+       "nn": "Frå fullmåne til fullmåne er det om lag 29 døgn.",
+       "nb": "Fra fullmåne til fullmåne er det omtrent 29 døgn."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nat-4-5-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva planet er kjend for store ringar?",
+      "nb": "Hvilken planet er kjent for store ringer?"
+     },
+     "alternativ": [
+      {
+       "nn": "Mars",
+       "nb": "Mars"
+      },
+      {
+       "nn": "Saturn",
+       "nb": "Saturn"
+      },
+      {
+       "nn": "Venus",
+       "nb": "Venus"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Planeten er den sjette frå sola.",
+       "nb": "Planeten er den sjette fra sola."
+      },
+      {
+       "nn": "Namnet byrjar på S.",
+       "nb": "Navnet begynner på S."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "nat-4-5-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva kjem ut av ein vulkan?",
+      "nb": "Hva kommer ut av en vulkan?"
+     },
+     "alternativ": [
+      {
+       "nn": "snø",
+       "nb": "snø"
+      },
+      {
+       "nn": "lava",
+       "nb": "lava"
+      },
+      {
+       "nn": "sand",
+       "nb": "sand"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Det er smelta stein.",
+       "nb": "Det er smeltet stein."
+      },
+      {
+       "nn": "Det er raudt og glødande.",
+       "nb": "Det er rødt og glødende."
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "nat-4-5-6",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Kor mange timar brukar Jorda på å snurre éin gong rundt seg sjølv?",
+      "nb": "Hvor mange timer bruker Jorda på å snurre én gang rundt seg selv?"
+     },
+     "fasit": 24,
+     "eining": {
+      "nn": "timar",
+      "nb": "timer"
+     },
+     "hjelp": [
+      {
+       "nn": "Det gir oss dag og natt.",
+       "nb": "Det gir oss dag og natt."
+      },
+      {
+       "nn": "Kor mange timar er det i eitt døgn?",
+       "nb": "Hvor mange timer er det i ett døgn?"
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "🪐"
+  },
+  {
+   "id": "kro-4-3",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Ball og samordning",
+    "nb": "Ball og samordning"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 4,
+    "tekst": "Utforske og utvikle rørsler, balanse og ballkjensle i leik og aktivitet",
+    "km": [
+     "KM13567",
+     "KM13568"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "kro-4-3-1",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Kast noko mjukt opp og fang det med éi hand. 8 gonger.",
+      "nb": "Kast noe mykt opp og fang det med én hånd. 8 ganger."
+     },
+     "ikon": "🧦"
+    },
+    {
+     "id": "kro-4-3-2",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Trill ein usynleg ball med føtene fram og tilbake.",
+      "nb": "Trill en usynlig ball med føttene fram og tilbake."
+     },
+     "ikon": "⚽",
+     "sekund": 20
+    },
+    {
+     "id": "kro-4-3-3",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Hopp på to, på eitt, og på to. 8 gonger.",
+      "nb": "Hopp på to, på ett, og på to. 8 ganger."
+     },
+     "ikon": "🦘"
+    },
+    {
+     "id": "kro-4-3-4",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Gå på alle fire, høgre hand og venstre fot samstundes.",
+      "nb": "Gå på alle fire, høyre hånd og venstre fot samtidig."
+     },
+     "ikon": "🐾",
+     "sekund": 15
+    },
+    {
+     "id": "kro-4-3-5",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Stå på eitt bein og skriv namnet ditt i lufta med det andre.",
+      "nb": "Stå på ett bein og skriv navnet ditt i lufta med det andre."
+     },
+     "ikon": "✍️",
+     "sekund": 20
+    },
+    {
+     "id": "kro-4-3-6",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Gjer 10 englehopp. Strekk armane heilt opp.",
+      "nb": "Gjør 10 englehopp. Strekk armene helt opp."
+     },
+     "ikon": "⭐"
+    }
+   ],
+   "ikon": "⚽"
+  },
+  {
+   "id": "kro-4-4",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Kropp, kosthald og kvile",
+    "nb": "Kropp, kosthold og hvile"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 4,
+    "tekst": "Forstå samanhengen mellom rørsle, kosthald og kvile",
+    "km": [
+     "KM13567"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "kro-4-4-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er puls?",
+      "nb": "Hva er puls?"
+     },
+     "alternativ": [
+      {
+       "nn": "kor sterk du er",
+       "nb": "hvor sterk du er"
+      },
+      {
+       "nn": "kor høgt du hoppar",
+       "nb": "hvor høyt du hopper"
+      },
+      {
+       "nn": "kor mange gonger hjartet slår i minuttet",
+       "nb": "hvor mange ganger hjertet slår i minuttet"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Du kan kjenne han på halsen.",
+       "nb": "Du kan kjenne den på halsen."
+      },
+      {
+       "nn": "Det er hjartet som lagar han.",
+       "nb": "Det er hjertet som lager den."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "kro-4-4-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva skjer med pulsen når du kviler?",
+      "nb": "Hva skjer med pulsen når du hviler?"
+     },
+     "alternativ": [
+      {
+       "nn": "Han går ned",
+       "nb": "Den går ned"
+      },
+      {
+       "nn": "Han går opp",
+       "nb": "Den går opp"
+      },
+      {
+       "nn": "Han stoppar",
+       "nb": "Den stopper"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Når du spring, går han opp.",
+       "nb": "Når du løper, går den opp."
+      },
+      {
+       "nn": "Kva treng kroppen når du sit stille?",
+       "nb": "Hva trenger kroppen når du sitter stille?"
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "kro-4-4-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva gir kroppen energi lenge?",
+      "nb": "Hva gir kroppen energi lenge?"
+     },
+     "alternativ": [
+      {
+       "nn": "vatn",
+       "nb": "vann"
+      },
+      {
+       "nn": "grovt brød",
+       "nb": "grovt brød"
+      },
+      {
+       "nn": "sukkertøy",
+       "nb": "sukkertøy"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Sukker gir energi, men det varer kort.",
+       "nb": "Sukker gir energi, men det varer kort."
+      },
+      {
+       "nn": "Korn blir fordøydd sakte.",
+       "nb": "Korn blir fordøyd sakte."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "kro-4-4-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva bør du gjere om du får vondt i kneet midt i leiken?",
+      "nb": "Hva bør du gjøre om du får vondt i kneet midt i leken?"
+     },
+     "alternativ": [
+      {
+       "nn": "springe fortare",
+       "nb": "løpe fortere"
+      },
+      {
+       "nn": "late som ingenting",
+       "nb": "late som ingenting"
+      },
+      {
+       "nn": "stoppe og kvile",
+       "nb": "stoppe og hvile"
+      }
+     ],
+     "fasit": 2,
+     "hjelp": [
+      {
+       "nn": "Smerte er eit teikn frå kroppen.",
+       "nb": "Smerte er et tegn fra kroppen."
+      },
+      {
+       "nn": "Kva prøver han å seie?",
+       "nb": "Hva prøver den å si?"
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "kro-4-4-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Omtrent kor mange timar søvn treng ein niåring?",
+      "nb": "Omtrent hvor mange timer søvn trenger en niåring?"
+     },
+     "alternativ": [
+      {
+       "nn": "15",
+       "nb": "15"
+      },
+      {
+       "nn": "10",
+       "nb": "10"
+      },
+      {
+       "nn": "5",
+       "nb": "5"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Frå klokka 21 til klokka 7.",
+       "nb": "Fra klokka 21 til klokka 7."
+      },
+      {
+       "nn": "Det er meir enn vaksne treng.",
+       "nb": "Det er mer enn voksne trenger."
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "kro-4-4-6",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Kva skjer når du trenar?",
+      "nb": "Hva skjer når du trener?"
+     },
+     "element": [
+      {
+       "nn": "Musklane jobbar",
+       "nb": "Musklene jobber"
+      },
+      {
+       "nn": "Hjartet slår fortare",
+       "nb": "Hjertet slår fortere"
+      },
+      {
+       "nn": "Du blir varm og sveittar",
+       "nb": "Du blir varm og svetter"
+      },
+      {
+       "nn": "Du kviler og blir sterkare",
+       "nb": "Du hviler og blir sterkere"
+      }
+     ],
+     "hjelp": [
+      {
+       "nn": "Musklane må jobbe før kroppen blir varm.",
+       "nb": "Musklene må jobbe før kroppen blir varm."
+      },
+      {
+       "nn": "Du blir sterkare av pausen etterpå.",
+       "nb": "Du blir sterkere av pausen etterpå."
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "❤️"
+  },
+  {
+   "id": "kro-4-5",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "På tur",
+    "nb": "På tur"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 4,
+    "tekst": "Ferdast trygt ute og kjenne friluftslivsreglar",
+    "km": [
+     "KM13572",
+     "KM13574"
+    ]
+   },
+   "oppgaver": [
+    {
+     "id": "kro-4-5-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva av desse er ein fjellvettregel?",
+      "nb": "Hvilken av disse er en fjellvettregel?"
+     },
+     "alternativ": [
+      {
+       "nn": "Det er inga skam å snu",
+       "nb": "Det er ingen skam å snu"
+      },
+      {
+       "nn": "Ver aldri med andre",
+       "nb": "Vær aldri med andre"
+      },
+      {
+       "nn": "Gå alltid fortast mogleg",
+       "nb": "Gå alltid fortest mulig"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Fjellvettreglane skal gjere turen trygg.",
+       "nb": "Fjellvettreglene skal gjøre turen trygg."
+      },
+      {
+       "nn": "Kva gjer du når vêret blir dårleg?",
+       "nb": "Hva gjør du når været blir dårlig?"
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "kro-4-5-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva bør alltid vere med i sekken?",
+      "nb": "Hva bør alltid være med i sekken?"
+     },
+     "alternativ": [
+      {
+       "nn": "ein TV",
+       "nb": "en TV"
+      },
+      {
+       "nn": "vatn og varme klede",
+       "nb": "vann og varme klær"
+      },
+      {
+       "nn": "tunge steinar",
+       "nb": "tunge steiner"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Kva treng kroppen?",
+       "nb": "Hva trenger kroppen?"
+      },
+      {
+       "nn": "Vêret kan skifte fort.",
+       "nb": "Været kan skifte fort."
+      }
+     ],
+     "niva": 1
+    },
+    {
+     "id": "kro-4-5-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Korleis kler du deg når det er kaldt?",
+      "nb": "Hvordan kler du deg når det er kaldt?"
+     },
+     "alternativ": [
+      {
+       "nn": "shorts",
+       "nb": "shorts"
+      },
+      {
+       "nn": "lag på lag",
+       "nb": "lag på lag"
+      },
+      {
+       "nn": "éin tjukk jakke rett på kroppen",
+       "nb": "én tykk jakke rett på kroppen"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Lufta mellom kleda held på varmen.",
+       "nb": "Lufta mellom klærne holder på varmen."
+      },
+      {
+       "nn": "Då kan du òg ta av litt når du blir varm.",
+       "nb": "Da kan du også ta av litt når du blir varm."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "kro-4-5-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva gjer du når du har brukt bålet?",
+      "nb": "Hva gjør du når du har brukt bålet?"
+     },
+     "alternativ": [
+      {
+       "nn": "går frå det",
+       "nb": "går fra det"
+      },
+      {
+       "nn": "sløkkjer det heilt med vatn",
+       "nb": "slukker det helt med vann"
+      },
+      {
+       "nn": "legg på meir ved",
+       "nb": "legger på mer ved"
+      }
+     ],
+     "fasit": 1,
+     "hjelp": [
+      {
+       "nn": "Glør kan ta fyr igjen.",
+       "nb": "Glør kan ta fyr igjen."
+      },
+      {
+       "nn": "Det skal vere kaldt når du går.",
+       "nb": "Det skal være kaldt når du går."
+      }
+     ],
+     "niva": 2
+    },
+    {
+     "id": "kro-4-5-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kvar bør du ikkje vere når det lynar?",
+      "nb": "Hvor bør du ikke være når det lyner?"
+     },
+     "alternativ": [
+      {
+       "nn": "under eit høgt tre",
+       "nb": "under et høyt tre"
+      },
+      {
+       "nn": "inne i ein bil",
+       "nb": "inne i en bil"
+      },
+      {
+       "nn": "inne i eit hus",
+       "nb": "inne i et hus"
+      }
+     ],
+     "fasit": 0,
+     "hjelp": [
+      {
+       "nn": "Lynet slår ofte ned i det som er høgast.",
+       "nb": "Lynet slår ofte ned i det som er høyest."
+      },
+      {
+       "nn": "Kva stikk høgt opp?",
+       "nb": "Hva stikker høyt opp?"
+      }
+     ],
+     "niva": 3
+    },
+    {
+     "id": "kro-4-5-6",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva brukar du når?",
+      "nb": "Hva bruker du når?"
+     },
+     "par": [
+      [
+       {
+        "nn": "gnagsår",
+        "nb": "gnagsår"
+       },
+       {
+        "nn": "plaster",
+        "nb": "plaster"
+       }
+      ],
+      [
+       {
+        "nn": "mørkt",
+        "nb": "mørkt"
+       },
+       {
+        "nn": "hovudlykt",
+        "nb": "hodelykt"
+       }
+      ],
+      [
+       {
+        "nn": "sol",
+        "nb": "sol"
+       },
+       {
+        "nn": "solkrem",
+        "nb": "solkrem"
+       }
+      ]
+     ],
+     "hjelp": [
+      {
+       "nn": "Gnagsår får du i nye sko.",
+       "nb": "Gnagsår får du i nye sko."
+      },
+      {
+       "nn": "Lykta gir lys.",
+       "nb": "Lykten gir lys."
+      }
+     ],
+     "niva": 3
+    }
+   ],
+   "ikon": "🏕️"
   }
  ]
 }
