@@ -1,0 +1,122 @@
+{
+ "1-2": {
+  "ord": [
+   {"ord":{"nn":"snømann","nb":"snømann"},"ikkje":[{"nn":"snø","nb":"snø"},{"nn":"gulrot","nb":"gulrot"},{"nn":"kald","nb":"kald"}]},
+   {"ord":{"nn":"sykkel","nb":"sykkel"},"ikkje":[{"nn":"hjul","nb":"hjul"},{"nn":"trø","nb":"tråkke"},{"nn":"køyre","nb":"kjøre"}]},
+   {"ord":{"nn":"sjiraff","nb":"sjiraff"},"ikkje":[{"nn":"hals","nb":"hals"},{"nn":"lang","nb":"lang"},{"nn":"dyr","nb":"dyr"}]},
+   {"ord":{"nn":"paraply","nb":"paraply"},"ikkje":[{"nn":"regn","nb":"regn"},{"nn":"våt","nb":"våt"},{"nn":"halde","nb":"holde"}]},
+   {"ord":{"nn":"tannkost","nb":"tannbørste"},"ikkje":[{"nn":"tenner","nb":"tenner"},{"nn":"munn","nb":"munn"},{"nn":"pusse","nb":"pusse"}]},
+   {"ord":{"nn":"sau","nb":"sau"},"ikkje":[{"nn":"ull","nb":"ull"},{"nn":"beite","nb":"beite"},{"nn":"bæ","nb":"bæ"}]},
+   {"ord":{"nn":"bursdag","nb":"bursdag"},"ikkje":[{"nn":"kake","nb":"kake"},{"nn":"gåve","nb":"gave"},{"nn":"år","nb":"år"}]},
+   {"ord":{"nn":"badekar","nb":"badekar"},"ikkje":[{"nn":"vatn","nb":"vann"},{"nn":"såpe","nb":"såpe"},{"nn":"vaske","nb":"vaske"}]},
+   {"ord":{"nn":"brannbil","nb":"brannbil"},"ikkje":[{"nn":"raud","nb":"rød"},{"nn":"eld","nb":"ild"},{"nn":"sirene","nb":"sirene"}]},
+   {"ord":{"nn":"pannekake","nb":"pannekake"},"ikkje":[{"nn":"steike","nb":"steke"},{"nn":"syltetøy","nb":"syltetøy"},{"nn":"mat","nb":"mat"}]},
+   {"ord":{"nn":"bibliotek","nb":"bibliotek"},"ikkje":[{"nn":"bok","nb":"bok"},{"nn":"låne","nb":"låne"},{"nn":"lese","nb":"lese"}]},
+   {"ord":{"nn":"regnboge","nb":"regnbue"},"ikkje":[{"nn":"fargar","nb":"farger"},{"nn":"regn","nb":"regn"},{"nn":"sol","nb":"sol"}]}
+  ],
+  "tull": [
+   {"t":{"nn":"Edderkoppar har åtte bein.","nb":"Edderkopper har åtte bein."},"rett":true,"f":{"nn":"Edderkoppar har åtte bein, og insekt har seks.","nb":"Edderkopper har åtte bein, og insekter har seks."}},
+   {"t":{"nn":"Ein trekant har fire hjørne.","nb":"En trekant har fire hjørner."},"rett":false,"f":{"nn":"Ein trekant har tre hjørne.","nb":"En trekant har tre hjørner."}},
+   {"t":{"nn":"Is er vatn som har frose.","nb":"Is er vann som har frosset."},"rett":true,"f":{"nn":"Vatn frys til is når det blir kaldt nok.","nb":"Vann fryser til is når det blir kaldt nok."}},
+   {"t":{"nn":"Ei veke har ti dagar.","nb":"En uke har ti dager."},"rett":false,"f":{"nn":"Ei veke har sju dagar.","nb":"En uke har sju dager."}},
+   {"t":{"nn":"Kvalen er ein fisk.","nb":"Hvalen er en fisk."},"rett":false,"f":{"nn":"Kvalen er eit pattedyr. Han må opp til overflata for å puste.","nb":"Hvalen er et pattedyr. Den må opp til overflaten for å puste."}},
+   {"t":{"nn":"5 + 5 er det same som 7 + 3.","nb":"5 + 5 er det samme som 7 + 3."},"rett":true,"f":{"nn":"Begge blir 10.","nb":"Begge blir 10."}},
+   {"t":{"nn":"Ordet «sol» har tre bokstavar.","nb":"Ordet «sol» har tre bokstaver."},"rett":true,"f":{"nn":"Bokstavane er s, o og l.","nb":"Bokstavene er s, o og l."}},
+   {"t":{"nn":"Sola står opp i vest.","nb":"Sola står opp i vest."},"rett":false,"f":{"nn":"Sola står opp i aust og går ned i vest.","nb":"Sola står opp i øst og går ned i vest."}},
+   {"t":{"nn":"17. mai er grunnlovsdagen i Noreg.","nb":"17. mai er grunnlovsdagen i Norge."},"rett":true,"f":{"nn":"Grunnlova er frå 17. mai 1814.","nb":"Grunnloven er fra 17. mai 1814."}},
+   {"t":{"nn":"Alle fuglar kan flyge.","nb":"Alle fugler kan fly."},"rett":false,"f":{"nn":"Strutsen og pingvinen er fuglar som ikkje kan flyge.","nb":"Strutsen og pingvinen er fugler som ikke kan fly."}}
+  ],
+  "gjer": [
+   {"ikon":"👣","t":{"nn":"Kor mange steg er det frå døra til vindauget? Gjett først, og tel etterpå.","nb":"Hvor mange steg er det fra døra til vinduet? Gjett først, og tell etterpå."}},
+   {"ikon":"🔍","t":{"nn":"Finn fem ting som er runde.","nb":"Finn fem ting som er runde."}},
+   {"ikon":"🎵","t":{"nn":"Klapp ein rytme kvar. Den andre klappar han etter.","nb":"Klapp en rytme hver. Den andre klapper den etter."}},
+   {"ikon":"🧦","t":{"nn":"Finn tre ting i rommet som byrjar på S.","nb":"Finn tre ting i rommet som begynner på S."}},
+   {"ikon":"📏","t":{"nn":"Finn to ting som er like lange. Legg dei inntil kvarandre og sjå etter.","nb":"Finn to ting som er like lange. Legg dem inntil hverandre og se etter."}},
+   {"ikon":"🦩","t":{"nn":"Stå på eitt bein saman medan de tel til 20.","nb":"Stå på ett bein sammen mens dere teller til 20."}},
+   {"ikon":"🔢","t":{"nn":"Tel til 30 saman. Barnet seier eitt tal, den vaksne seier det neste.","nb":"Tell til 30 sammen. Barnet sier ett tall, den voksne sier det neste."}},
+   {"ikon":"✏️","t":{"nn":"Teikn eit dyr saman. De teiknar éin strek kvar om gongen.","nb":"Tegn et dyr sammen. Dere tegner én strek hver om gangen."}},
+   {"ikon":"🪞","t":{"nn":"Ver spegel: Gjer det same som den andre. Byt etter ei stund.","nb":"Vær speil: Gjør det samme som den andre. Bytt etter en stund."}},
+   {"ikon":"💬","t":{"nn":"Fortel kvarandre noko som var fint i dag.","nb":"Fortell hverandre noe som var fint i dag."}}
+  ]
+ },
+ "3-4": {
+  "ord": [
+   {"ord":{"nn":"kompass","nb":"kompass"},"ikkje":[{"nn":"nord","nb":"nord"},{"nn":"retning","nb":"retning"},{"nn":"nål","nb":"nål"}]},
+   {"ord":{"nn":"vulkan","nb":"vulkan"},"ikkje":[{"nn":"lava","nb":"lava"},{"nn":"fjell","nb":"fjell"},{"nn":"utbrot","nb":"utbrudd"}]},
+   {"ord":{"nn":"termometer","nb":"termometer"},"ikkje":[{"nn":"varm","nb":"varm"},{"nn":"grader","nb":"grader"},{"nn":"feber","nb":"feber"}]},
+   {"ord":{"nn":"skattekart","nb":"skattekart"},"ikkje":[{"nn":"pirat","nb":"pirat"},{"nn":"grave","nb":"grave"},{"nn":"kryss","nb":"kryss"}]},
+   {"ord":{"nn":"spegel","nb":"speil"},"ikkje":[{"nn":"glas","nb":"glass"},{"nn":"sjå","nb":"se"},{"nn":"ansikt","nb":"ansikt"}]},
+   {"ord":{"nn":"ekko","nb":"ekko"},"ikkje":[{"nn":"rope","nb":"rope"},{"nn":"fjell","nb":"fjell"},{"nn":"lyd","nb":"lyd"}]},
+   {"ord":{"nn":"trappetrinn","nb":"trappetrinn"},"ikkje":[{"nn":"gå","nb":"gå"},{"nn":"opp","nb":"opp"},{"nn":"hus","nb":"hus"}]},
+   {"ord":{"nn":"kalender","nb":"kalender"},"ikkje":[{"nn":"dato","nb":"dato"},{"nn":"månad","nb":"måned"},{"nn":"dag","nb":"dag"}]},
+   {"ord":{"nn":"fossil","nb":"fossil"},"ikkje":[{"nn":"stein","nb":"stein"},{"nn":"dinosaur","nb":"dinosaur"},{"nn":"gammal","nb":"gammel"}]},
+   {"ord":{"nn":"sesong","nb":"sesong"},"ikkje":[{"nn":"år","nb":"år"},{"nn":"fotball","nb":"fotball"},{"nn":"tid","nb":"tid"}]},
+   {"ord":{"nn":"rulletrapp","nb":"rulletrapp"},"ikkje":[{"nn":"gå","nb":"gå"},{"nn":"opp","nb":"opp"},{"nn":"kjøpesenter","nb":"kjøpesenter"}]},
+   {"ord":{"nn":"oppskrift","nb":"oppskrift"},"ikkje":[{"nn":"mat","nb":"mat"},{"nn":"lage","nb":"lage"},{"nn":"kokebok","nb":"kokebok"}]}
+  ],
+  "tull": [
+   {"t":{"nn":"7 · 6 er meir enn 40.","nb":"7 · 6 er mer enn 40."},"rett":true,"f":{"nn":"7 · 6 = 42","nb":"7 · 6 = 42"}},
+   {"t":{"nn":"Eit kvadrat er også eit rektangel.","nb":"Et kvadrat er også et rektangel."},"rett":true,"f":{"nn":"Eit rektangel har fire rette vinklar, og det har kvadratet òg.","nb":"Et rektangel har fire rette vinkler, og det har kvadratet også."}},
+   {"t":{"nn":"Månen lagar sitt eige lys.","nb":"Månen lager sitt eget lys."},"rett":false,"f":{"nn":"Månen kastar tilbake lyset frå sola.","nb":"Månen kaster tilbake lyset fra sola."}},
+   {"t":{"nn":"Halvparten av 50 er 20.","nb":"Halvparten av 50 er 20."},"rett":false,"f":{"nn":"Halvparten av 50 er 25.","nb":"Halvparten av 50 er 25."}},
+   {"t":{"nn":"Alle trea i skogen feller nålene eller blada om hausten.","nb":"Alle trærne i skogen feller nålene eller bladene om høsten."},"rett":false,"f":{"nn":"Gran og furu er grøne heile vinteren.","nb":"Gran og furu er grønne hele vinteren."}},
+   {"t":{"nn":"Det er 120 minutt i to timar.","nb":"Det er 120 minutter i to timer."},"rett":true,"f":{"nn":"Éin time er 60 minutt, og 60 + 60 = 120.","nb":"Én time er 60 minutter, og 60 + 60 = 120."}},
+   {"t":{"nn":"Det engelske ordet «kitchen» tyder kylling.","nb":"Det engelske ordet «kitchen» betyr kylling."},"rett":false,"f":{"nn":"«Kitchen» er kjøkken. Kylling heiter «chicken».","nb":"«Kitchen» er kjøkken. Kylling heter «chicken»."}},
+   {"t":{"nn":"Blekksprutar har tre hjarte.","nb":"Blekkspruter har tre hjerter."},"rett":true,"f":{"nn":"To hjarte pumpar blod til gjellene, og eitt pumpar til resten av kroppen.","nb":"To hjerter pumper blod til gjellene, og ett pumper til resten av kroppen."}},
+   {"t":{"nn":"Noreg har grense mot Danmark på land.","nb":"Norge har grense mot Danmark på land."},"rett":false,"f":{"nn":"På land grensar Noreg til Sverige, Finland og Russland.","nb":"På land grenser Norge til Sverige, Finland og Russland."}},
+   {"t":{"nn":"«Springe» er eit verb.","nb":"«Løpe» er et verb."},"rett":true,"f":{"nn":"Eit verb fortel kva nokon gjer.","nb":"Et verb forteller hva noen gjør."}}
+  ],
+  "gjer": [
+   {"ikon":"📐","t":{"nn":"Gjett kor langt bordet er. Mål etterpå. Kven var nærmast?","nb":"Gjett hvor langt bordet er. Mål etterpå. Hvem var nærmest?"}},
+   {"ikon":"⏱️","t":{"nn":"Lukk auga, og seg frå når de trur det har gått eitt minutt. Éin av dykk følgjer med på klokka.","nb":"Lukk øynene, og si fra når dere tror det har gått ett minutt. Én av dere følger med på klokka."}},
+   {"ikon":"🗺️","t":{"nn":"Teikn eit kart over rommet. Lag eit kryss der ein skatt er gøymd.","nb":"Tegn et kart over rommet. Lag et kryss der en skatt er gjemt."}},
+   {"ikon":"🇬🇧","t":{"nn":"Snakk berre engelsk med kvarandre i eitt minutt.","nb":"Snakk bare engelsk med hverandre i ett minutt."}},
+   {"ikon":"🧮","t":{"nn":"Finn tre prisar på ein kvitteringslapp eller på nett. Rekn ut summen i hovudet saman.","nb":"Finn tre priser på en kvittering eller på nett. Regn ut summen i hodet sammen."}},
+   {"ikon":"📖","t":{"nn":"Lag ei forteljing saman. De seier éi setning kvar til ho er ferdig.","nb":"Lag en fortelling sammen. Dere sier én setning hver til den er ferdig."}},
+   {"ikon":"🌡️","t":{"nn":"Gjett kor mange grader det er ute. Sjå etter på termometeret eller i vêrmeldinga.","nb":"Gjett hvor mange grader det er ute. Se etter på termometeret eller i værmeldingen."}},
+   {"ikon":"🎭","t":{"nn":"Spel eit dyr utan lyd. Den andre gjettar. Byt etterpå.","nb":"Spill et dyr uten lyd. Den andre gjetter. Bytt etterpå."}},
+   {"ikon":"🧱","t":{"nn":"Bygg det høgaste tårnet de klarer med ting de finn i rommet.","nb":"Bygg det høyeste tårnet dere klarer med ting dere finner i rommet."}},
+   {"ikon":"💬","t":{"nn":"Den vaksne fortel om noko som var annleis då ho eller han var barn. Barnet stiller tre spørsmål.","nb":"Den voksne forteller om noe som var annerledes da hun eller han var barn. Barnet stiller tre spørsmål."}}
+  ]
+ },
+ "5-7": {
+  "ord": [
+   {"ord":{"nn":"demokrati","nb":"demokrati"},"ikkje":[{"nn":"stemme","nb":"stemme"},{"nn":"val","nb":"valg"},{"nn":"bestemme","nb":"bestemme"}]},
+   {"ord":{"nn":"fotosyntese","nb":"fotosyntese"},"ikkje":[{"nn":"plante","nb":"plante"},{"nn":"sol","nb":"sol"},{"nn":"oksygen","nb":"oksygen"}]},
+   {"ord":{"nn":"omkrins","nb":"omkrets"},"ikkje":[{"nn":"rundt","nb":"rundt"},{"nn":"lengd","nb":"lengde"},{"nn":"figur","nb":"figur"}]},
+   {"ord":{"nn":"tyngdekraft","nb":"tyngdekraft"},"ikkje":[{"nn":"falle","nb":"falle"},{"nn":"jorda","nb":"jorda"},{"nn":"Newton","nb":"Newton"}]},
+   {"ord":{"nn":"kjeldekritikk","nb":"kildekritikk"},"ikkje":[{"nn":"nett","nb":"nett"},{"nn":"sant","nb":"sant"},{"nn":"lese","nb":"lese"}]},
+   {"ord":{"nn":"økosystem","nb":"økosystem"},"ikkje":[{"nn":"natur","nb":"natur"},{"nn":"dyr","nb":"dyr"},{"nn":"næringskjede","nb":"næringskjede"}]},
+   {"ord":{"nn":"brøk","nb":"brøk"},"ikkje":[{"nn":"delt","nb":"delt"},{"nn":"teljar","nb":"teller"},{"nn":"del","nb":"del"}]},
+   {"ord":{"nn":"vikingskip","nb":"vikingskip"},"ikkje":[{"nn":"skip","nb":"skip"},{"nn":"vikingtid","nb":"vikingtid"},{"nn":"segl","nb":"seil"}]},
+   {"ord":{"nn":"konjunksjon","nb":"konjunksjon"},"ikkje":[{"nn":"ord","nb":"ord"},{"nn":"og","nb":"og"},{"nn":"setning","nb":"setning"}]},
+   {"ord":{"nn":"gjennomsnitt","nb":"gjennomsnitt"},"ikkje":[{"nn":"dele","nb":"dele"},{"nn":"tal","nb":"tall"},{"nn":"sum","nb":"sum"}]},
+   {"ord":{"nn":"klimaendringar","nb":"klimaendringer"},"ikkje":[{"nn":"varmare","nb":"varmere"},{"nn":"temperatur","nb":"temperatur"},{"nn":"CO₂","nb":"CO₂"}]},
+   {"ord":{"nn":"metafor","nb":"metafor"},"ikkje":[{"nn":"bilete","nb":"bilde"},{"nn":"språk","nb":"språk"},{"nn":"dikt","nb":"dikt"}]}
+  ],
+  "tull": [
+   {"t":{"nn":"0,5 er større enn 0,35.","nb":"0,5 er større enn 0,35."},"rett":true,"f":{"nn":"0,5 er det same som 0,50, og det er meir enn 0,35.","nb":"0,5 er det samme som 0,50, og det er mer enn 0,35."}},
+   {"t":{"nn":"Ein tredel er større enn ein halv.","nb":"En tredel er større enn en halv."},"rett":false,"f":{"nn":"Delar vi noko i tre, blir kvar del mindre enn om vi delar i to.","nb":"Deler vi noe i tre, blir hver del mindre enn om vi deler i to."}},
+   {"t":{"nn":"Lyd går raskare enn lys.","nb":"Lyd går raskere enn lys."},"rett":false,"f":{"nn":"Lyset går mykje raskare. Derfor ser vi lynet før vi høyrer tora.","nb":"Lyset går mye raskere. Derfor ser vi lynet før vi hører tordenen."}},
+   {"t":{"nn":"25 % av 80 er 20.","nb":"25 % av 80 er 20."},"rett":true,"f":{"nn":"25 % er ein firedel, og 80 : 4 = 20.","nb":"25 % er en firedel, og 80 : 4 = 20."}},
+   {"t":{"nn":"Vinklane i ein trekant er 180 grader til saman.","nb":"Vinklene i en trekant er 180 grader til sammen."},"rett":true,"f":{"nn":"Det gjeld alle trekantar som er teikna på eit flatt ark.","nb":"Det gjelder alle trekanter som er tegnet på et flatt ark."}},
+   {"t":{"nn":"Mennesket levde samtidig med dei store dinosaurane.","nb":"Mennesket levde samtidig med de store dinosaurene."},"rett":false,"f":{"nn":"Dei store dinosaurane døydde ut for om lag 66 millionar år sidan, lenge før det fanst menneske.","nb":"De store dinosaurene døde ut for omtrent 66 millioner år siden, lenge før det fantes mennesker."}},
+   {"t":{"nn":"I Noreg kan ein stemme ved stortingsval frå det året ein fyller 18.","nb":"I Norge kan man stemme ved stortingsvalg fra det året man fyller 18."},"rett":true,"f":{"nn":"Ein kan stemme heile det året ein fyller 18, også før bursdagen.","nb":"Man kan stemme hele det året man fyller 18, også før bursdagen."}},
+   {"t":{"nn":"Det engelske ordet «eventually» tyder «eventuelt».","nb":"Det engelske ordet «eventually» betyr «eventuelt»."},"rett":false,"f":{"nn":"«Eventually» tyder «til slutt».","nb":"«Eventually» betyr «til slutt»."}},
+   {"t":{"nn":"Plantar tek opp karbondioksid frå lufta.","nb":"Planter tar opp karbondioksid fra lufta."},"rett":true,"f":{"nn":"Dei bruker karbondioksid, vatn og sollys til å lage sukker.","nb":"De bruker karbondioksid, vann og sollys til å lage sukker."}},
+   {"t":{"nn":"Viss ein terning har vist seksar tre gonger på rad, er sjansen for ein ny seksar mindre.","nb":"Hvis en terning har vist sekser tre ganger på rad, er sjansen for en ny sekser mindre."},"rett":false,"f":{"nn":"Terningen hugsar ingenting. Sjansen er éin av seks kvar gong.","nb":"Terningen husker ingenting. Sjansen er én av seks hver gang."}}
+  ],
+  "gjer": [
+   {"ikon":"🛒","t":{"nn":"Finn prisen på same vare i to butikkar. Kor mange prosent billegare er den billegaste?","nb":"Finn prisen på samme vare i to butikker. Hvor mange prosent billigere er den billigste?"}},
+   {"ikon":"📰","t":{"nn":"Finn ei nyheit på nett. Kven har skrive ho, og korleis kan de vite at ho er sann?","nb":"Finn en nyhet på nett. Hvem har skrevet den, og hvordan kan dere vite at den er sann?"}},
+   {"ikon":"🎲","t":{"nn":"Kast to terningar 20 gonger og skriv ned summane. Kva sum kom oftast? Kvifor?","nb":"Kast to terninger 20 ganger og skriv ned summene. Hvilken sum kom oftest? Hvorfor?"}},
+   {"ikon":"🏠","t":{"nn":"Finn arealet av rommet de er i. Gjett først, og mål etterpå.","nb":"Finn arealet av rommet dere er i. Gjett først, og mål etterpå."}},
+   {"ikon":"⚖️","t":{"nn":"Diskuter: Bør alle skular ha leksefri? Byt side etter to minutt.","nb":"Diskuter: Bør alle skoler ha leksefri? Bytt side etter to minutter."}},
+   {"ikon":"🍪","t":{"nn":"Finn ei oppskrift, og rekn ut kor mykje de treng til dobbelt så mange.","nb":"Finn en oppskrift, og regn ut hvor mye dere trenger til dobbelt så mange."}},
+   {"ikon":"🗣️","t":{"nn":"Finn fem ord som er ulike i dialekta dykkar og på nynorsk eller bokmål.","nb":"Finn fem ord som er ulike i dialekten deres og på nynorsk eller bokmål."}},
+   {"ikon":"💓","t":{"nn":"Mål pulsen i 30 sekund og gong med to. Hopp i eitt minutt, og mål på nytt.","nb":"Mål pulsen i 30 sekunder og gang med to. Hopp i ett minutt, og mål på nytt."}},
+   {"ikon":"🌍","t":{"nn":"Vel eit land kvar. Fortel tre ting om det utan å seie namnet. Den andre gjettar.","nb":"Velg et land hver. Fortell tre ting om det uten å si navnet. Den andre gjetter."}},
+   {"ikon":"💬","t":{"nn":"Fortel kvarandre om noko de er usikre på, og noko de er gode på.","nb":"Fortell hverandre om noe dere er usikre på, og noe dere er gode på."}}
+  ]
+ }
+}

@@ -24,7 +24,9 @@ export const vask=d=>{
   kan:kart(d.kan,/^[a-z]{2}$/,v=>heil(v,1,3)?v:null,250),
   svar:kart(d.svar,SETT,tal(MANGE,MANGE,MANGE),400),
   feil:kart(d.feil,OPPG,v=>{const x=f(v);return x&&[...x,typeof v[3]=='string'?v[3].slice(0,40):'']},300),
-  dag:p&&heil(p.d,...DAG)&&heil(p.tr,1,7)&&heil(p.n,0,3)&&Array.isArray(p.p)&&p.p.length==3&&p.p.every(x=>/^[a-z0-9-]{1,40}$/.test(x))?{d:p.d,tr:p.tr,p:p.p,n:p.n}:null}};
+  dag:p&&heil(p.d,...DAG)&&heil(p.tr,1,7)&&heil(p.n,0,3)&&Array.isArray(p.p)&&p.p.length==3&&p.p.every(x=>/^[a-z0-9-]{1,40}$/.test(x))?{d:p.d,tr:p.tr,p:p.p,n:p.n}:null,
+  niv:kart(d.niv,SETT,v=>heil(v,0,19)?v:null,400),gt:kart(d.gt,/^(?:[1-9]|10)x(?:[1-9]|10)$/,v=>heil(v,1,3)?v:null,55),tent:heil(d.tent,0,1e6)?d.tent:null,
+  verd:Array.isArray(d.verd)&&d.verd.length==3&&d.verd.every(x=>typeof x=='string'&&/^(?:[ktvhsbwraogf][0-7]|\.\.){72}$/.test(x))?d.verd:[]}};
 
 /* Tabellane blir laga første gongen, så Cloudflare-oppsettet ikkje treng noko eige steg */
 let klar;

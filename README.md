@@ -6,6 +6,10 @@ Vanleg nettapp utan byggjesteg, reklame eller sporing. Alt blir lagra på eining
 - **Fleire barn:** opptil seks barn på same eining, kvart med sitt trinn og slott.
 - **Repetisjon:** oppgåver barnet bommar på, kjem att neste dag og igjen etter to veker.
 - **Hjelp steg for steg:** «Hjelp» viser eitt steg om gongen. Så blir oppgåva gjort lettare, og til slutt kan barnet få sjå svaret. Stega er gratis. Ei oppgåve der svaret er vist, kjem att neste dag.
+- **Vanskegrad som følgjer barnet:** lettare eller vanskelegare oppgåver undervegs, ut frå kva barnet klarer. Oppgåver i filene kan ha `niva` 1, 2 eller 3.
+- **Reknetrening:** gongetabellen og hovudrekning i rundar på ti, utan klokke, og eit kart over det barnet kan.
+- **Byggjeverda:** kvar oppgåve gir éin kloss, og barnet byggjer fritt på tre byggjeplassar.
+- **Spel saman:** fire små oppgåver eitt barn og ein vaksen løyser i lag.
 - **Dagens tre:** tre korte rundar i ulike fag, så er barnet ferdig for i dag.
 - **Kroppsøving:** rørsler barnet gjer sjølv, med nedteljing, og oppgåver om tryggleik, reglar og friluftsliv.
 - **Verda:** flagg, land og hovudstader for 196 land, delt i seks verdsdelar. Dei mest kjende landa kjem først.
@@ -22,13 +26,14 @@ Vanleg nettapp utan byggjesteg, reklame eller sporing. Alt blir lagra på eining
 - `src/worker.js`: lagringa på nett, `/api/`
 - `public/stil.css`: utsjånad, med fargane øvst
 - `public/app.js`: teikningar, spel og logikk
+- `public/leik.js`, `leik.css` og `innhald/saman.json`: vanskegrad, reknetrening, byggjeverda og «Spel saman». Test: `node test/leik.mjs`
 - `public/qr.js`: QR-kodar, [qrcode-generator 1.4.4](https://www.npmjs.com/package/qrcode-generator) (MIT)
 
 Køyr lokalt: `npx wrangler dev` (med lagring) eller `npx serve public` (utan). Sjekk innhaldet: `node test/valider.mjs`. Test lagringa: start `npx wrangler dev --port 8787`, og køyr `node test/api.mjs`.
 
 ## Lagring og personvern
 - Kvart barn har ein tilfeldig kode på 12 teikn (60 bit), og kvar klasse ein på 16. Databasen har berre SHA-256 av koden, så ein tapt kode kan ikkje finnast att.
-- Det som blir lagra: trinn, målform, figur, klossar, svar og siste dag i bruk. Namn, e-post og IP-adresse blir ikkje lagra. Workeren kastar alle felt han ikkje kjenner.
+- Det som blir lagra: trinn, målform, figur, klossar, det barnet har bygd, vanskegrad, svar og siste dag i bruk. Namn, e-post og IP-adresse blir ikkje lagra. Workeren kastar alle felt han ikkje kjenner.
 - Namn som læraren skriv inn, blir verande på eininga til læraren.
 - Alt som ikkje er brukt på 400 dagar, blir sletta neste gong nokon brukar lagringa. Foreldre og lærarar kan slette når dei vil.
 - Databasen er oppretta i Vest-Europa, men er ikkje låst til EU. Før skular tek appen i bruk, bør han bytast til ein database med `--jurisdiction eu`. Då trengst også risikovurdering og databehandlaravtale.
