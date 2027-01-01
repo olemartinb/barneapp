@@ -3,6 +3,7 @@
   "name": "barneapp",
   "main": "src/worker.js",
   "compatibility_date": "2026-12-17",
+  "routes": [{ "pattern": "blokker.olemart.in", "custom_domain": true }],
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
   // Databasen ligg i Vest-Europa. Tabellane lagar src/worker.js sjølv.
   "d1_databases": [{ "binding": "DB", "database_name": "barneapp", "database_id": "7845a967-dc01-482e-a62f-cd75d074067b" }],
@@ -10,7 +11,5 @@
   "ratelimits": [
     { "name": "ALLE", "namespace_id": "270101", "simple": { "limit": 600, "period": 60 } },
     { "name": "NYE", "namespace_id": "270102", "simple": { "limit": 40, "period": 60 } }
-  ],
-  // Natt til søndag: slett det som ikkje er brukt på 400 dagar
-  "triggers": { "crons": ["0 3 * * SUN"] }
+  ]
 }

@@ -32,6 +32,12 @@ const tabellar=db=>klar??=db.batch(['CREATE TABLE IF NOT EXISTS klasse(id TEXT P
  'CREATE TABLE IF NOT EXISTS brukar(id TEXT PRIMARY KEY,klasse TEXT,nr INTEGER,v INTEGER NOT NULL,sist INTEGER NOT NULL,data TEXT) WITHOUT ROWID',
  'CREATE INDEX IF NOT EXISTS brukar_klasse ON brukar(klasse) WHERE klasse IS NOT NULL'].map(s=>db.prepare(s))).catch(e=>{klar=null;throw e});
 
+/* Slett det ingen har brukt på 400 dagar. Går éin gong om dagen når nokon brukar lagringa, utan eigen cron (gratiskontoar har berre fem). */
+let reinsa=0;
+const reins=async db=>{const d=dag();if(reinsa==d)return;reinsa=d;
+ await db.batch([db.prepare('DELETE FROM brukar WHERE sist<?').bind(d-GLOYM),
+  db.prepare('DELETE FROM klasse WHERE sist<? AND id NOT IN(SELECT klasse FROM brukar WHERE klasse IS NOT NULL)').bind(d-GLOYM)]).catch(e=>{reinsa=0;console.error(e.message)})};
+
 async function brukar(m,k,inn,db){
  const id=k&&await hash(k),d=dag();
  if(m=='POST'){const data=vask(inn?.data);if(!data)return nei(400,'data');
@@ -68,7 +74,7 @@ async function klasse(m,k,inn,db,elev){
  return nei(405,'metode')}
 
 export default{
- async fetch(q,env){
+ async fetch(q,env,ctx){
   const u=new URL(q.url),m=q.method,f={'/api/brukar':brukar,'/api/klasse':klasse}[u.pathname];
   if(!f)return u.pathname.startsWith('/api/')?nei(404,'adresse'):env.ASSETS.fetch(q);
   try{
@@ -78,10 +84,6 @@ export default{
    let inn;if(m=='POST'||m=='PUT'){if(+q.headers.get('content-length')>MAKS)return nei(413,'stor');
     const t=await q.text();if(t.length>MAKS)return nei(413,'stor');try{inn=JSON.parse(t)}catch{return nei(400,'json')}}
    const k=/^Bearer ([0-9A-HJKMNP-TV-Z]{12,16})$/.exec(q.headers.get('authorization')||'')?.[1];
-   await tabellar(env.DB);return await f(m,k,inn,env.DB,u.searchParams.get('elev'))
-  }catch(e){console.error(e.message);return nei(500,'feil')}},
- /* Kvar veke: slett det ingen har brukt på 400 dagar */
- async scheduled(_,env){await tabellar(env.DB);const d=dag()-GLOYM;
-  await env.DB.batch([env.DB.prepare('DELETE FROM brukar WHERE sist<?').bind(d),
-   env.DB.prepare('DELETE FROM klasse WHERE sist<? AND id NOT IN(SELECT klasse FROM brukar WHERE klasse IS NOT NULL)').bind(d)])}
+   await tabellar(env.DB);ctx.waitUntil(reins(env.DB));return await f(m,k,inn,env.DB,u.searchParams.get('elev'))
+  }catch(e){console.error(e.message);return nei(500,'feil')}}
 };
