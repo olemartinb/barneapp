@@ -1,6 +1,6 @@
 /* All tekst i appen. Same nøklar på nynorsk (nn) og bokmål (nb). */
 const TEXT={
-nn:{title:'Klossar',lang:'Målform',
+nn:{title:'Klossar',velFag:'Vel eit fag',meny:'Meny',menyN:['Heim','Rekne','Bygg','Saman'],lang:'Målform',
  matematikk:'Matte',norsk:'Norsk',engelsk:'Engelsk',samfunnsfag:'Samfunnsfag',naturfag:'Naturfag',kroppsoving:'Kroppsøving',krle:'KRLE',musikk:'Musikk',mathelse:'Mat og helse',kunst:'Kunst og handverk',
  lesH:'Lesetekstar',lesFerdig:'Eg har lese teksten',lesSjaa:'Sjå teksten',lesLukk:'Til spørsmålet',
  tel:'Tel',sum:'Pluss og minus',max:'Størst og minst',gonge:'Gonge og dele',first:'Første bokstav',build:'Bygg ordet',read:'Les ordet',
@@ -36,7 +36,7 @@ nn:{title:'Klossar',lang:'Målform',
  'Oppgåver barnet bommar på, kjem att neste dag og igjen etter to veker. Oppgåvene blir lettare eller vanskelegare etter kva barnet får til.',
  'Appen har ikkje reklame eller konto. Alt blir lagra berre på denne eininga, om du ikkje sjølv slår på lagring på nett. Kallenamnet blir aldri sendt.'],
  reset:'Slett klossar og framgang',resetDone:'Alt er sletta',close:'Lukk'},
-nb:{title:'Klosser',lang:'Målform',
+nb:{title:'Klosser',velFag:'Velg et fag',meny:'Meny',menyN:['Hjem','Regne','Bygg','Sammen'],lang:'Målform',
  matematikk:'Matte',norsk:'Norsk',engelsk:'Engelsk',samfunnsfag:'Samfunnsfag',naturfag:'Naturfag',kroppsoving:'Kroppsøving',krle:'KRLE',musikk:'Musikk',mathelse:'Mat og helse',kunst:'Kunst og håndverk',
  lesH:'Lesetekster',lesFerdig:'Jeg har lest teksten',lesSjaa:'Se teksten',lesLukk:'Til spørsmålet',
  tel:'Tell',sum:'Pluss og minus',max:'Størst og minst',gonge:'Gange og dele',first:'Første bokstav',build:'Bygg ordet',read:'Les ordet',

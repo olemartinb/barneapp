@@ -101,7 +101,7 @@ const SAMTAL=tr=>{const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),gong=tr>3,
   maal=gong?a*b:a+b,sider=[a,b].map(x=>{const s=new Set([x]),m=gong?12:tr==1?9:tr==2?15:70;while(s.size<6)s.add(r(gong?2:1,m));return[...s].sort((p,q)=>p-q)});
  return{gong,maal,sider}};
 
-const LEIK=({S,T,tx,app,dlg,live,$,go,esc,I,shape,pic,rain,tone,save,sikker,size,young,mix,day,mine})=>{
+const LEIK=({S,T,tx,app,dlg,live,$,go,esc,I,shape,pic,rain,tone,save,sikker,meny,size,young,mix,day,mine})=>{
  const topp='<header class="top"><button class="ib" id="bk" aria-label="'+'%">'+I.back+'</button>',hovud=(x='')=>topp.replace('%',T().back)+x+'</header>';
  const sei=s=>{const m=$('.msg');if(m)m.textContent=s;live.textContent=s};
  const vent=()=>S().tent??=BV.start(S()),att=()=>Math.max(0,vent()-BV.brukt(S().verd));
@@ -126,11 +126,11 @@ const LEIK=({S,T,tx,app,dlg,live,$,go,esc,I,shape,pic,rain,tone,save,sikker,size
  const svar=(k,ok)=>{const[,t,x,op,y]=k.split('|');if(t=='g')GT.svar(S().gt,GT.av(+x,op,+y),ok)};
  function trening(){
   const knapp=(id,x,c='')=>`<button class="opt ${c}" data-h="${id}">${x}</button>`,g=S().gt,n=GT.kan(g);
-  app.innerHTML=`<div class="page fagbg ${size()} matematikk tren">${hovud()}<main class="in"><div class="fh">${shape('matematikk',young())}<div><h1>${T().trening}</h1><p>${T().treningT}</p></div></div>
+  app.innerHTML=`<div class="page fagbg ${size()} matematikk tren">${hovud(`<div class="fh">${shape('matematikk',young())}<h1>${T().trening}</h1></div>`)}<main class="in"><p class="ing">${T().treningT}</p>
   ${S().tr>2?`<h2>${T().tabellar}</h2><div class="tab">${[1,2,3,4,5,6,7,8,9,10].map(x=>`<button class="opt" data-h="g-${x}" aria-label="${T().tabell(x)}">${x}</button>`).join('')}${knapp('g-bl',T().blanda,'brei')}</div>`:''}
   <h2>${T().hovud}</h2><div class="hr">${HR.typar.map(t=>knapp(t,namn(t))).join('')}</div>
   ${S().tr>2?`<h2>${T().kart}</h2><p>${T().kartT}</p><div class="gkart" role="img" aria-label="${T().kartN(n)}">${Array.from({length:100},(_,i)=>{const a=Math.floor(i/10)+1,b=i%10+1,s=g[GT.nokkel(a,b)]||0;return`<i class="s${s}">${a*b}</i>`}).join('')}</div><p>${T().kartN(n)}</p>`:''}</main></div>`;
-  $('#bk').onclick=()=>go('');app.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>go(b.dataset.h))}
+  meny('trening');$('#bk').onclick=()=>go('');app.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>go(b.dataset.h))}
 
  /* ---------- Byggjeverda ---------- */
  const val={plass:0,f:'k',c:'0',visk:false};
@@ -197,17 +197,13 @@ const LEIK=({S,T,tx,app,dlg,live,$,go,esc,I,shape,pic,rain,tone,save,sikker,size
    ramme(T().begge,'',`<div class="card ikon" aria-hidden="true">${k.ikon}</div><h2 tabindex="-1" class="lg">${esc(tx(k.t))}</h2>`,`<button class="btn" id="ok">${T().gjerOk}</button>`);$('#ok').onclick=()=>ferdig(T().talOk)}};
  const par=()=>`<div class="to">${shape(S().fig,1,S().fig+' fig')}${shape(S().fig=='verda'?'norsk':'verda',1,'verda fig')}</div>`;
  function slutt(){gi(6);S().sist=day();save();
-  app.innerHTML=`<section class="page end fagbg ${size()} saman"><h2 tabindex="-1">${T().samanEnd}</h2>${par()}<p>${T().fekk(6)}</p><div class="btns"><button class="btn" id="ig">${T().samanIgjen}</button><button class="btn alt" id="tb">${T().tilBygg}</button><button class="btn alt" id="hm">${T().home}</button></div></section>`;
+  app.innerHTML=`<main class="page end fagbg ${size()} saman"><h2 tabindex="-1">${T().samanEnd}</h2>${par()}<p>${T().fekk(6)}</p><div class="btns"><button class="btn" id="ig">${T().samanIgjen}</button><button class="btn alt" id="tb">${T().tilBygg}</button><button class="btn alt" id="hm">${T().home}</button></div></main>`;
   $('#ig').onclick=byrja;$('#tb').onclick=()=>go('bygg');$('#hm').onclick=()=>go('');$('.end h2').focus({preventScroll:true});tone([523,659,784,1047],.16);rain(40)}
  async function byrja(){const s=S(),d=await hent();if(!d||s!=S()||!mine('saman'))return d||sei(T().apiFeil[0]);const band=s.tr<3?'1-2':s.tr<5?'3-4':'5-7';
   sp={i:-1,band,d:d[band],kort:['tal','ord','tull','gjer'],laas:0};neste()}
  function saman(){
   app.innerHTML=`<div class="page end fagbg ${size()} saman intro">${hovud()}<h2 tabindex="-1">${T().saman}</h2>${par()}<p>${T().samanT}</p><p class="msg"></p><button class="btn" id="sg">${T().samanGo}</button></div>`;
-  $('#bk').onclick=()=>go('');$('#sg').onclick=byrja;hent()}
+  meny('saman');$('#bk').onclick=()=>go('');$('#sg').onclick=byrja;hent()}
 
- const LRAD=[['trening','matematikk','<span>7·8</span>'],['bygg','norsk',`<span class="mini">${bkloss('t2')}${bkloss('w1')}</span>`],['saman','saman','']];
- /* Tre snarvegar på framsida */
- const rad=()=>`<nav class="lrad">${LRAD.map(([id,c,ic])=>`<button class="${c}" data-l="${id}"><span class="lic" aria-hidden="true">${id=='trening'&&S().tr<3?'<span>3+4</span>':id=='saman'?par():ic}</span>${T()[id]}</button>`).join('')}</nav>`;
- const radPaa=()=>app.querySelectorAll('.lrad button').forEach(b=>b.onclick=()=>go(b.dataset.l));
- return{akt,lag,runde,visual,svar,gi,rad,radPaa,sider:{trening,bygg,saman}}};
+ return{akt,lag,runde,visual,svar,gi,sider:{trening,bygg,saman}}};
 if(typeof module!='undefined')module.exports={NIV,GT,HR,BV,SAMTAL,BKLOSS};
