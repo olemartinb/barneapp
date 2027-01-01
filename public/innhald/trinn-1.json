@@ -900,6 +900,258 @@
      "fasit": 2
     }
    ]
+  },
+  {
+   "id": "kro-1-1",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Rør deg",
+    "nb": "Beveg deg"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 2,
+    "tekst": "Utforske grunnleggjande rørsler som å gå, hoppe, balansere og rulle"
+   },
+   "oppgaver": [
+    {
+     "id": "kro-1-1-1",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Hopp som ein frosk 5 gonger.",
+      "nb": "Hopp som en frosk 5 ganger."
+     },
+     "ikon": "🐸"
+    },
+    {
+     "id": "kro-1-1-2",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Gå som ein bjørn på hender og føter.",
+      "nb": "Gå som en bjørn på hender og føtter."
+     },
+     "ikon": "🐻",
+     "sekund": 15
+    },
+    {
+     "id": "kro-1-1-3",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Stå på eitt bein som ein flamingo.",
+      "nb": "Stå på ett bein som en flamingo."
+     },
+     "ikon": "🦩",
+     "sekund": 10
+    },
+    {
+     "id": "kro-1-1-4",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Strekk deg så høgt du kan, som ein sjiraff.",
+      "nb": "Strekk deg så høyt du kan, som en sjiraff."
+     },
+     "ikon": "🦒",
+     "sekund": 10
+    },
+    {
+     "id": "kro-1-1-5",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Snik deg stille som ein katt.",
+      "nb": "Snik deg stille som en katt."
+     },
+     "ikon": "🐱",
+     "sekund": 15
+    },
+    {
+     "id": "kro-1-1-6",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Rist heile kroppen som ein våt hund.",
+      "nb": "Rist hele kroppen som en våt hund."
+     },
+     "ikon": "🐶",
+     "sekund": 10
+    }
+   ]
+  },
+  {
+   "id": "kro-1-2",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Ute i all slags vêr",
+    "nb": "Ute i all slags vær"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 2,
+    "tekst": "Kle seg etter vêret og ferdast trygt i nærmiljøet"
+   },
+   "oppgaver": [
+    {
+     "id": "kro-1-2-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Det regnar. Kva tek du på deg?",
+      "nb": "Det regner. Hva tar du på deg?"
+     },
+     "alternativ": [
+      {
+       "nn": "☔ regntøy",
+       "nb": "☔ regntøy"
+      },
+      {
+       "nn": "🩱 badedrakt",
+       "nb": "🩱 badedrakt"
+      },
+      {
+       "nn": "🩴 sandalar",
+       "nb": "🩴 sandaler"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "kro-1-2-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva har du på hovudet når du syklar?",
+      "nb": "Hva har du på hodet når du sykler?"
+     },
+     "alternativ": [
+      {
+       "nn": "⛑️ hjelm",
+       "nb": "⛑️ hjelm"
+      },
+      {
+       "nn": "👑 krone",
+       "nb": "👑 krone"
+      },
+      {
+       "nn": "🎩 hatt",
+       "nb": "🎩 hatt"
+      }
+     ],
+     "fasit": 0,
+     "forklaring": {
+      "nn": "Hjelmen vernar hovudet om du fell.",
+      "nb": "Hjelmen beskytter hodet hvis du faller."
+     }
+    },
+    {
+     "id": "kro-1-2-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva gjer at bilar ser deg i mørket?",
+      "nb": "Hva gjør at biler ser deg i mørket?"
+     },
+     "alternativ": [
+      {
+       "nn": "skjerf",
+       "nb": "skjerf"
+      },
+      {
+       "nn": "refleks",
+       "nb": "refleks"
+      },
+      {
+       "nn": "solbriller",
+       "nb": "solbriller"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "kro-1-2-4",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva høyrer saman?",
+      "nb": "Hva hører sammen?"
+     },
+     "par": [
+      [
+       {
+        "nn": "❄️ snø",
+        "nb": "❄️ snø"
+       },
+       {
+        "nn": "⛷️ ski",
+        "nb": "⛷️ ski"
+       }
+      ],
+      [
+       {
+        "nn": "🌊 vatn",
+        "nb": "🌊 vann"
+       },
+       {
+        "nn": "🏊 symje",
+        "nb": "🏊 svømme"
+       }
+      ],
+      [
+       {
+        "nn": "⚽ ball",
+        "nb": "⚽ ball"
+       },
+       {
+        "nn": "🥅 mål",
+        "nb": "🥅 mål"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "kro-1-2-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Når kan du gå over vegen?",
+      "nb": "Når kan du gå over veien?"
+     },
+     "alternativ": [
+      {
+       "nn": "🟢 grøn mann",
+       "nb": "🟢 grønn mann"
+      },
+      {
+       "nn": "når du har lyst",
+       "nb": "når du har lyst"
+      },
+      {
+       "nn": "🔴 raud mann",
+       "nb": "🔴 rød mann"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "kro-1-2-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kven skal vere med når du badar?",
+      "nb": "Hvem skal være med når du bader?"
+     },
+     "alternativ": [
+      {
+       "nn": "ingen",
+       "nb": "ingen"
+      },
+      {
+       "nn": "ein vaksen",
+       "nb": "en voksen"
+      },
+      {
+       "nn": "berre bamsen",
+       "nb": "bare bamsen"
+      }
+     ],
+     "fasit": 1,
+     "forklaring": {
+      "nn": "Bad aldri åleine.",
+      "nb": "Bad aldri alene."
+     }
+    }
+   ]
   }
  ]
 }

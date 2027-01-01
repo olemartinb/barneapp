@@ -930,6 +930,256 @@
      "fasit": 2
     }
    ]
+  },
+  {
+   "id": "kro-3-1",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Rør deg",
+    "nb": "Beveg deg"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 4,
+    "tekst": "Utforske og utvikle rørsler, balanse og ballkjensle i leik og aktivitet"
+   },
+   "oppgaver": [
+    {
+     "id": "kro-3-1-1",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Hopp 10 sprellemenn.",
+      "nb": "Hopp 10 sprellemenn."
+     },
+     "ikon": "⭐"
+    },
+    {
+     "id": "kro-3-1-2",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Stå på eitt bein og teikn ein sirkel med det andre.",
+      "nb": "Stå på ett bein og tegn en sirkel med det andre."
+     },
+     "ikon": "🦩",
+     "sekund": 15
+    },
+    {
+     "id": "kro-3-1-3",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Hopp sidelengs fram og tilbake over ei strek.",
+      "nb": "Hopp sidelengs fram og tilbake over en strek."
+     },
+     "ikon": "↔️",
+     "sekund": 20
+    },
+    {
+     "id": "kro-3-1-4",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Kast noko mjukt, klapp éin gong og fang det. Gjer det 5 gonger.",
+      "nb": "Kast noe mykt, klapp én gang og fang det. Gjør det 5 ganger."
+     },
+     "ikon": "👏"
+    },
+    {
+     "id": "kro-3-1-5",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Lag ein dans med tre rørsler. Vis han to gonger.",
+      "nb": "Lag en dans med tre bevegelser. Vis den to ganger."
+     },
+     "ikon": "💃"
+    },
+    {
+     "id": "kro-3-1-6",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Sit mot veggen som på ein usynleg stol.",
+      "nb": "Sitt mot veggen som på en usynlig stol."
+     },
+     "ikon": "🪑",
+     "sekund": 15
+    }
+   ]
+  },
+  {
+   "id": "kro-3-2",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Reglar og samspel",
+    "nb": "Regler og samspill"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 4,
+    "tekst": "Forstå og bruke reglar for samspel, og inkludere andre"
+   },
+   "oppgaver": [
+    {
+     "id": "kro-3-2-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er lurt før de startar eit ballspel?",
+      "nb": "Hva er lurt før dere starter et ballspill?"
+     },
+     "alternativ": [
+      {
+       "nn": "gøyme ballen",
+       "nb": "gjemme ballen"
+      },
+      {
+       "nn": "velje ut ein tapar",
+       "nb": "velge ut en taper"
+      },
+      {
+       "nn": "bli einige om reglane",
+       "nb": "bli enige om reglene"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "kro-3-2-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Du taper ein kamp. Kva seier du?",
+      "nb": "Du taper en kamp. Hva sier du?"
+     },
+     "alternativ": [
+      {
+       "nn": "De juksa!",
+       "nb": "Dere jukset!"
+      },
+      {
+       "nn": "Eg vil ikkje meir!",
+       "nb": "Jeg vil ikke mer!"
+      },
+      {
+       "nn": "Takk for kampen!",
+       "nb": "Takk for kampen!"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "kro-3-2-3",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva høyrer saman?",
+      "nb": "Hva hører sammen?"
+     },
+     "par": [
+      [
+       {
+        "nn": "fotball",
+        "nb": "fotball"
+       },
+       {
+        "nn": "mål",
+        "nb": "mål"
+       }
+      ],
+      [
+       {
+        "nn": "ski",
+        "nb": "ski"
+       },
+       {
+        "nn": "stavar",
+        "nb": "staver"
+       }
+      ],
+      [
+       {
+        "nn": "sykkel",
+        "nb": "sykkel"
+       },
+       {
+        "nn": "hjelm",
+        "nb": "hjelm"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "kro-3-2-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kvar går du når det ikkje er fortau?",
+      "nb": "Hvor går du når det ikke er fortau?"
+     },
+     "alternativ": [
+      {
+       "nn": "midt i vegen",
+       "nb": "midt i veien"
+      },
+      {
+       "nn": "på høgre side av vegen",
+       "nb": "på høyre side av veien"
+      },
+      {
+       "nn": "på venstre side av vegen",
+       "nb": "på venstre side av veien"
+      }
+     ],
+     "fasit": 2,
+     "forklaring": {
+      "nn": "Då ser du bilane som kjem mot deg.",
+      "nb": "Da ser du bilene som kommer mot deg."
+     }
+    },
+    {
+     "id": "kro-3-2-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva skjer med hjartet når du spring?",
+      "nb": "Hva skjer med hjertet når du løper?"
+     },
+     "alternativ": [
+      {
+       "nn": "det stoppar",
+       "nb": "det stopper"
+      },
+      {
+       "nn": "det slår fortare",
+       "nb": "det slår fortere"
+      },
+      {
+       "nn": "det slår saktare",
+       "nb": "det slår saktere"
+      }
+     ],
+     "fasit": 1,
+     "forklaring": {
+      "nn": "Musklane treng meir oksygen, og blodet fraktar det.",
+      "nb": "Musklene trenger mer oksygen, og blodet frakter det."
+     }
+    },
+    {
+     "id": "kro-3-2-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er best å drikke når du er tørst etter trening?",
+      "nb": "Hva er best å drikke når du er tørst etter trening?"
+     },
+     "alternativ": [
+      {
+       "nn": "vatn",
+       "nb": "vann"
+      },
+      {
+       "nn": "brus",
+       "nb": "brus"
+      },
+      {
+       "nn": "ingenting",
+       "nb": "ingenting"
+      }
+     ],
+     "fasit": 0
+    }
+   ]
   }
  ]
 }

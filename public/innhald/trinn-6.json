@@ -857,6 +857,250 @@
      "fasit": 2
     }
    ]
+  },
+  {
+   "id": "kro-6-1",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Rør deg",
+    "nb": "Beveg deg"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 7,
+    "tekst": "Øve på samansette rørsler, og bruke kroppen åleine og saman med andre"
+   },
+   "oppgaver": [
+    {
+     "id": "kro-6-1-1",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Gjer 8 armhevingar. Knea kan vere i golvet.",
+      "nb": "Gjør 8 armhevinger. Knærne kan være i gulvet."
+     },
+     "ikon": "💪"
+    },
+    {
+     "id": "kro-6-1-2",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Hopp frå side til side på eitt bein.",
+      "nb": "Hopp fra side til side på ett bein."
+     },
+     "ikon": "⛸️",
+     "sekund": 20
+    },
+    {
+     "id": "kro-6-1-3",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Gjer 8 knebøy med hopp. Land mjukt.",
+      "nb": "Gjør 8 knebøy med hopp. Land mykt."
+     },
+     "ikon": "🦘"
+    },
+    {
+     "id": "kro-6-1-4",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Sit mot veggen utan stol.",
+      "nb": "Sitt mot veggen uten stol."
+     },
+     "ikon": "🪑",
+     "sekund": 30
+    },
+    {
+     "id": "kro-6-1-5",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Lag ein dans på 8 teljingar. Gjer han to gonger.",
+      "nb": "Lag en dans på 8 tellinger. Gjør den to ganger."
+     },
+     "ikon": "💃"
+    },
+    {
+     "id": "kro-6-1-6",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Lig på ryggen og pust roleg inn og ut.",
+      "nb": "Ligg på ryggen og pust rolig inn og ut."
+     },
+     "ikon": "🧘",
+     "sekund": 30
+    }
+   ]
+  },
+  {
+   "id": "kro-6-2",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Kart og friluftsliv",
+    "nb": "Kart og friluftsliv"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 7,
+    "tekst": "Orientere seg med kart og teikn i naturen, og ferdast trygt ute"
+   },
+   "oppgaver": [
+    {
+     "id": "kro-6-2-1",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Kartet har målestokk 1 : 50 000. Kor mange meter er 1 cm på kartet?",
+      "nb": "Kartet har målestokk 1 : 50 000. Hvor mange meter er 1 cm på kartet?"
+     },
+     "fasit": 500,
+     "eining": {
+      "nn": "m",
+      "nb": "m"
+     },
+     "forklaring": {
+      "nn": "50 000 cm er det same som 500 m.",
+      "nb": "50 000 cm er det samme som 500 m."
+     }
+    },
+    {
+     "id": "kro-6-2-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva betyr det når høgdekurvene ligg tett?",
+      "nb": "Hva betyr det når høydekurvene ligger tett?"
+     },
+     "alternativ": [
+      {
+       "nn": "det er mykje skog",
+       "nb": "det er mye skog"
+      },
+      {
+       "nn": "terrenget er bratt",
+       "nb": "terrenget er bratt"
+      },
+      {
+       "nn": "terrenget er flatt",
+       "nb": "terrenget er flatt"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "kro-6-2-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva farge har merkinga på mange fotturstiar i fjellet?",
+      "nb": "Hvilken farge har merkingen på mange fotturstier i fjellet?"
+     },
+     "alternativ": [
+      {
+       "nn": "blå K",
+       "nb": "blå K"
+      },
+      {
+       "nn": "raud T",
+       "nb": "rød T"
+      },
+      {
+       "nn": "gul S",
+       "nb": "gul S"
+      }
+     ],
+     "fasit": 1,
+     "forklaring": {
+      "nn": "Raude T-ar er malte på steinar og vardar langs stien.",
+      "nb": "Røde T-er er malt på steiner og varder langs stien."
+     }
+    },
+    {
+     "id": "kro-6-2-4",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Vêret blir dårleg på fjellturen. Kva gjer du?",
+      "nb": "Været blir dårlig på fjellturen. Hva gjør du?"
+     },
+     "alternativ": [
+      {
+       "nn": "snur i tide",
+       "nb": "snur i tide"
+      },
+      {
+       "nn": "går fortare mot toppen",
+       "nb": "går fortere mot toppen"
+      },
+      {
+       "nn": "skil lag med dei andre",
+       "nb": "skiller lag med de andre"
+      }
+     ],
+     "fasit": 0,
+     "forklaring": {
+      "nn": "Det er inga skam å snu.",
+      "nb": "Det er ingen skam å snu."
+     }
+    },
+    {
+     "id": "kro-6-2-5",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva brukar du det til?",
+      "nb": "Hva bruker du det til?"
+     },
+     "par": [
+      [
+       {
+        "nn": "kompass",
+        "nb": "kompass"
+       },
+       {
+        "nn": "finne retning",
+        "nb": "finne retning"
+       }
+      ],
+      [
+       {
+        "nn": "hovudlykt",
+        "nb": "hodelykt"
+       },
+       {
+        "nn": "lys i mørket",
+        "nb": "lys i mørket"
+       }
+      ],
+      [
+       {
+        "nn": "ull",
+        "nb": "ull"
+       },
+       {
+        "nn": "halde varmen",
+        "nb": "holde varmen"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "kro-6-2-6",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er lurt å seie frå om før du går på tur?",
+      "nb": "Hva er lurt å si fra om før du går på tur?"
+     },
+     "alternativ": [
+      {
+       "nn": "kvar du går",
+       "nb": "hvor du går"
+      },
+      {
+       "nn": "kva dag det er",
+       "nb": "hvilken dag det er"
+      },
+      {
+       "nn": "kva du heiter",
+       "nb": "hva du heter"
+      }
+     ],
+     "fasit": 0
+    }
+   ]
   }
  ]
 }

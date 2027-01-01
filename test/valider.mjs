@@ -1,7 +1,7 @@
 // Sjekkar oppgåvefilene i public/innhald. Køyr: node test/valider.mjs [mappe]
 import fs from 'node:fs';
 const dir=process.argv[2]||new URL('../public/innhald/',import.meta.url).pathname;
-const FAG=['matematikk','norsk','engelsk','samfunnsfag','naturfag'];let feil=0,tal=0,ids=new Set;
+const FAG=['matematikk','norsk','engelsk','samfunnsfag','naturfag','kroppsoving'];let feil=0,tal=0,ids=new Set;
 const e=(...a)=>{feil++;console.log('FEIL',...a)};
 const tekst=(x,m,w)=>{for(const l of m?[m]:['nn','nb'])if(typeof x!='string'&&!x?.[l]?.trim?.())e(w,'manglar',l)};
 const ulike=(a,w)=>{for(const l of['nn','nb']){const v=a.map(x=>typeof x=='string'?x:x?.[l]).filter(x=>x!=null);if(new Set(v).size<v.length)e(w,'like svar på',l,v.join(' | '))}};
@@ -14,5 +14,8 @@ for(let n=1;n<8;n++){const f=`${dir}/trinn-${n}.json`;if(!fs.existsSync(f)){cons
    else if(q.type=='tal'){if(typeof q.fasit!='number'||String(q.fasit).length>9)e(w,'fasit må vere eit tal')}
    else if(q.type=='rekkjefolgje'){q.element.forEach(x=>tekst(x,m,w));ulike(q.element,w)}
    else if(q.type=='par'){q.par.flat().forEach(x=>tekst(x,m,w));ulike(q.par.map(p=>p[0]),w);ulike(q.par.map(p=>p[1]),w)}
+   else if(q.type=='rorsle'){if(!q.ikon||q.sekund&&!(q.sekund>=5&&q.sekund<=60))e(w,'rorsle')}
    else e(w,'ukjent type',q.type)}}}
-console.log(tal,'oppgåver,',feil,'feil');process.exit(feil?1:0);
+const land=JSON.parse(fs.readFileSync(`${dir}/land.json`));if(land.length!=196||new Set(land.map(x=>x[0])).size!=196)e('land.json skal ha 196 ulike land');
+for(const x of land)if(x.length!=6||!['eu','as','af','na','sa','oc'].includes(x[1])||!x[2]||!x[3]||x[5]&&!x[4]||!fs.existsSync(`${dir}/../flagg/${x[0]}.svg`))e('land',x);
+console.log(tal,'oppgåver,',land.length,'land,',feil,'feil');process.exit(feil?1:0);

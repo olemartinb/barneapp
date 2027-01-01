@@ -944,6 +944,245 @@
      "fasit": 2
     }
    ]
+  },
+  {
+   "id": "kro-5-1",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Rør deg",
+    "nb": "Beveg deg"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 7,
+    "tekst": "Øve på samansette rørsler, og bruke kroppen åleine og saman med andre"
+   },
+   "oppgaver": [
+    {
+     "id": "kro-5-1-1",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Gjer 10 knebøy. Hald ryggen rett.",
+      "nb": "Gjør 10 knebøy. Hold ryggen rett."
+     },
+     "ikon": "🏋️"
+    },
+    {
+     "id": "kro-5-1-2",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Stå på eitt bein med auga lukka. Stå nær ein vegg.",
+      "nb": "Stå på ett bein med øynene lukket. Stå nær en vegg."
+     },
+     "ikon": "🦩",
+     "sekund": 15
+    },
+    {
+     "id": "kro-5-1-3",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Kryss kne og olboge: høgre mot venstre, venstre mot høgre, 20 gonger.",
+      "nb": "Kryss kne og albue: høyre mot venstre, venstre mot høyre, 20 ganger."
+     },
+     "ikon": "🔀"
+    },
+    {
+     "id": "kro-5-1-4",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Lag ein rytme med klapp, tramp og hopp. Gjer han 4 gonger.",
+      "nb": "Lag en rytme med klapp, tramp og hopp. Gjør den 4 ganger."
+     },
+     "ikon": "🥁"
+    },
+    {
+     "id": "kro-5-1-5",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Hald planken.",
+      "nb": "Hold planken."
+     },
+     "ikon": "💪",
+     "sekund": 25
+    },
+    {
+     "id": "kro-5-1-6",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Strekk baksida av låra. Pust roleg.",
+      "nb": "Strekk baksiden av lårene. Pust rolig."
+     },
+     "ikon": "🧘",
+     "sekund": 20
+    }
+   ]
+  },
+  {
+   "id": "kro-5-2",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Kropp og fair play",
+    "nb": "Kropp og fair play"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 7,
+    "tekst": "Respektere reglar og resultat, og forstå skilnader mellom seg sjølv og andre"
+   },
+   "oppgaver": [
+    {
+     "id": "kro-5-2-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kvifor varmar vi opp?",
+      "nb": "Hvorfor varmer vi opp?"
+     },
+     "alternativ": [
+      {
+       "nn": "for å bli sveitte",
+       "nb": "for å bli svette"
+      },
+      {
+       "nn": "for å gjere kroppen klar",
+       "nb": "for å gjøre kroppen klar"
+      },
+      {
+       "nn": "for å bruke opp tida",
+       "nb": "for å bruke opp tida"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "kro-5-2-2",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er fair play?",
+      "nb": "Hva er fair play?"
+     },
+     "alternativ": [
+      {
+       "nn": "å spele ærleg og vise respekt",
+       "nb": "å spille ærlig og vise respekt"
+      },
+      {
+       "nn": "å ha dyrast utstyr",
+       "nb": "å ha dyrest utstyr"
+      },
+      {
+       "nn": "å vinne kvar gong",
+       "nb": "å vinne hver gang"
+      }
+     ],
+     "fasit": 0
+    },
+    {
+     "id": "kro-5-2-3",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Pulsen slår 30 slag på 15 sekund. Kor mange slag blir det på eitt minutt?",
+      "nb": "Pulsen slår 30 slag på 15 sekunder. Hvor mange slag blir det på ett minutt?"
+     },
+     "fasit": 120,
+     "eining": {
+      "nn": "slag",
+      "nb": "slag"
+     },
+     "forklaring": {
+      "nn": "Eitt minutt er 4 gonger 15 sekund, og 4 · 30 = 120.",
+      "nb": "Ett minutt er 4 ganger 15 sekunder, og 4 · 30 = 120."
+     }
+    },
+    {
+     "id": "kro-5-2-4",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva øver du mest på?",
+      "nb": "Hva øver du mest på?"
+     },
+     "par": [
+      [
+       {
+        "nn": "lang joggetur",
+        "nb": "lang joggetur"
+       },
+       {
+        "nn": "uthald",
+        "nb": "utholdenhet"
+       }
+      ],
+      [
+       {
+        "nn": "planken",
+        "nb": "planken"
+       },
+       {
+        "nn": "styrke",
+        "nb": "styrke"
+       }
+      ],
+      [
+       {
+        "nn": "stå på eitt bein",
+        "nb": "stå på ett bein"
+       },
+       {
+        "nn": "balanse",
+        "nb": "balanse"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "kro-5-2-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Ein på laget brukar rullestol. Kva er lurt?",
+      "nb": "En på laget bruker rullestol. Hva er lurt?"
+     },
+     "alternativ": [
+      {
+       "nn": "tilpasse reglane saman",
+       "nb": "tilpasse reglene sammen"
+      },
+      {
+       "nn": "la personen sjå på",
+       "nb": "la personen se på"
+      },
+      {
+       "nn": "spele som før",
+       "nb": "spille som før"
+      }
+     ],
+     "fasit": 0,
+     "forklaring": {
+      "nn": "Når alle kan bidra, blir det betre for heile laget.",
+      "nb": "Når alle kan bidra, blir det bedre for hele laget."
+     }
+    },
+    {
+     "id": "kro-5-2-6",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Kva rekkjefølgje passar i ei treningsøkt?",
+      "nb": "Hvilken rekkefølge passer i en treningsøkt?"
+     },
+     "element": [
+      {
+       "nn": "Oppvarming",
+       "nb": "Oppvarming"
+      },
+      {
+       "nn": "Hovuddel",
+       "nb": "Hoveddel"
+      },
+      {
+       "nn": "Roleg avslutning",
+       "nb": "Rolig avslutning"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

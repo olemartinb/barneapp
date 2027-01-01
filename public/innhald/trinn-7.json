@@ -877,6 +877,241 @@
      }
     }
    ]
+  },
+  {
+   "id": "kro-7-1",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Rør deg",
+    "nb": "Beveg deg"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 7,
+    "tekst": "Øve på samansette rørsler, og bruke kroppen åleine og saman med andre"
+   },
+   "oppgaver": [
+    {
+     "id": "kro-7-1-1",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Gjer 6 burpees i ditt eige tempo.",
+      "nb": "Gjør 6 burpees i ditt eget tempo."
+     },
+     "ikon": "🔥"
+    },
+    {
+     "id": "kro-7-1-2",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Hald sideplanken. Byt side halvvegs.",
+      "nb": "Hold sideplanken. Bytt side halvveis."
+     },
+     "ikon": "💪",
+     "sekund": 30
+    },
+    {
+     "id": "kro-7-1-3",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Gå 8 utfall med kvart bein.",
+      "nb": "Gå 8 utfall med hvert bein."
+     },
+     "ikon": "🦵"
+    },
+    {
+     "id": "kro-7-1-4",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Hopp så langt du kan med samla bein. Prøv 3 gonger.",
+      "nb": "Hopp så langt du kan med samlede bein. Prøv 3 ganger."
+     },
+     "ikon": "📏"
+    },
+    {
+     "id": "kro-7-1-5",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Lag ei øving som trenar balanse, og gjer ho.",
+      "nb": "Lag en øvelse som trener balanse, og gjør den."
+     },
+     "ikon": "🤸",
+     "sekund": 30
+    },
+    {
+     "id": "kro-7-1-6",
+     "type": "rorsle",
+     "sporsmal": {
+      "nn": "Tøy skuldrer og rygg. Pust roleg.",
+      "nb": "Tøy skuldre og rygg. Pust rolig."
+     },
+     "ikon": "🧘",
+     "sekund": 30
+    }
+   ]
+  },
+  {
+   "id": "kro-7-2",
+   "fag": "kroppsoving",
+   "tittel": {
+    "nn": "Allemannsretten og sjølvberging",
+    "nb": "Allemannsretten og selvberging"
+   },
+   "kompetansemaal": {
+    "kode": "KRO01-06",
+    "etterTrinn": 7,
+    "tekst": "Gjere greie for allemannsretten, og vurdere tryggleik ute og ved vatn"
+   },
+   "oppgaver": [
+    {
+     "id": "kro-7-2-1",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva gjev allemannsretten deg lov til?",
+      "nb": "Hva gir allemannsretten deg lov til?"
+     },
+     "alternativ": [
+      {
+       "nn": "å hogge tre i skogen",
+       "nb": "å hogge trær i skogen"
+      },
+      {
+       "nn": "å gå fritt i utmarka",
+       "nb": "å gå fritt i utmarka"
+      },
+      {
+       "nn": "å telte i ein hage",
+       "nb": "å telte i en hage"
+      }
+     ],
+     "fasit": 1
+    },
+    {
+     "id": "kro-7-2-2",
+     "type": "tal",
+     "sporsmal": {
+      "nn": "Kor mange meter må teltet minst stå frå hus der det bur folk?",
+      "nb": "Hvor mange meter må teltet minst stå fra hus der det bor folk?"
+     },
+     "fasit": 150,
+     "eining": {
+      "nn": "m",
+      "nb": "m"
+     }
+    },
+    {
+     "id": "kro-7-2-3",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Når er det forbode å tenne bål i skogen utan løyve?",
+      "nb": "Når er det forbudt å tenne bål i skogen uten tillatelse?"
+     },
+     "alternativ": [
+      {
+       "nn": "1. juni–1. august",
+       "nb": "1. juni–1. august"
+      },
+      {
+       "nn": "heile vinteren",
+       "nb": "hele vinteren"
+      },
+      {
+       "nn": "15. april–15. september",
+       "nb": "15. april–15. september"
+      }
+     ],
+     "fasit": 2,
+     "forklaring": {
+      "nn": "Forbodet gjeld i og nær skog.",
+      "nb": "Forbudet gjelder i og nær skog."
+     }
+    },
+    {
+     "id": "kro-7-2-4",
+     "type": "rekkjefolgje",
+     "sporsmal": {
+      "nn": "Du går gjennom isen. Kva gjer du?",
+      "nb": "Du går gjennom isen. Hva gjør du?"
+     },
+     "element": [
+      {
+       "nn": "Vend deg dit du kom frå",
+       "nb": "Vend deg dit du kom fra"
+      },
+      {
+       "nn": "Spark og dra deg opp",
+       "nb": "Spark og dra deg opp"
+      },
+      {
+       "nn": "Rull bort frå hòlet",
+       "nb": "Rull bort fra hullet"
+      }
+     ]
+    },
+    {
+     "id": "kro-7-2-5",
+     "type": "val",
+     "sporsmal": {
+      "nn": "Kva er lurt om du får krampe når du sym?",
+      "nb": "Hva er lurt hvis du får krampe når du svømmer?"
+     },
+     "alternativ": [
+      {
+       "nn": "sym fortare",
+       "nb": "svøm fortere"
+      },
+      {
+       "nn": "dykk ned",
+       "nb": "dykk ned"
+      },
+      {
+       "nn": "legg deg på rygg og flyt",
+       "nb": "legg deg på rygg og flyt"
+      }
+     ],
+     "fasit": 2
+    },
+    {
+     "id": "kro-7-2-6",
+     "type": "par",
+     "sporsmal": {
+      "nn": "Kva høyrer saman?",
+      "nb": "Hva hører sammen?"
+     },
+     "par": [
+      [
+       {
+        "nn": "utmark",
+        "nb": "utmark"
+       },
+       {
+        "nn": "skog og fjell",
+        "nb": "skog og fjell"
+       }
+      ],
+      [
+       {
+        "nn": "innmark",
+        "nb": "innmark"
+       },
+       {
+        "nn": "hage og åker",
+        "nb": "hage og åker"
+       }
+      ],
+      [
+       {
+        "nn": "varde",
+        "nb": "varde"
+       },
+       {
+        "nn": "merkjer stien",
+        "nb": "merker stien"
+       }
+      ]
+     ]
+    }
+   ]
   }
  ]
 }
