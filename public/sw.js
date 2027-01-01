@@ -2,8 +2,8 @@
    Nye filer i public/ må inn i FILER. «node test/valider.mjs» seier frå dersom ei manglar.
    Flagga blir henta frå land.json når appen har starta. Byt tal i FAST om eit flagg eller ei skrift blir endra. */
 const HER='klossar',FAST='klossar-fast-1';
-const FILER=['./','stil.css','tekst.js','app.js','skule.js','qr.js','leik.js','leik.css','manifest.webmanifest','ikon-192.png','ikon-512.png',
- 'innhald/land.json','innhald/saman.json',...[1,2,3,4,5,6,7].map(n=>`innhald/trinn-${n}.json`),'skrift/andika-latin-400-normal.woff2','skrift/andika-latin-700-normal.woff2'];
+const FILER=['./','stil.css','tekst.js','app.js','skule.js','qr.js','hjelp.js','leik.js','leik.css','manifest.webmanifest','ikon-192.png','ikon-512.png',
+ 'innhald/land.json','innhald/saman.json','innhald/maal.json',...[1,2,3,4,5,6,7].map(n=>`innhald/trinn-${n}.json`),'skrift/andika-latin-400-normal.woff2','skrift/andika-latin-700-normal.woff2'];
 const erFast=p=>/\/(flagg|skrift)\//.test(p),lager=p=>caches.open(erFast(p)?FAST:HER);
 const legg=async(u,o)=>{const r=await fetch(u,o);if(r.ok&&!r.redirected)await(await lager(new URL(u,location).pathname)).put(u,r);return r.ok};
 addEventListener('install',e=>{skipWaiting();
@@ -18,7 +18,7 @@ const flagga=async hent=>{
  for(const u of alle)if(!await k.match(u))manglar.push(u);
  let feil=0;const ko=[...manglar];
  if(hent)await Promise.all([1,2,3,4].map(async()=>{while(ko.length&&feil<3)if(!await legg(ko.shift()).catch(()=>false))feil++}));
- let att=0;for(const u of[...manglar,...FILER.filter(x=>!/^leik|saman/.test(x))])if(!await caches.match(u))att++;
+ let att=0;for(const u of[...manglar,...FILER])if(!await caches.match(u))att++;
  return{har:alle.length-att,av:alle.length,klar:!att}};
 addEventListener('message',e=>{if(e.data!='klar?'&&e.data!='hent')return;e.waitUntil(flagga(e.data=='hent').then(r=>e.ports[0]?.postMessage(r)))});
 

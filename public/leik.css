@@ -1,0 +1,46 @@
+/* Leik og tilpassing: snarvegane på framsida, reknetrening, byggjeverda og «Spel saman» */
+.saman{--c:#6A35D9;--cf:#fff;--on:#FFC61A;--lys:#B79BFF}
+.lrad{width:100%;max-width:1180px;margin:0 auto;padding:0 12px 10px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.lrad button{background:var(--c);color:var(--cf);border-radius:28px;min-height:112px;padding:10px 6px 12px;font-weight:700;font-size:17px;line-height:1.15;display:grid;grid-template-rows:1fr auto;justify-items:center;align-items:center;gap:6px;text-align:center;overflow-wrap:anywhere;hyphens:manual;transition:transform .45s var(--spring)}.lrad button:active{transform:scale(.955)}
+.lrad button:focus-visible{outline-offset:-7px}
+.lic{height:52px;display:grid;place-items:center;font-size:30px;white-space:nowrap}.lic .to .shape{width:42px}.mini{display:grid;width:30px}.mini svg{width:30px;height:27px}
+.stor .lrad .saman,.stor .lrad .matematikk,.stor .lrad .norsk{background:var(--soft);color:#fff}.stor .lrad .matematikk .lic{color:#FFC61A}
+@media(min-width:700px){.lrad{gap:14px}.lrad button{font-size:22px;border-radius:32px}}@media(min-width:700px) and (orientation:landscape){.lrad{padding:0 18px 14px}}
+.to{display:flex;gap:4px;align-items:end;justify-content:center}.to .shape{width:min(34vw,150px);height:auto}
+
+/* Reknetrening */
+.pbs:has(i:nth-child(9)) i{width:clamp(13px,4.6vw,30px)}.rute{padding:12px}
+.tren .fh h1{font-size:clamp(28px,7.6vw,54px)}.tren h2{font-size:24px;margin:8px 0 12px}.tren .fh p{margin-top:6px}.tren p{max-width:60ch}.tren .opt{--k:#fff;color:var(--ink);max-width:none;font-size:22px;min-height:64px}
+.tab{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:26px}.tab .opt{font-size:30px}.tren .brei{grid-column:1/-1;--k:var(--yellow)}
+.hr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;margin-bottom:26px}
+.gkart{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;max-width:520px;margin:12px 0}
+.gkart i{font-style:normal;font-weight:700;font-size:clamp(13px,3.6vw,18px);aspect-ratio:1;display:grid;place-items:center;border-radius:22%;background:#ffffff24;color:#fff}
+.gkart .s1{background:#FFE9A6;color:var(--ink)}.gkart .s2{background:#FFC61A;color:var(--ink);box-shadow:inset 0 2px 0 #fff8,inset 0 -3px 0 #0002}.gkart .s3{background:#36CC95;color:var(--ink);box-shadow:inset 0 2px 0 #fff8,inset 0 -3px 0 #0002}
+.stor .gkart i:not([class=s0]){color:var(--ink)}
+.sum.lang{font-size:clamp(36px,10vw,80px)}.hol{display:inline-block;width:1.4em;height:1em;border-radius:.2em;border:4px dashed currentColor;vertical-align:-.12em}
+.rute{display:grid;grid-template-columns:repeat(var(--k),minmax(0,17px));gap:3px;justify-content:center;width:min(100%,300px)}.rute[hidden]{display:none}.rute i{aspect-ratio:1;border-radius:28%;background:#2F4BF2;box-shadow:inset 0 2px 0 #fff6}.rute i:nth-child(5n){margin-right:0}
+
+/* Byggjeverda */
+.bygg{--bg:#EAF4FF;--fg:var(--ink);background:linear-gradient(#8FC5FF,#EAF4FF 70%)}.bygg.stor{--fg:#fff;background:linear-gradient(#1C1B4B,#4A3C9E)}
+.bygg .plass{background:#ffffff80;color:var(--ink)}.bygg .plass button{min-width:48px}.att{font-size:18px;text-align:right}
+.bv{flex:1;display:grid;gap:12px;justify-items:center;align-content:start;padding:0 12px 20px}
+.nett{--b:min(100vw - 24px,(100dvh - 380px)*.889,560px);width:max(var(--b),280px);display:grid;grid-template-columns:repeat(var(--K),1fr);border-radius:20px;overflow:hidden;background:linear-gradient(#ffffff59,#fff0),#BFE0FF;border-bottom:16px solid #49B06F;touch-action:none}
+.stor .nett{background:#2A2766;border-color:#1F6B5A}
+.nett button{aspect-ratio:1;box-shadow:inset 0 0 0 .5px #2F4BF230;touch-action:none}.stor .nett button{box-shadow:inset 0 0 0 .5px #ffffff26}.nett svg{width:100%;height:100%;pointer-events:none}.nett button:focus-visible{outline-offset:-4px;outline-color:var(--ink)}
+.nett .ny{animation:pop .45s var(--spring)}
+.kasse{display:grid;gap:10px;width:min(100%,560px);justify-items:center;text-align:center}.kasse .msg{font-size:18px;min-height:26px}
+.former{display:grid;grid-template-columns:repeat(6,minmax(0,64px));gap:8px}.former button{aspect-ratio:1;max-height:60px;width:100%;display:grid;place-items:center;border-radius:16px;background:#fff;padding:7px}.former svg{width:100%;height:100%;max-height:44px}
+.fargar{display:grid;grid-template-columns:repeat(8,minmax(0,48px));gap:6px}.fargar button{aspect-ratio:1;border-radius:50%;background:var(--f);box-shadow:inset 0 0 0 2px #0003}
+.former [aria-pressed=true]{box-shadow:0 0 0 4px var(--ink)}.stor .former [aria-pressed=true]{box-shadow:0 0 0 5px var(--yellow)}.fargar [aria-pressed=true]{box-shadow:0 0 0 3px #fff,0 0 0 7px var(--ink)}
+.kasse .btn{--d:5px;font-size:17px;min-height:48px;padding:6px 16px}.kasse .btn[aria-pressed=true]{--k:var(--yellow)}.kasse .btn:disabled{opacity:.5}
+@media(min-width:700px) and (orientation:landscape){.bv{grid-template-columns:auto minmax(280px,420px);justify-content:center;align-items:center;gap:28px}.nett{--b:min((100dvh - 110px)*.889,58vw,760px)}}
+
+/* Spel saman */
+.saman .q h2{font-size:clamp(28px,6vw,44px);outline:0;max-width:22em}.saman .q h2.lg{font-size:clamp(23px,4vw,32px);line-height:1.35}.saman .lg{font-size:21px;max-width:32ch}.liten.saman .q{padding-bottom:20px}
+.saman .top .pbs{align-self:center}.intro{justify-content:flex-start}.intro .top{width:100%;margin:-24px -14px 0;width:calc(100% + 28px)}.intro>h2{margin-top:auto}.intro>.btn{margin-bottom:auto}
+.samsum span{display:inline-block;min-width:1.2em}
+.sider{display:grid;grid-template-columns:1fr 1fr;gap:16px;width:100%;max-width:760px}.sider>div{text-align:center}.sider>div+div{border-left:3px solid color-mix(in srgb,var(--panelfg) 20%,transparent);padding-left:16px}.sider>div>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,1fr));gap:10px;margin-top:10px}
+.sider .opt{min-height:62px;padding:0;font-size:28px;max-width:none}.sider [aria-pressed=true]{--k:var(--yellow);color:var(--ink)}
+.saman .panel .btn.alt{--k:#EFEFF6}.ikkje{font-size:20px;padding:16px 24px}.ikkje b{font-size:22px}.utsegn{font-size:clamp(23px,4.4vw,34px);line-height:1.35;font-weight:700;padding:22px 24px;max-width:24em}
+.laerar .niv{display:block;font-size:16px}
+@media(max-height:700px){.rute{display:none}}
