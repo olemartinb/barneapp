@@ -44,14 +44,14 @@ const SIDER={
  tilgjenge:{
   nn:()=>[
    ['Målet','Alle barn skal kunne bruke Klossar. Vi går etter WCAG 2.1 på nivå A og AA, som er kravet til digitale læremiddel i skulen. Vi har testa appen sjølve. Ingen utanfrå har kontrollert han enno.'],
-   ['Dette er på plass',['Skrifta er laga for barn som lærer å lese.','Teksten kan gjerast større, og skjermen rolegare, under «Tekst og skjerm».','Appen verkar på smale skjermar og med forstørring, og alle knappar er store.','Alt kan brukast med tastatur, og det synest kvar du er.','Ingen oppgåver har tidsfrist. Nedteljinga i kroppsøving kan hoppast over.','Farge er aldri den einaste måten å sjå på om noko er rett.']],
-   ['Dette er ikkje godt nok enno',['Oppgåver der barnet skal kjenne att eit bilete eller eit flagg, kan ikkje løysast utan å sjå. Ei skildring ville røpa svaret.','Engelske ord er ikkje merkte som engelsk, så ein skjermlesar kan uttale dei feil.','Appen har ikkje innlesen lyd enno.','Vi har ikkje testa med skjermlesar på mobil og nettbrett, eller saman med barn som brukar hjelpemiddel.']],
-   ['Korleis vi testa','1. januar 2027 køyrde vi det automatiske verktøyet axe-core på skjermane i appen for 1., 3. og 6. trinn, på mobil- og datamaskinstorleik. I tillegg prøvde vi tastatur, 320 punkt breidd og stor tekst. Automatiske testar finn berre ein del av feila.']],
+   ['Dette er på plass',['Skrifta er laga for barn som lærer å lese.','Teksten kan gjerast større, og skjermen rolegare, under «Tekst og skjerm».','Appen verkar på smale skjermar og med forstørring, og alle knappar er store.','Alt kan brukast med tastatur, og det synest kvar du er.','Ingen oppgåver har tidsfrist. Nedteljinga i kroppsøving kan hoppast over.','Farge er aldri den einaste måten å sjå på om noko er rett.','Ein skjermlesar får beskjed om rett, feil og hjelp. Bileta har namn, og engelske ord er merkte som engelsk.']],
+   ['Dette er ikkje godt nok enno',['Oppgåver der barnet skal kjenne att eit flagg, kan ikkje løysast utan å sjå. Ei skildring ville røpa svaret.','Appen har ikkje innlesen lyd enno.','Vi har ikkje testa med skjermlesar på mobil og nettbrett, eller saman med barn som brukar hjelpemiddel.']],
+   ['Korleis vi testa','1. januar 2027 gjekk ein automatisk test gjennom alle skjermane, dialogane og oppgåvene i appen, på alle trinn og begge målformer. Han brukar verktøyet axe-core, og sjekkar i tillegg tastatur, kontrast, 320 punkt breidd, forstørring, stor tekst og større avstand i teksten. Han fann 0 feil etter at vi hadde retta. Automatiske testar finn berre ein del av feila, så ein person bør òg kontrollere appen.']],
   nb:()=>[
    ['Målet','Alle barn skal kunne bruke Klosser. Vi går etter WCAG 2.1 på nivå A og AA, som er kravet til digitale læremidler i skolen. Vi har testet appen selv. Ingen utenfra har kontrollert den ennå.'],
-   ['Dette er på plass',['Skriften er laget for barn som lærer å lese.','Teksten kan gjøres større, og skjermen roligere, under «Tekst og skjerm».','Appen virker på smale skjermer og med forstørring, og alle knapper er store.','Alt kan brukes med tastatur, og det synes hvor du er.','Ingen oppgaver har tidsfrist. Nedtellingen i kroppsøving kan hoppes over.','Farge er aldri den eneste måten å se på om noe er riktig.']],
-   ['Dette er ikke godt nok ennå',['Oppgaver der barnet skal kjenne igjen et bilde eller et flagg, kan ikke løses uten å se. En beskrivelse ville røpet svaret.','Engelske ord er ikke merket som engelsk, så en skjermleser kan uttale dem feil.','Appen har ikke innlest lyd ennå.','Vi har ikke testet med skjermleser på mobil og nettbrett, eller sammen med barn som bruker hjelpemidler.']],
-   ['Hvordan vi testet','1. januar 2027 kjørte vi det automatiske verktøyet axe-core på skjermene i appen for 1., 3. og 6. trinn, på mobil- og datamaskinstørrelse. I tillegg prøvde vi tastatur, 320 punkter bredde og stor tekst. Automatiske tester finner bare en del av feilene.']]}
+   ['Dette er på plass',['Skriften er laget for barn som lærer å lese.','Teksten kan gjøres større, og skjermen roligere, under «Tekst og skjerm».','Appen virker på smale skjermer og med forstørring, og alle knapper er store.','Alt kan brukes med tastatur, og det synes hvor du er.','Ingen oppgaver har tidsfrist. Nedtellingen i kroppsøving kan hoppes over.','Farge er aldri den eneste måten å se på om noe er riktig.','En skjermleser får beskjed om riktig, feil og hjelp. Bildene har navn, og engelske ord er merket som engelsk.']],
+   ['Dette er ikke godt nok ennå',['Oppgaver der barnet skal kjenne igjen et flagg, kan ikke løses uten å se. En beskrivelse ville røpet svaret.','Appen har ikke innlest lyd ennå.','Vi har ikke testet med skjermleser på mobil og nettbrett, eller sammen med barn som bruker hjelpemidler.']],
+   ['Hvordan vi testet','1. januar 2027 gikk en automatisk test gjennom alle skjermene, dialogene og oppgavene i appen, på alle trinn og begge målformer. Den bruker verktøyet axe-core, og sjekker i tillegg tastatur, kontrast, 320 punkter bredde, forstørring, stor tekst og større avstand i teksten. Den fant 0 feil etter at vi hadde rettet. Automatiske tester finner bare en del av feilene, så en person bør også kontrollere appen.']]}
 };
 
 function skule(c){
@@ -98,16 +98,16 @@ function skule(c){
   /* Heile faget: éi oppgåve frå kvart sett etter tur. Lesetekstane er ikkje med, for spørsmåla treng teksten sin. */
   const l=c.inFag(x).filter(a=>!c.lesSett(a.id)).map(a=>trekk(a.id,val.n)),ut=[];for(let i=0;ut.length<val.n&&l.some(y=>y[i]);i++)for(const y of l)if(y[i]&&ut.length<val.n)ut.push(y[i]);return ut};
  const BOK='ABCDEFGH',rute='<i class="rute"></i>';
- const papir=q=>{
+ const papir=q=>{const m=x=>c.mk(x,q.fag);
   const v=q.v,bilete=v.k=='pic'?`<span class="pbil">${c.pic(v.p)}</span>`:v.k=='items'?`<span class="ptel">${c.pic(v.p).repeat(v.n)}</span>`:v.k=='flagg'?`<span class="pflagg">${c.flagg(v.c,T().flaggAlt).replace(' loading="lazy"','')}${v.n?`<b>${esc(v.n)}</b>`:''}</span>`:'';
-  const t=`<p class="pt">${esc(q.t)}</p>${bilete}`,strek=`<span class="pstrek"></span>${q.e?' '+esc(q.e):''}`;
+  const t=`<p class="pt">${m(q.t)}</p>${bilete}`,strek=`<span class="pstrek"></span>${q.e?' '+esc(q.e):''}`;
   if(v.k=='sum')return`<p class="psum">${v.a} ${v.op} ${v.b} = <span class="pstrek"></span></p>`;
   if(q.b)return t+`<p class="pbok">${q.o.map(esc).join(' &nbsp; ')}</p><p>${[...q.a].map(()=>'<i class="rute stor-r"></i>').join('')}</p>`;
   if(q.k=='tal')return t+`<p>${strek}</p>`;
-  if(q.k=='rekk')return t+`<p class="ph">${T().arkRekk}</p><ul>${q.o.map(x=>`<li>${rute}${esc(x)}</li>`).join('')}</ul>`;
-  if(q.k=='par')return t+`<p class="ph">${T().arkPar}</p><div class="ppar"><ul>${q.l.map(x=>`<li>${esc(x)} <b>•</b></li>`).join('')}</ul><ul>${q.o.map(x=>`<li><b>•</b> ${esc(x)}</li>`).join('')}</ul></div>`;
+  if(q.k=='rekk')return t+`<p class="ph">${T().arkRekk}</p><ul>${q.o.map(x=>`<li>${rute}<span>${m(x)}</span></li>`).join('')}</ul>`;
+  if(q.k=='par')return t+`<p class="ph">${T().arkPar}</p><div class="ppar"><ul>${q.l.map(x=>`<li><span>${m(x)}</span> <b>•</b></li>`).join('')}</ul><ul>${q.o.map(x=>`<li><b>•</b> <span>${m(x)}</span></li>`).join('')}</ul></div>`;
   if(q.img)return t+`<div class="pimg">${q.o.map((x,i)=>`<span>${rute}${BOK[i]}${c.flagg(x,T().flaggN(i+1)).replace(' loading="lazy"','')}</span>`).join('')}</div>`;
-  if(q.o)return t+`<ul>${q.o.map(x=>`<li>${rute}${esc(x)}</li>`).join('')}</ul>`;
+  if(q.o)return t+`<ul>${q.o.map(x=>`<li>${rute}<span>${m(x)}</span></li>`).join('')}</ul>`;
   return t+`<p>${strek}</p>`};
  const svaret=q=>q.img?BOK[q.o.indexOf(q.a)]:q.k=='par'?q.a.map(p=>p.join(' – ')).join(', '):Array.isArray(q.a)?q.a.join(' → '):q.a+(q.e?' '+q.e:'');
  const merke=q=>q.v.k=='sum'?`${q.v.a} ${q.v.op} ${q.v.b} = `:'';
@@ -122,7 +122,7 @@ function skule(c){
   <label class="kryss"><input type="checkbox" id="af" ${val.f?'checked':''}> ${T().arkFasit}</label>
   <div class="btns v"><button class="btn" id="pr" ${qs.length?'':'disabled'}>${T().skrivUt}</button><button class="btn alt" id="ny">${T().arkNytt}</button></div><p role="status">${qs.length?qs.length<val.n?T().arkFerre(qs.length):'':T().arkTomt}</p></div>
   ${qs.length?`<section class="papir" aria-label="${T().ark}">${h}<span>${T().arkNamn}: <i class="pstrek"></i></span><span>${T().arkDato}: <i class="pstrek kort"></i></span></header>${t=='a'&&c.lesSett(x)?c.lesTekst(c.lesSett(x)):''}<ol class="popp">${qs.map(q=>`<li>${papir(q)}</li>`).join('')}</ol></section>
-  ${val.f?`<section class="papir pfasit" aria-label="${T().fasit}">${h}<b>${T().fasit}</b></header><ol>${qs.map(q=>`<li>${esc(merke(q))}<b>${esc(svaret(q))}</b></li>`).join('')}</ol></section>`:''}`:''}`);
+  ${val.f?`<section class="papir pfasit" aria-label="${T().fasit}">${h}<b>${T().fasit}</b></header><ol>${qs.map(q=>`<li>${esc(merke(q))}<b>${q.fag=='engelsk'?ENGELSK.del(q.a):esc(svaret(q))}</b></li>`).join('')}</ol></section>`:''}`:''}`);
   $('#bk').onclick=()=>c.go('laerar');c.spraak(ark);
   const igjen=q=>{ark();$(q)?.focus()};
   $('#av').onchange=e=>{val.id=e.target.value;igjen('#av')};$('#an').onchange=e=>{val.n=+e.target.value;igjen('#an')};$('#af').onchange=e=>{val.f=e.target.checked;igjen('#af')};

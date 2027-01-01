@@ -28,6 +28,7 @@ Vanleg nettapp utan byggjesteg, reklame eller sporing. Alt blir lagra på eining
 - `public/tekst.js`: all tekst i appen, på begge målformer
 - `public/innhald/trinn-1.json` til `trinn-7.json`: oppgåvene for kvart trinn
 - `public/hjelp.js`: hjelp til spela appen lagar sjølv. Test: `node test/hjelp.mjs`
+- `public/engelsk.js`: merkjer engelsk tekst i engelskfaget, så skjermlesarar uttalar han rett. Test: `node test/engelsk.mjs`
 - `public/innhald/fag-1.json` til `fag-7.json`: lesetekstane (sett med feltet `tekst`) og KRLE, musikk, mat og helse, kunst og handverk
 - `public/innhald/maal.json` og `maal-fag.json`: kompetansemåla i læreplanane, med korte omskrivingar og kodane til Udir. Kvart oppgåvesett har kodane det øver på i `kompetansemaal.km`
 - `public/innhald/land.json` og `public/flagg/`: land og flagg
@@ -40,6 +41,9 @@ Vanleg nettapp utan byggjesteg, reklame eller sporing. Alt blir lagra på eining
 - `public/qr.js`: QR-kodar, [qrcode-generator 1.4.4](https://www.npmjs.com/package/qrcode-generator) (MIT)
 
 Køyr lokalt: `npx wrangler dev --var LOKAL:1` (med lagring) eller `npx serve public` (utan). Sjekk innhaldet: `node test/valider.mjs`. Test lagringa: start `npx wrangler dev --port 8787 --var LOKAL:1`, og køyr `node test/api.mjs`.
+
+## Universell utforming
+Appen skal følgje WCAG 2.1 på nivå A og AA, og testen skal gi 0 feil: `npm i --no-save playwright axe-core`, start `npx wrangler dev --port 8787 --var LOKAL:1`, og køyr `node test/uu.mjs`. Han opnar alle skjermar og dialogar i fleire storleikar og spelar gjennom alle oppgåvene på begge målformer. Ta med `--raskt` når du berre har endra utsjånaden.
 
 ## Lagring og personvern
 - Kvart barn har ein tilfeldig kode på 12 teikn (60 bit), og kvar klasse ein på 16. Databasen har berre SHA-256 av koden, så ein tapt kode kan ikkje finnast att.
