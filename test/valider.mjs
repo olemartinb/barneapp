@@ -18,4 +18,7 @@ for(let n=1;n<8;n++){const f=`${dir}/trinn-${n}.json`;if(!fs.existsSync(f)){cons
    else e(w,'ukjent type',q.type)}}}
 const land=JSON.parse(fs.readFileSync(`${dir}/land.json`));if(land.length!=196||new Set(land.map(x=>x[0])).size!=196)e('land.json skal ha 196 ulike land');
 for(const x of land)if(x.length!=6||!['eu','as','af','na','sa','oc'].includes(x[1])||!x[2]||!x[3]||x[5]&&!x[4]||!fs.existsSync(`${dir}/../flagg/${x[0]}.svg`))e('land',x);
+/* Alt i public/ må vere med i sw.js, elles verkar det ikkje utan nett */
+const pub=new URL('../public/',import.meta.url).pathname,sw=fs.readFileSync(pub+'sw.js','utf8'),filer=new Function('return '+/const FILER=(\[[\s\S]*?\]);/.exec(sw)[1])();
+for(const f of fs.readdirSync(pub,{recursive:true}))if(fs.statSync(pub+f).isFile()&&!/^(flagg|_headers|index\.html|sw\.js|skrift\/LISENS)/.test(f)&&!filer.includes(f))e(f,'manglar i FILER i public/sw.js, og verkar ikkje utan nett');
 console.log(tal,'oppgåver,',land.length,'land,',feil,'feil');process.exit(feil?1:0);

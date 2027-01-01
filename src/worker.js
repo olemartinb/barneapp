@@ -1,6 +1,7 @@
 /* Lagring på nett. Statiske filer blir sende rett frå public/, og berre /api/ kjem hit.
    Ingen kontoar: ein tilfeldig kode er nøkkelen, og databasen har berre SHA-256 av koden.
    Vi lagrar aldri namn, e-post eller IP-adresse. Sjå README.md. */
+import{DurableObject}from'cloudflare:workers';
 const ABC='0123456789ABCDEFGHJKMNPQRSTVWXYZ',BRUKAR=12,KLASSE=16,MAKS=6e4,MAKS_ELEVAR=40,GLOYM=400;
 const enc=new TextEncoder,dag=()=>Math.floor(Date.now()/864e5);
 const kode=(b,n)=>[...b.slice(0,n)].map(x=>ABC[x&31]).join('');
@@ -26,17 +27,40 @@ export const vask=d=>{
   feil:kart(d.feil,OPPG,v=>{const x=f(v);return x&&[...x,typeof v[3]=='string'?v[3].slice(0,40):'']},300),
   dag:p&&heil(p.d,...DAG)&&heil(p.tr,1,7)&&heil(p.n,0,3)&&Array.isArray(p.p)&&p.p.length==3&&p.p.every(x=>/^[a-z0-9-]{1,40}$/.test(x))?{d:p.d,tr:p.tr,p:p.p,n:p.n}:null}};
 
-/* Tabellane blir laga første gongen, så Cloudflare-oppsettet ikkje treng noko eige steg */
-let klar;
-const tabellar=db=>klar??=db.batch(['CREATE TABLE IF NOT EXISTS klasse(id TEXT PRIMARY KEY,n INTEGER NOT NULL,sist INTEGER NOT NULL) WITHOUT ROWID',
+/* ---------- Lageret ----------
+   Alt ligg i eitt Durable Object som er låst til EU: det både køyrer og lagrar der. Det gir same løfte som ein D1-database med
+   «--jurisdiction eu», men blir laga av seg sjølv ved utlegging. Objektet har fast namn, så ingenting om brukarane hamnar i loggar utanfor EU. */
+const TABELLAR=['CREATE TABLE IF NOT EXISTS klasse(id TEXT PRIMARY KEY,n INTEGER NOT NULL,sist INTEGER NOT NULL) WITHOUT ROWID',
  'CREATE TABLE IF NOT EXISTS brukar(id TEXT PRIMARY KEY,klasse TEXT,nr INTEGER,v INTEGER NOT NULL,sist INTEGER NOT NULL,data TEXT) WITHOUT ROWID',
- 'CREATE INDEX IF NOT EXISTS brukar_klasse ON brukar(klasse) WHERE klasse IS NOT NULL'].map(s=>db.prepare(s))).catch(e=>{klar=null;throw e});
+ 'CREATE INDEX IF NOT EXISTS brukar_klasse ON brukar(klasse) WHERE klasse IS NOT NULL'];
+/* Same grensesnitt som D1: prepare, bind, first, all, run og batch */
+const base=st=>{const ferdig=(q,a)=>({bind:(...b)=>ferdig(q,b),all:async()=>({results:st.sql.exec(q,...a).toArray()}),first:async()=>st.sql.exec(q,...a).toArray()[0]??null,
+  run:async()=>kjoyr(q,a),kjoyr:()=>kjoyr(q,a)}),
+ kjoyr=(q,a)=>{st.sql.exec(q,...a).toArray();return{meta:{changes:st.sql.exec('SELECT changes() c').one().c}}};
+ return{prepare:q=>ferdig(q,[]),batch:async l=>st.transactionSync(()=>l.map(x=>x.kjoyr()))}};
 
-/* Slett det ingen har brukt på 400 dagar. Går éin gong om dagen når nokon brukar lagringa, utan eigen cron (gratiskontoar har berre fem). */
+/* Slett det ingen har brukt på 400 dagar. Går éin gong om dagen når nokon brukar lagringa. */
 let reinsa=0;
 const reins=async db=>{const d=dag();if(reinsa==d)return;reinsa=d;
  await db.batch([db.prepare('DELETE FROM brukar WHERE sist<?').bind(d-GLOYM),
   db.prepare('DELETE FROM klasse WHERE sist<? AND id NOT IN(SELECT klasse FROM brukar WHERE klasse IS NOT NULL)').bind(d-GLOYM)]).catch(e=>{reinsa=0;console.error(e.message)})};
+
+/* Flytt det som låg i den gamle databasen (D1, ikkje låst til EU). Skjer éin gong, og rører ikkje den gamle. */
+const flytt=async(st,db,gammal)=>{
+ if(!gammal||await st.get('flytta'))return;
+ const les=async t=>{try{return(await gammal.prepare('SELECT * FROM '+t).all()).results}catch(e){if(/no such table/.test(e.message))return[];throw e}};
+ const[k,b]=[await les('klasse'),await les('brukar')];
+ await db.batch([...k.map(x=>db.prepare('INSERT OR IGNORE INTO klasse(id,n,sist) VALUES(?,?,?)').bind(x.id,x.n,x.sist)),
+  ...b.map(x=>db.prepare('INSERT OR IGNORE INTO brukar(id,klasse,nr,v,sist,data) VALUES(?,?,?,?,?,?)').bind(x.id,x.klasse,x.nr,x.v,x.sist,x.data))]);
+ await st.put('flytta',dag())};
+
+export class Lager extends DurableObject{
+ constructor(ctx,env){super(ctx,env);const st=ctx.storage;this.db=base(st);
+  ctx.blockConcurrencyWhile(async()=>{for(const t of TABELLAR)st.sql.exec(t);await flytt(st,this.db,env.DB)})}
+ async fetch(q){
+  const u=new URL(q.url),t=await q.text();await reins(this.db);
+  return({'/api/brukar':brukar,'/api/klasse':klasse})[u.pathname](q.method,q.headers.get('x-kode')||undefined,t?JSON.parse(t):undefined,this.db,u.searchParams.get('elev'))}
+}
 
 async function brukar(m,k,inn,db){
  const id=k&&await hash(k),d=dag();
@@ -74,9 +98,9 @@ async function klasse(m,k,inn,db,elev){
  return nei(405,'metode')}
 
 export default{
- async fetch(q,env,ctx){
-  const u=new URL(q.url),m=q.method,f={'/api/brukar':brukar,'/api/klasse':klasse}[u.pathname];
-  if(!f)return u.pathname.startsWith('/api/')?nei(404,'adresse'):env.ASSETS.fetch(q);
+ async fetch(q,env){
+  const u=new URL(q.url),m=q.method;
+  if(!['/api/brukar','/api/klasse'].includes(u.pathname))return u.pathname.startsWith('/api/')?nei(404,'adresse'):env.ASSETS.fetch(q);
   try{
    /* IP-adressa er berre teljenøkkel hjå Cloudflare det siste minuttet */
    const ip=q.headers.get('cf-connecting-ip')||'',g=m=='POST'?env.NYE:env.ALLE;
@@ -84,6 +108,7 @@ export default{
    let inn;if(m=='POST'||m=='PUT'){if(+q.headers.get('content-length')>MAKS)return nei(413,'stor');
     const t=await q.text();if(t.length>MAKS)return nei(413,'stor');try{inn=JSON.parse(t)}catch{return nei(400,'json')}}
    const k=/^Bearer ([0-9A-HJKMNP-TV-Z]{12,16})$/.exec(q.headers.get('authorization')||'')?.[1];
-   await tabellar(env.DB);ctx.waitUntil(reins(env.DB));return await f(m,k,inn,env.DB,u.searchParams.get('elev'))
+   /* Send vidare berre det lageret treng. IP-adressa og resten av hovudfelta blir att her. */
+   return await(env.LOKAL?env.LAGER:env.LAGER.jurisdiction('eu')).getByName('eu').fetch(new Request(u,{method:m,headers:k?{'x-kode':k}:{},body:inn===undefined?undefined:JSON.stringify(inn)}))
   }catch(e){console.error(e.message);return nei(500,'feil')}}
 };

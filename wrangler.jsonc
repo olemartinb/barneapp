@@ -5,7 +5,10 @@
   "compatibility_date": "2026-12-17",
   "routes": [{ "pattern": "blokker.olemart.in", "custom_domain": true }],
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
-  // Databasen ligg i Vest-Europa. Tabellane lagar src/worker.js sjølv.
+  // Lageret er eit Durable Object som src/worker.js låser til EU.
+  "durable_objects": { "bindings": [{ "name": "LAGER", "class_name": "Lager" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Lager"] }],
+  // Den gamle databasen. Blir berre lesen éin gong, for å flytte det som låg der. Kan fjernast etterpå.
   "d1_databases": [{ "binding": "DB", "database_name": "barneapp", "database_id": "7845a967-dc01-482e-a62f-cd75d074067b" }],
   // Førespurnader per minutt frå same nett. Ein heil skule kan dele éi adresse.
   "ratelimits": [
