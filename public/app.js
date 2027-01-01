@@ -243,7 +243,7 @@ const go=h=>{if(location.hash.slice(1)==h)route();else location.hash=h};
 function home(){
  const all=acts(),fag=Object.keys(FAG).filter(f=>all.some(a=>a.fag==f));
  const n=built(),p=plan(),b=slott(n),ferdig=p?.n>2;
- const topp=`<header class="hd"><button class="kven" id="tr" aria-label="${T().who} ${esc(S.namn)} ${S.tr}. trinn">${shape(S.fig,1,S.fig+' fig')}<span><b>${esc(S.namn)||T().title}</b><small>${S.tr}. trinn</small></span>${ico('<path d="m6 9 6 6 6-6"/>')}</button><button class="vaks" id="ad">${T().adult}</button></header>`;
+ const topp=`<header class="hd"><button class="kven" id="tr">${shape(S.fig,1,S.fig+' fig')}<span><b>${esc(S.namn)||T().title}</b> <small>${S.tr}. trinn</small><span class="sr">. ${T().who}</span></span>${ico('<path d="m6 9 6 6 6-6"/>')}</button><button class="vaks" id="ad">${T().adult}</button></header>`;
  const dag=p?`<${ferdig?'div':'button'} class="go" id="go"><b>${ferdig?T().dagDone:T().dag}<small>${ferdig?T().dagBye:T().dagSub}</small></b><span class="bl" role="img" aria-label="${T().dagN(p.n)}">${[0,1,2].map(i=>`<i class="${i<p.n?'on':''}"></i>`).join('')}</span></${ferdig?'div':'button'}>`:'';
  const tile=f=>{const a=inFag(f),sum=a.reduce((m,x)=>m+x.st,0);
   return`<button class="ft ${f}" data-f="${f}">${shape(f,young()).replace('<svg','<svg'+(f==lastFag?' style="view-transition-name:fagform"':''))}<b>${{samfunnsfag:T().samfunn,kunst:'Kunst'}[f]||T()[f]}</b>${young()?'':`<span class="pr" role="img" aria-label="${T().blocks(sum,a.length*3)}"><i style="width:${Math.round(100*sum/(a.length*3))}%"></i></span>`}</button>`};
@@ -255,7 +255,7 @@ function home(){
 }
 /* Menyen nedst på sidene der barnet vel kva det vil gjere */
 const MENY=[['','<path d="M4 11l8-7 8 7v9h-5.500v-5a2.500 2.500 0 0 0-5 0v5H4z"/>'],['trening','<path d="M7 4v7M3.500 7.500h7M14 7.500h6.500M4.500 15l5 5M9.500 15l-5 5M14 15.800h6.500M14 19.500h6.500"/>'],['bygg','<path d="M3 13h8v7H3zM13 13h8v7h-8zM8 4h8v7H8z"/>'],['saman','<circle cx="8" cy="8" r="3.500"/><circle cx="17" cy="9.500" r="2.800"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M16.500 15c3 0 5 1.800 5 5"/>']];
-const meny=id=>{const p=app.querySelector('.page');p.classList.add('medm');p.insertAdjacentHTML('beforeend',`<nav class="meny" aria-label="${T().meny}">${MENY.map(([h,d],i)=>`<button data-m="${h}" aria-label="${h?T()[h].replace('\u00AD',''):T().menyN[0]}" ${h==id?'aria-current="page"':''}>${ico(d)}<span>${T().menyN[i]}</span></button>`).join('')}</nav>`);
+const meny=id=>{const p=app.querySelector('.page');p.classList.add('medm');p.insertAdjacentHTML('beforeend',`<nav class="meny" aria-label="${T().meny}">${MENY.map(([h,d],i)=>`<button data-m="${h}" ${h==id?'aria-current="page"':''}>${ico(d)}<span>${T().menyN[i]}</span></button>`).join('')}</nav>`);
  p.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>go(b.dataset.m))};
 function fagPage(f){
  app.innerHTML=`<div class="page fagbg ${size()} ${f}"><header class="top"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button><div class="fh">${shape(f,young())}<h1>${T()[f]}</h1></div></header><main class="in">
