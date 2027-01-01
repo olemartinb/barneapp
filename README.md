@@ -28,11 +28,11 @@ Køyr lokalt: `npx wrangler dev` (med lagring) eller `npx serve public` (utan). 
 - Kvart barn har ein tilfeldig kode på 12 teikn (60 bit), og kvar klasse ein på 16. Databasen har berre SHA-256 av koden, så ein tapt kode kan ikkje finnast att.
 - Det som blir lagra: trinn, målform, figur, klossar, svar og siste dag i bruk. Namn, e-post og IP-adresse blir ikkje lagra. Workeren kastar alle felt han ikkje kjenner.
 - Namn som læraren skriv inn, blir verande på eininga til læraren.
-- Alt som ikkje er brukt på 400 dagar, blir sletta kvar veke. Foreldre og lærarar kan slette når dei vil.
+- Alt som ikkje er brukt på 400 dagar, blir sletta neste gong nokon brukar lagringa. Foreldre og lærarar kan slette når dei vil.
 - Databasen er oppretta i Vest-Europa, men er ikkje låst til EU. Før skular tek appen i bruk, bør han bytast til ein database med `--jurisdiction eu`. Då trengst også risikovurdering og databehandlaravtale.
 
 ## Cloudflare
-Repoet er sett opp som ein Worker med statiske filer og ein D1-database (`wrangler.jsonc`). Når det er kopla til Workers Builds, blir kvar push til `main` lagt ut automatisk. Tabellane blir laga ved første bruk.
+Repoet er sett opp som ein Worker med statiske filer og ein D1-database (`wrangler.jsonc`). Når det er kopla til Workers Builds, blir kvar push til `main` lagt ut automatisk på <https://blokker.olemart.in>. Tabellane blir laga ved første bruk.
 
 Flagga er frå [flag-icons 7.10.0](https://github.com/lipis/flag-icons) (MIT). Landnamna byggjer på Unicode CLDR.
 Skrifta Andika er laga for barn som lærer å lese. Ho har OFL-lisens, sjå `public/skrift/`.

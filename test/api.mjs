@@ -1,4 +1,4 @@
-// Testar lagringa mot ein lokal Worker. Start først: npx wrangler dev --port 8787 --test-scheduled. Køyr: node test/api.mjs [adresse]
+// Testar lagringa mot ein lokal Worker. Start først: npx wrangler dev --port 8787. Køyr: node test/api.mjs [adresse]
 const U=(process.argv[2]||'http://localhost:8787')+'/api/';let feil=0;
 const ok=(c,m)=>{if(!c)feil++;console.log(c?'ok  ':'FEIL',m)};
 const api=async(m,p,k,b)=>{const r=await fetch(U+p,{method:m,headers:k?{authorization:'Bearer '+k}:{},body:b&&(typeof b=='string'?b:JSON.stringify(b))});return{s:r.status,...await r.json()}};
