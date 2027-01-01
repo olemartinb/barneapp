@@ -235,6 +235,7 @@ dialog h3{font-size:20px;margin-top:22px}dialog label{display:block;margin-top:1
 .parkh{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:14px}.parkh>b:first-child{font-size:22px}
 .papir .pstrek{display:inline-block;width:120px;border-bottom:2px solid var(--ink);height:1.1em;vertical-align:baseline}.papir .pstrek.kort{width:70px}
 .papir ol{margin:0;padding-left:34px}.papir ol>li{display:list-item;border:0;padding:0 0 20px 4px;break-inside:avoid}.papir ol>li::marker{font-weight:700}
+.papir .lt{font-size:19px;line-height:1.5;margin-bottom:18px}
 .popp{columns:2;column-gap:34px}.papir ul{margin:4px 0 0}.papir ul li{display:flex;justify-content:flex-start;align-items:center;gap:10px;border:0;padding:3px 0}
 .papir p{margin:0 0 4px}.pt{font-weight:700}.ph{font-size:16px}.psum{font-size:24px}.pbok{font-size:22px;font-weight:700}
 .rute{flex:none;display:inline-block;width:22px;height:22px;border:2px solid var(--ink);border-radius:5px}.stor-r{width:38px;height:38px;margin-right:6px}

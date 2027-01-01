@@ -623,7 +623,7 @@ const hot=window.claude?.hot;
 hot?.snapshot?.(()=>({g}));
 const boot=async d=>{if(d?.g?.qs&&d.g.h==location.hash){enter();[sets]=await Promise.all([load(S.tr),landa()]);if(S.tr!=d.g.tr)return route();g=d.g;g.pos=g.hj=g.lett=g.vist=0;if(g.done)end();else if(g.lock)next();else play()}else route()};
 /* Oppgåveark, personvern, tilgjenge og skjermval ligg i skule.js */
-const SK=skule({T,get S(){return S},get ALLE(){return ALLE},app,dlg,esc,go,kort,spraak,trs,bytTrinn,skriv,make,fresh,akt,inFag,iReg,mix,pic,flagg,FAG,SPEL,REG});
+const SK=skule({T,get S(){return S},get ALLE(){return ALLE},app,dlg,esc,go,kort,spraak,trs,bytTrinn,skriv,make,fresh,akt,inFag,iReg,mix,pic,flagg,FAG,SPEL,REG,lesSett,lesTekst});
 const leik=LEIK({S:()=>S,T,tx,app,dlg,live,$,go,esc,I,shape,pic,rain,tone,save,sikker,meny,size,young,mix,day,mine:h=>location.hash.slice(1)==h});
 new MutationObserver(()=>{const p=app.querySelector('.page');if(p)document.body.style.background=document.querySelector('[name=theme-color]').content=getComputedStyle(p).backgroundColor}).observe(app,{childList:true});
 dlg.addEventListener('click',e=>{if(e.target==dlg&&!dlg.querySelector('form'))dlg.close()});

@@ -94,9 +94,9 @@ function skule(c){
  const trekk=(id,n)=>{const ut=new Map;for(let i=0;i<8&&ut.size<n;i++)for(const a of c.fresh(id)){const q=c.make(id,a);if(q&&q.k!='ror'&&!ut.has(q.key))ut.set(q.key,q)}return[...ut.values()]};
  const lagArk=()=>{const[t,x]=val.id.split(':');
   if(t=='v'){const[,m,r]=/^(v-\w+)-(\w+)$/.exec(x);return c.mix(c.iReg(r,m)).slice(0,val.n).map(y=>c.make(m,[y[0]])).filter(Boolean)}
-  if(t=='a')return trekk(x,val.n).slice(0,val.n);
-  /* Heile faget: éi oppgåve frå kvart sett etter tur */
-  const l=c.inFag(x).map(a=>trekk(a.id,val.n)),ut=[];for(let i=0;ut.length<val.n&&l.some(y=>y[i]);i++)for(const y of l)if(y[i]&&ut.length<val.n)ut.push(y[i]);return ut};
+  if(t=='a'){const l=trekk(x,val.n),nr=q=>+q.key.split('-').at(-1);return(c.lesSett(x)?l.sort((a,b)=>nr(a)-nr(b)):l).slice(0,val.n)}
+  /* Heile faget: éi oppgåve frå kvart sett etter tur. Lesetekstane er ikkje med, for spørsmåla treng teksten sin. */
+  const l=c.inFag(x).filter(a=>!c.lesSett(a.id)).map(a=>trekk(a.id,val.n)),ut=[];for(let i=0;ut.length<val.n&&l.some(y=>y[i]);i++)for(const y of l)if(y[i]&&ut.length<val.n)ut.push(y[i]);return ut};
  const BOK='ABCDEFGH',rute='<i class="rute"></i>';
  const papir=q=>{
   const v=q.v,bilete=v.k=='pic'?`<span class="pbil">${c.pic(v.p)}</span>`:v.k=='items'?`<span class="ptel">${c.pic(v.p).repeat(v.n)}</span>`:v.k=='flagg'?`<span class="pflagg">${c.flagg(v.c,T().flaggAlt).replace(' loading="lazy"','')}${v.n?`<b>${esc(v.n)}</b>`:''}</span>`:'';
@@ -121,7 +121,7 @@ function skule(c){
   <label class="felt">${T().arkTal}<select id="an">${[6,12,18,24,30].map(n=>`<option ${n==val.n?'selected':''}>${n}</option>`).join('')}</select></label>
   <label class="kryss"><input type="checkbox" id="af" ${val.f?'checked':''}> ${T().arkFasit}</label>
   <div class="btns v"><button class="btn" id="pr" ${qs.length?'':'disabled'}>${T().skrivUt}</button><button class="btn alt" id="ny">${T().arkNytt}</button></div><p role="status">${qs.length?qs.length<val.n?T().arkFerre(qs.length):'':T().arkTomt}</p></div>
-  ${qs.length?`<section class="papir" aria-label="${T().ark}">${h}<span>${T().arkNamn}: <i class="pstrek"></i></span><span>${T().arkDato}: <i class="pstrek kort"></i></span></header><ol class="popp">${qs.map(q=>`<li>${papir(q)}</li>`).join('')}</ol></section>
+  ${qs.length?`<section class="papir" aria-label="${T().ark}">${h}<span>${T().arkNamn}: <i class="pstrek"></i></span><span>${T().arkDato}: <i class="pstrek kort"></i></span></header>${t=='a'&&c.lesSett(x)?c.lesTekst(c.lesSett(x)):''}<ol class="popp">${qs.map(q=>`<li>${papir(q)}</li>`).join('')}</ol></section>
   ${val.f?`<section class="papir pfasit" aria-label="${T().fasit}">${h}<b>${T().fasit}</b></header><ol>${qs.map(q=>`<li>${esc(merke(q))}<b>${esc(svaret(q))}</b></li>`).join('')}</ol></section>`:''}`:''}`);
   $('#bk').onclick=()=>c.go('laerar');c.spraak(ark);
   const igjen=q=>{ark();$(q)?.focus()};
