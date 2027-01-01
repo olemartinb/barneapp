@@ -2,7 +2,7 @@
 /* Klossar: kvart fag er ei form og ein farge. Fargane ligg her, og formene i FAG i app.js. */
 @font-face{font-family:Andika;font-weight:400;font-display:swap;src:url(skrift/andika-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:Andika;font-weight:700;font-display:swap;src:url(skrift/andika-latin-700-normal.woff2) format("woff2")}
-:root{color-scheme:light;--blue:#2F4BF2;--yellow:#FFC61A;--red:#DE3A1C;--green:#007A5A;--pink:#FFA9D0;--ink:#16161F;--grey:#D5D6E0;
+:root{color-scheme:light;--blue:#2F4BF2;--yellow:#FFC61A;--red:#D63616;--green:#007A5A;--pink:#FFA9D0;--ink:#16161F;--grey:#D5D6E0;
  --bg:#fff;--fg:var(--ink);--opt:var(--blue);--optfg:#fff;--ok:var(--green);--okfg:#fff;--no:var(--grey);--nofg:#5b5c6b;--panel:#fff;--panelfg:var(--ink);--empty:#fff;--soft:#EFEFF6;
  --r:24px;--R:36px;
  --spring:linear(0,.009,.035 2.1%,.141,.281 6.7%,.723 12.9%,.938 16.7%,1.017,1.077,1.121,1.149 24.3%,1.159,1.163,1.161,1.154 29.9%,1.129 32.8%,1.051 39.6%,1.017 43.1%,.991,.977 51%,.974 53.8%,.975 57.1%,.997 69.8%,1.003 76.9%,1.004 83.8%,1)}
@@ -91,6 +91,16 @@ button.go:active{transform:translateY(var(--d));box-shadow:inset 0 2px 0 #ffffff
 @media(min-width:640px) and (orientation:landscape) and (max-height:520px){.borg{min-height:0;height:calc(100dvh - 146px);padding:10px 12px 12px}.borg::before{width:36px;height:36px;top:14px;right:14px}.sky{display:none}.bt{font-size:18px}.hd{padding:4px var(--kant) 6px}.heim main{gap:16px}.heim main .go{font-size:19px;min-height:52px;padding:4px 14px}.go .bl i{width:18px;height:18px}
  .meny{width:100%;bottom:0;margin-bottom:0;border-radius:0;padding:4px 16px}.meny button{min-height:44px;grid-template-columns:auto auto;gap:8px;align-items:center;justify-content:center}.meny svg{width:22px;height:22px}.ft,.stor .ft:not(.verda){min-height:104px;border-radius:22px}.ft b{font-size:17px}.ft:not(.verda) .shape.shape{width:60px;height:52px}.ft.verda .shape{width:70px;height:72px}.bento{gap:14px 10px}}
 
+/* Framsida fyller skjermen utan rulling. Ikkje med større tekst, og ikkje i svært låge vindauge. */
+.faner{width:fit-content;max-width:100%;margin:0 0 12px}.faner button{padding:0 16px}.fagbg .faner{background:#ffffff40}.fagbg .faner [aria-pressed=false]{color:var(--fg)}.stor .faner{background:var(--soft)}
+@media(min-height:521px){html:not([data-tekst="1"],[data-tekst="2"]){
+ .heim{height:100dvh;min-height:600px}.heim main{min-height:0;max-height:820px;gap:12px;padding-bottom:10px;grid-template-rows:minmax(0,1fr) minmax(0,1.6fr);align-content:stretch}
+ .borg{height:auto;min-height:0;max-height:none}.faga{display:flex;flex-direction:column;min-height:0}.bento{flex:1;min-height:0;grid-auto-rows:minmax(0,1fr);gap:10px}
+ .ft.ft.ft{min-height:0;height:calc(100% - var(--d))}.ft:not(.verda){padding:8px 4px 7px;gap:3px}.ft.ft:not(.verda) .shape.shape{flex:1 1 0;min-height:0;width:84%;height:0;max-height:110px}.ft.verda .shape.shape{height:100%;max-height:96px;width:auto;flex:0 1 auto;aspect-ratio:100/110}.ft.verda{padding:6px 12px}.pr{height:7px}
+ @media(max-width:599px){.hd{padding:6px var(--kant)}.faga h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.ft b{font-size:clamp(14px,4vw,16px);line-height:1.1}.ft small{font-size:14px;line-height:1.2}.borg{padding:10px 12px 12px}.bt{font-size:18px}.bt small{font-size:15px}.go{min-height:54px;padding:5px 16px;font-size:20px}.go small{font-size:15px;margin:0}.borg .castle{margin-bottom:2px}}
+ @media(max-width:345px){.ft small{display:none}}
+ @media(min-width:640px) and (orientation:landscape){.heim{min-height:521px}.heim main{grid-template-rows:minmax(0,1fr)}}}}
+
 /* fagside */
 .in{width:100%;max-width:900px;margin:0 auto;padding:0 16px}
 /* Toppen på fagsidene blir ståande når barnet rullar */
@@ -104,6 +114,14 @@ button.go:active{transform:translateY(var(--d));box-shadow:inset 0 2px 0 #ffffff
 .act b{display:block;font-size:20px;line-height:1.2;margin-bottom:7px}.act .bl i{background:var(--grey)}.act .bl .on{background:var(--green)}
 .stor .act{--k:#2D2E57;color:#fff;box-shadow:inset 0 2px 0 #ffffff1f,0 var(--d) 0 #0E0E24}.stor .act:active{box-shadow:none}.stor .act .ic{background:#3D3E6B;color:#fff}.stor .act .bl i{background:#54557F}.stor .act .bl .on{background:var(--on)}
 .act{animation:up .5s var(--spring) backwards;animation-delay:calc(var(--i)*50ms)}@keyframes up{from{opacity:0;translate:0 40px}}
+
+/* Mobil: to kort i breidda, med ikonet over teksten */
+@media(max-width:600px){html:not([data-tekst="1"],[data-tekst="2"]){.acts{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 10px;padding:2px 0 12px}.act{position:relative;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:7px;min-height:98px;padding:9px 11px;border-radius:20px;--d:5px}.act::after{display:none}.act>span:nth-child(2){flex:none;font-size:14px;line-height:1.25}
+ .act .ic{width:42px;height:42px;border-radius:13px;font-size:15px}.act .ic svg{width:32px;height:32px}.act .em{font-size:25px}.verda .act .ic img{width:34px}.act b{font-size:16px;line-height:1.15;margin:0;hyphens:auto;overflow-wrap:break-word}.act .bl{position:absolute;right:11px;top:22px;gap:3px}.act .bl i{width:16px;height:12px;border-radius:4px}.faner{margin-bottom:9px}.top:has(.fh){padding:7px 16px 8px}}}
+@media(min-width:601px) and (max-height:899px){.top:has(.fh){padding:8px 16px}.act{min-height:72px;padding:8px 14px}.act .ic{width:50px;height:50px}.acts{gap:10px;padding-bottom:12px}}
+
+/* Dialogane: tettare når skjermen er låg */
+@media(max-height:899px){html:not([data-tekst="1"],[data-tekst="2"]) dialog{padding-top:16px;padding-bottom:calc(16px + env(safe-area-inset-bottom));width:min(560px,100%)}html:not([data-tekst="1"],[data-tekst="2"]) dialog{h2{font-size:24px}h3{margin-top:12px;font-size:18px}p{margin:7px 0;font-size:16px;line-height:1.35}.btns{margin-top:12px}.btn{--d:5px;font-size:16px;line-height:1.15;min-height:46px;padding:5px 12px}.trs{grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;margin-top:9px}.trs button{--d:5px;min-height:46px;font-size:24px;border-radius:14px}.kids{margin-top:8px;grid-template-columns:repeat(auto-fill,minmax(94px,1fr));gap:8px}.kid{padding:8px 4px}.kid .shape{width:50px;height:44px}.sp{margin-top:6px}.figs{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.figs button{padding:6px}.figs .shape{height:40px}}}
 
 /* oppgåve */
 .bar{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:14px 16px}
@@ -164,7 +182,7 @@ output{min-width:140px;min-height:66px;padding:6px 16px;border-radius:20px;backg
 /* Lesetekstar */
 .fagbg .in>h2{font-size:28px;margin:4px 4px 16px}
 .les{max-width:760px;padding-bottom:32px;display:flex;flex-direction:column;align-items:center;gap:22px}.les h1{font-size:clamp(28px,6vw,42px);text-align:center;outline:0}
-.lt{width:100%;text-align:left;font-size:22px;line-height:1.65}.lt p{margin:0 0 .75em}.lt p:last-child{margin:0}.les .lt{background:#fff;color:var(--ink);border-radius:var(--R);padding:26px clamp(20px,5vw,44px)}.liten .les .lt{font-size:26px}dialog .lt{margin-top:14px;font-size:20px}
+.lt{width:100%;text-align:left;font-size:19px;line-height:1.55}.lt p{margin:0 0 .75em}.lt p:last-child{margin:0}.les .lt{background:#fff;color:var(--ink);border-radius:var(--R);padding:20px clamp(16px,5vw,40px)}.liten .les .lt{font-size:21px}dialog .lt{margin-top:14px;font-size:20px}
 
 /* ferdig */
 .end{align-items:center;justify-content:center;text-align:center;gap:20px;padding:24px 14px}
@@ -182,11 +200,18 @@ output{min-width:140px;min-height:66px;padding:6px 16px;border-radius:20px;backg
 
 /* Låge mobilar: alt til oppgåva skal synast utan å rulle */
 @media(max-width:600px) and (max-height:699px){.bar{padding:8px 12px}.bar .ib{width:48px;height:48px}.q{gap:8px;padding-bottom:62px}.liten .q{padding-bottom:66px}.hb#hj{bottom:8px}.msg{min-height:26px;font-size:19px}.sum{font-size:clamp(48px,15vw,64px)}.q h3{font-size:25px}.q h3.lg{font-size:21px}.panel{padding:14px 12px calc(12px + env(safe-area-inset-bottom));gap:10px}.num output{min-height:52px;line-height:40px;font-size:32px}.pad .opt{min-height:46px}.liten .peek{width:82px;bottom:calc(100% - 20px)}.opts{gap:10px}.opt{min-height:74px}.text .opt,.pairs .opt{min-height:52px}}
+/* Laptop: låg og brei skjerm */
+@media(min-width:601px) and (max-height:899px){.bar{padding:8px 16px}.q{gap:10px;padding:4px 18px 12px}.liten .q{padding-bottom:62px}.q h3{font-size:30px}.q h3.lg{font-size:24px}.sum{font-size:72px}.pic svg{width:clamp(100px,22vh,190px);height:clamp(100px,22vh,190px)}.panel{padding:16px 16px 14px;gap:10px}.opt{min-height:76px;font-size:34px}.stor .opt{min-height:76px}.text .opt,.stor .text .opt{min-height:52px}.num output{min-height:54px;line-height:42px;font-size:34px}.pad .opt,.stor .pad .opt{min-height:46px}.peek{width:84px;margin-left:-42px;bottom:calc(100% - 22px)}.end{gap:12px;padding-top:14px}.end h2{font-size:42px}}
+/* tett() i app.js set --tett når sida ikkje får plass */
+.q,.panel,.medm>.in,.end>:not(.meny,.top,.rain){zoom:var(--tett,1)}
+/* … men knappane er alltid minst 44 pikslar høge */
+.q .hb,.faner button,.panel .pad .opt{min-height:calc(46px/var(--tett,1))}
 /* Nettbrett: større oppgåve og større svar */
-@media(min-width:700px) and (min-height:700px){.sum{font-size:132px}.sum.lang{font-size:96px}.q{gap:24px}.q h3{font-size:42px}.q h3.lg{font-size:32px}.grp svg{width:54px;height:54px}.peek{width:150px;margin-left:-75px}.opts:not(.text,.flaggv){max-width:900px}.opts:not(.text,.let,.flaggv) .opt{max-width:280px;min-height:132px;font-size:52px}.let .opt{flex-basis:92px;min-height:96px}.text{max-width:680px}.text .opt{font-size:24px;min-height:76px}.panel{padding:32px 24px 36px}.hb{font-size:21px;min-height:54px}.liten .q{padding-bottom:110px}}
+@media(min-width:700px) and (min-height:900px){.sum{font-size:132px}.sum.lang{font-size:96px}.q{gap:24px}.q h3{font-size:42px}.q h3.lg{font-size:32px}.grp svg{width:54px;height:54px}.peek{width:150px;margin-left:-75px}.opts:not(.text,.flaggv){max-width:900px}.opts:not(.text,.let,.flaggv) .opt{max-width:280px;min-height:132px;font-size:52px}.let .opt{flex-basis:92px;min-height:96px}.text{max-width:680px}.text .opt{font-size:24px;min-height:76px}.panel{padding:32px 24px 36px}.hb{font-size:21px;min-height:54px}.liten .q{padding-bottom:110px}}
 
 dialog{border:0;border-radius:var(--R);background:#fff;color:var(--ink);padding:26px 22px;width:min(500px,100% - 24px)}dialog[open]{animation:dlg .5s var(--spring)}@keyframes dlg{from{opacity:0;translate:0 70px;scale:.94}}dialog::backdrop{background:#16161fa6;backdrop-filter:blur(6px)}
-@media(max-width:600px){dialog{width:100%;max-width:none;max-height:calc(92dvh/var(--z,1));margin:auto 0 0;border-radius:30px 30px 0 0;padding:24px 18px calc(24px + env(safe-area-inset-bottom))}dialog .btns{display:grid;grid-template-columns:minmax(0,1fr)}dialog .btn{width:100%}}
+@media(max-width:600px){dialog{width:100%;max-width:none;max-height:calc(92dvh/var(--z,1));margin:auto 0 0;border-radius:30px 30px 0 0;padding:24px 18px calc(24px + env(safe-area-inset-bottom))}dialog .btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}dialog .btns>:only-child{grid-column:1/-1}dialog .btn{width:100%}}
+.om summary{cursor:pointer;min-height:44px;display:list-item;padding:9px 0;font-weight:700}
 .dh{display:flex;align-items:center;justify-content:space-between;gap:12px}.lukk{flex:none;width:48px;height:48px;border-radius:50%;background:var(--soft);display:grid;place-items:center}.lukk svg{width:24px;height:24px}
 dialog h2{font-size:28px}dialog p{margin:12px 0}dialog .btns{margin-top:18px}dialog .btn{font-size:18px;min-height:50px;padding:8px 22px}dialog .btn.alt{--k:#EFEFF6}
 .trs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}.trs button{--k:var(--c);color:var(--cf);aspect-ratio:1;border-radius:24px;font-size:36px;font-weight:700}.trs [aria-pressed=true]{outline:4px solid var(--ink);outline-offset:4px}
@@ -248,3 +273,4 @@ dialog h3{font-size:20px;margin-top:22px}dialog label{display:block;margin-top:1
 @media(max-width:600px){:is([data-tekst="1"],[data-tekst="2"]) .bento{grid-template-columns:repeat(2,minmax(0,1fr))}:is([data-tekst="1"],[data-tekst="2"]) .borg{height:auto;grid-template-rows:auto 150px auto}[data-tekst="2"] .meny span{font-size:13px}}
 .laerar details{margin-top:4px}.laerar summary{cursor:pointer;font-size:16px;padding:6px 0}.laerar details ul{margin:0 0 6px;padding-left:22px;list-style:disc}.laerar details li{display:list-item;border:0;padding:3px 0;font-size:16px}
 .laerar ul.maal>li{flex-direction:column;align-items:flex-start;gap:8px}.laerar .maal b{font-weight:400}.laerar .maal .btns{justify-content:flex-start;margin:0}.laerar .maal .btn{padding:6px 14px;font-size:16px}.laerar a{color:inherit}
+@media(max-width:345px){:is([data-tekst="1"],[data-tekst="2"]) .opts:not(.let,.text,.flaggv)>.opt{font-size:22px;padding:8px 4px;min-width:0}}

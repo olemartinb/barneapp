@@ -243,7 +243,7 @@ const go=h=>{if(location.hash.slice(1)==h)route();else location.hash=h};
 function home(){
  const all=acts(),fag=Object.keys(FAG).filter(f=>all.some(a=>a.fag==f));
  const n=built(),p=plan(),b=slott(n),ferdig=p?.n>2;
- const topp=`<header class="hd"><button class="kven" id="tr" aria-label="${T().who} ${esc(S.namn)} ${S.tr}. trinn">${shape(S.fig,1,S.fig+' fig')}<span><b>${esc(S.namn)||T().title}</b><small>${S.tr}. trinn</small></span>${ico('<path d="m6 9 6 6 6-6"/>')}</button><button class="vaks" id="ad">${T().adult}</button></header>`;
+ const topp=`<header class="hd"><button class="kven" id="tr">${shape(S.fig,1,S.fig+' fig')}<span><b>${esc(S.namn)||T().title}</b> <small>${S.tr}. trinn</small><span class="sr">. ${T().who}</span></span>${ico('<path d="m6 9 6 6 6-6"/>')}</button><button class="vaks" id="ad">${T().adult}</button></header>`;
  const dag=p?`<${ferdig?'div':'button'} class="go" id="go"><b>${ferdig?T().dagDone:T().dag}<small>${ferdig?T().dagBye:T().dagSub}</small></b><span class="bl" role="img" aria-label="${T().dagN(p.n)}">${[0,1,2].map(i=>`<i class="${i<p.n?'on':''}"></i>`).join('')}</span></${ferdig?'div':'button'}>`:'';
  const tile=f=>{const a=inFag(f),sum=a.reduce((m,x)=>m+x.st,0);
   return`<button class="ft ${f}" data-f="${f}">${shape(f,young()).replace('<svg','<svg'+(f==lastFag?' style="view-transition-name:fagform"':''))}<b>${{samfunnsfag:T().samfunn,kunst:'Kunst'}[f]||T()[f]}</b>${young()?'':`<span class="pr" role="img" aria-label="${T().blocks(sum,a.length*3)}"><i style="width:${Math.round(100*sum/(a.length*3))}%"></i></span>`}</button>`};
@@ -255,12 +255,17 @@ function home(){
 }
 /* Menyen nedst på sidene der barnet vel kva det vil gjere */
 const MENY=[['','<path d="M4 11l8-7 8 7v9h-5.500v-5a2.500 2.500 0 0 0-5 0v5H4z"/>'],['trening','<path d="M7 4v7M3.500 7.500h7M14 7.500h6.500M4.500 15l5 5M9.500 15l-5 5M14 15.800h6.500M14 19.500h6.500"/>'],['bygg','<path d="M3 13h8v7H3zM13 13h8v7h-8zM8 4h8v7H8z"/>'],['saman','<circle cx="8" cy="8" r="3.500"/><circle cx="17" cy="9.500" r="2.800"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M16.500 15c3 0 5 1.800 5 5"/>']];
-const meny=id=>{const p=app.querySelector('.page');p.classList.add('medm');p.insertAdjacentHTML('beforeend',`<nav class="meny" aria-label="${T().meny}">${MENY.map(([h,d],i)=>`<button data-m="${h}" aria-label="${h?T()[h].replace('\u00AD',''):T().menyN[0]}" ${h==id?'aria-current="page"':''}>${ico(d)}<span>${T().menyN[i]}</span></button>`).join('')}</nav>`);
+const meny=id=>{const p=app.querySelector('.page');p.classList.add('medm');p.insertAdjacentHTML('beforeend',`<nav class="meny" aria-label="${T().meny}">${MENY.map(([h,d],i)=>`<button data-m="${h}" ${h==id?'aria-current="page"':''}>${ico(d)}<span>${T().menyN[i]}</span></button>`).join('')}</nav>`);
  p.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>go(b.dataset.m))};
+/* Faner øvst på ei side, så kvar del får plass utan rulling. Valet blir hugsa til appen blir lukka. */
+const FANE={};
+const faner=(id,namn)=>`<div class="sp faner" role="group">${namn.map((x,i)=>`<button data-fane="${i}" aria-pressed="${i==(FANE[id]||0)}">${x}</button>`).join('')}</div>`;
+const fanerPaa=(id,vis)=>app.querySelectorAll('[data-fane]').forEach(b=>b.onclick=()=>{FANE[id]=+b.dataset.fane;vis();app.querySelector(`[data-fane="${FANE[id]}"]`).focus()});
 function fagPage(f){
+ const les=inFag(f).filter(a=>lesSett(a.id)),ov=inFag(f).filter(a=>!lesSett(a.id)),to=les.length&&ov.length;
  app.innerHTML=`<div class="page fagbg ${size()} ${f}"><header class="top"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button><div class="fh">${shape(f,young())}<h1>${T()[f]}</h1></div></header><main class="in">
- ${[inFag(f).filter(a=>!lesSett(a.id)),inFag(f).filter(a=>lesSett(a.id))].map((l,j)=>l.length?`${j?`<h2>${T().lesH}</h2>`:''}<div class="acts">${l.map((a,i)=>`<button class="act" style="--i:${i}" id="t-${esc(a.id)}"><span class="ic" aria-hidden="true">${a.ic||pic({matematikk:'ball',norsk:'bok',engelsk:'bil',samfunnsfag:'hus',naturfag:'tre',kroppsoving:'ball'}[f])}</span><span><b>${esc(a.name)}</b>${blocks(a.st)}</span></button>`).join('')}</div>`:'').join('')}</main></div>`;
- meny();$('#bk').onclick=()=>go('');app.querySelectorAll('.act').forEach(b=>b.onclick=()=>go(b.id.slice(2)));
+ ${to?faner('fag',[T().ovingar,T().lesH]):''}<div class="acts">${(to?FANE.fag?les:ov:inFag(f)).map((a,i)=>`<button class="act" style="--i:${i}" id="t-${esc(a.id)}"><span class="ic" aria-hidden="true">${a.ic||pic({matematikk:'ball',norsk:'bok',engelsk:'bil',samfunnsfag:'hus',naturfag:'tre',kroppsoving:'ball'}[f])}</span><span><b>${esc(a.name)}</b>${blocks(a.st)}</span></button>`).join('')}</div></main></div>`;
+ meny();fanerPaa('fag',()=>fagPage(f));$('#bk').onclick=()=>go('');app.querySelectorAll('.act').forEach(b=>b.onclick=()=>go(b.id.slice(2)));
 }
 const TRF=['norsk','matematikk','engelsk','samfunnsfag','naturfag','norsk','matematikk'];
 const trs=n=>`<div class="trs">${TRF.map((f,i)=>`<button type="button" class="${f}" aria-label="${i+1}. trinn" aria-pressed="${n==i+1}">${i+1}</button>`).join('')}</div>`;
@@ -291,7 +296,7 @@ function kidForm(b){
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const setLang=()=>{document.documentElement.lang=S.sp;SK.vising()};
 function adult(){
- dlg.innerHTML=`<h2 id="ah">${T().adult}</h2>${T().adultT.map(x=>`<p>${x}</p>`).join('')}<div class="btns"><button class="btn" id="fr">${T().framgang}</button><button class="btn" id="la">${T().teach}</button><button class="btn alt" id="sn">${ALLE.snd?T().soundOn:T().soundOff}</button><button class="btn alt" id="rs">${T().reset}</button><button class="btn alt" id="cl">${T().close}</button></div>`;
+ dlg.innerHTML=`<h2 id="ah">${T().adult}</h2><details class="om"><summary>${T().om}</summary>${T().adultT.map(x=>`<p>${x}</p>`).join('')}</details><div class="btns"><button class="btn" id="fr">${T().framgang}</button><button class="btn" id="la">${T().teach}</button><button class="btn alt" id="sn">${ALLE.snd?T().soundOn:T().soundOff}</button><button class="btn alt" id="rs">${T().reset}</button><button class="btn alt" id="cl">${T().close}</button></div>`;
  sikker(dlg.querySelector('#rs'),()=>{Object.assign(S,{st:{},rep:{},feil:{},svar:{},kan:{},dag:null,niv:{},gt:{},tent:null,verd:[]});save();dlg.querySelector('#rs').textContent=T().resetDone;home()});
  dlg.querySelector('#fr').onclick=()=>{dlg.close();go('framgang')};
  dlg.querySelector('#la').onclick=()=>{dlg.close();go('laerar')};
@@ -311,9 +316,9 @@ function kodeForm(h,t,f,etter){
 function verdPage(r){
  const i=r?SPEL.map((m,i)=>`<button class="act" style="--i:${i}" data-h="${m}-${r}"><span class="ic" aria-hidden="true">${m=='v-by'?pic('hus'):`<img src="flagg/${m=='v-land'?'jp':'no'}.svg" alt="">`}</span><span><b>${T()[m]}</b>${T().avN(kanTal(S,r,m),iReg(r,m).length)}</span></button>`)
   :['alle',...REG].map((x,i)=>`<button class="act" style="--i:${i}" data-h="verda-${x}"><span class="ic" aria-hidden="true">${iReg(x).length}</span><span><b>${T().reg[x]}</b>${T().kanN(kanTal(S,x,'v-flagg'),kanTal(S,x,'v-by'))}</span></button>`);
- app.innerHTML=`<div class="page fagbg ${size()} verda"><header class="top"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button><div class="fh">${shape('verda',young())}<h1>${r?T().reg[r]:T().verda}</h1></div></header><main class="in"><div class="acts">${i.join('')}</div>
- ${r?`<h2>${T().alleLand}</h2><p>${T().alleLandT}</p><div class="landa">${iReg(r).map(x=>[x,landNamn(x)]).sort((a,b)=>a[1].localeCompare(b[1],'nb')).map(([x,n])=>`<button data-k="${x[0]}">${flagg(x[0])}<b>${esc(n)}</b><small>${esc(x[4]||T().omstridd)}</small></button>`).join('')}</div>`:''}</main></div>`;
- meny();$('#bk').onclick=()=>go(r?'verda':'');app.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>go(b.dataset.h));
+ app.innerHTML=`<div class="page fagbg ${size()} verda"><header class="top"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button><div class="fh">${shape('verda',young())}<h1>${r?T().reg[r]:T().verda}</h1></div></header><main class="in">${r?faner('verda',[T().spela,T().alleLand]):''}${r&&FANE.verda?'':`<div class="acts">${i.join('')}</div>`}
+ ${r&&FANE.verda?`<p>${T().alleLandT}</p><div class="landa">${iReg(r).map(x=>[x,landNamn(x)]).sort((a,b)=>a[1].localeCompare(b[1],'nb')).map(([x,n])=>`<button data-k="${x[0]}">${flagg(x[0])}<b>${esc(n)}</b><small>${esc(x[4]||T().omstridd)}</small></button>`).join('')}</div>`:''}</main></div>`;
+ meny();fanerPaa('verda',()=>verdPage(r));$('#bk').onclick=()=>go(r?'verda':'');app.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>go(b.dataset.h));
  app.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{const x=LAND.find(y=>y[0]==b.dataset.k);
   dlg.innerHTML=`<div class="stortflagg">${flagg(x[0])}</div><h2 id="ah">${esc(landNamn(x))}</h2><p>${T().by}: <b>${esc(x[4]||T().omstridd)}</b><br>${T().verdsdel}: <b>${T().reg[x[1]]}</b></p><div class="btns"><button class="btn" id="cl">${T().close}</button></div>`;
   dlg.querySelector('#cl').onclick=()=>dlg.close();dlg.showModal()});
@@ -624,8 +629,14 @@ hot?.snapshot?.(()=>({g}));
 const boot=async d=>{if(d?.g?.qs&&d.g.h==location.hash){enter();[sets]=await Promise.all([load(S.tr),landa()]);if(S.tr!=d.g.tr)return route();g=d.g;g.pos=g.hj=g.lett=g.vist=0;if(g.done)end();else if(g.lock)next();else play()}else route()};
 /* Oppgåveark, personvern, tilgjenge og skjermval ligg i skule.js */
 const SK=skule({T,get S(){return S},get ALLE(){return ALLE},app,dlg,esc,go,kort,spraak,trs,bytTrinn,skriv,make,fresh,akt,inFag,iReg,mix,pic,flagg,FAG,SPEL,REG});
-const leik=LEIK({S:()=>S,T,tx,app,dlg,live,$,go,esc,I,shape,pic,rain,tone,save,sikker,meny,size,young,mix,day,mine:h=>location.hash.slice(1)==h});
+const leik=LEIK({S:()=>S,T,tx,app,dlg,live,$,go,esc,I,shape,pic,rain,tone,save,sikker,meny,faner,fanerPaa,FANE,size,young,mix,day,mine:h=>location.hash.slice(1)==h});
 new MutationObserver(()=>{const p=app.querySelector('.page');if(p)document.body.style.background=document.querySelector('[name=theme-color]').content=getComputedStyle(p).backgroundColor}).observe(app,{childList:true});
+/* Får ikkje sida plass på skjermen, blir innhaldet litt mindre, steg for steg. Går det ikkje likevel, rullar sida som vanleg.
+   Gjeld ikkje når barnet har valt større tekst, eller når vindauget er svært lågt, til dømes med forstørring i nettlesaren. */
+const tett=()=>{const p=app.querySelector('.page'),d=document.documentElement;if(!p)return;const set=z=>p.style.setProperty('--tett',z);set(1);
+ if(p.matches('.laerar,.bygg,.heim')||+d.dataset.tekst||d.clientHeight<480||p.querySelector('.les,.landa'))return;
+ for(const z of d.clientWidth<700?[1,.94,.88]:[1,.94,.88,.82]){set(z);if(d.scrollHeight<=d.clientHeight)return}set(.94)};
+new MutationObserver(tett).observe(app,{childList:true,subtree:true,characterData:true});addEventListener('resize',tett);document.fonts?.ready.then(tett);
 dlg.addEventListener('click',e=>{if(e.target==dlg&&!dlg.querySelector('form'))dlg.close()});
 setLang();
 hot?.ready?hot.ready(boot):boot(hot?.data);
