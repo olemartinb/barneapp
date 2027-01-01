@@ -6,7 +6,7 @@ Vanleg nettapp utan byggjesteg, reklame eller sporing. Alt blir lagra på eining
 - **Fleire barn:** opptil seks barn på same eining, kvart med sitt trinn og slott.
 - **Repetisjon:** oppgåver barnet bommar på, kjem att neste dag og igjen etter to veker.
 - **Hjelp steg for steg:** «Hjelp» viser eitt steg om gongen. Så blir oppgåva gjort lettare, og til slutt kan barnet få sjå svaret. Stega er gratis. Ei oppgåve der svaret er vist, kjem att neste dag.
-- **Vanskegrad som følgjer barnet:** lettare eller vanskelegare oppgåver undervegs, ut frå kva barnet klarer. Oppgåver i filene kan ha `niva` 1, 2 eller 3.
+- **Vanskegrad som følgjer barnet:** lettare eller vanskelegare oppgåver undervegs, ut frå kva barnet klarer. Oppgåver i filene har `niva` 1, 2 eller 3. Passar ei oppgåve dårleg, tek ei frå eit anna sett i same fag plassen.
 - **Reknetrening:** gongetabellen og hovudrekning i rundar på ti, utan klokke, og eit kart over det barnet kan.
 - **Byggjeverda:** kvar oppgåve gir éin kloss, og barnet byggjer fritt på tre byggjeplassar.
 - **Spel saman:** fire små oppgåver eitt barn og ein vaksen løyser i lag.
@@ -16,12 +16,15 @@ Vanleg nettapp utan byggjesteg, reklame eller sporing. Alt blir lagra på eining
 - **Framgang:** kva barnet får til i kvart fag, og kva det har svart feil på, med knapp for å øve på feila.
 - **Lagring på nett:** valfritt, med ein kode i staden for konto.
 - **Lærarmodus:** klassar med ein kode til kvar elev, oversikt over framgang, og kva som er vanskeleg for klassen.
+- **Innhald:** minst 30 oppgåver i kvart fag på kvart trinn, på nynorsk og bokmål.
+- **Læreplanmål:** lærarmodus viser kva kompetansemål kvart oppgåvesett øver på, og kva mål som manglar oppgåver.
 - **Lærarlenkjer:** `#o-<trinn>-<nn|nb>-<oppgåvesett>` opnar eitt sett utan å lagre noko. Vaksne finn lenkjer og QR-kodar under «For vaksne».
 
 
 - `public/tekst.js`: all tekst i appen, på begge målformer
 - `public/innhald/trinn-1.json` til `trinn-7.json`: oppgåvene for kvart trinn
 - `public/hjelp.js`: hjelp til spela appen lagar sjølv. Test: `node test/hjelp.mjs`
+- `public/innhald/maal.json`: kompetansemåla i læreplanane, med korte omskrivingar og kodane til Udir. Kvart oppgåvesett har kodane det øver på i `kompetansemaal.km`
 - `public/innhald/land.json` og `public/flagg/`: land og flagg
 - `src/worker.js`: lagringa på nett, `/api/`
 - `public/stil.css`: utsjånad, med fargane øvst

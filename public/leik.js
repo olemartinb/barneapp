@@ -34,11 +34,11 @@ Object.assign(TEXT.nb,{
 /* ---------- Vanskegrad ----------
    S.niv: «trinn|aktivitet» → 0–19. Kvart steg på 4 er eitt nivå, 0 (lett) til 4 (vanskeleg), og 2 er det vanlege for trinnet.
    Rett på første forsøk gir +1 og feil gir −3, så barnet hamnar der det klarar om lag tre av fire. */
-const NIV={start:10,
+const NIV={midt:[1,1.5,2,2.5,3],
  av:x=>Math.floor((x??10)/4),
  steg:(x,ok)=>Math.max(0,Math.min(19,(x??10)+(ok?1:-3))),
  /* Rekkjefølgja på oppgåver i eit sett. niva (1–3) er valfritt i filene. */
- sorter:(a,l)=>{const m=[1,1.5,2,2.5,3][l];return a.map(q=>[q,Math.abs((q.niva||2)-m)+Math.random()*.9]).sort((x,y)=>x[1]-y[1]).map(x=>x[0])}};
+ sorter:(a,l)=>{const m=NIV.midt[l];return a.map(q=>[q,Math.abs((q.niva||2)-m)+Math.random()*.9]).sort((x,y)=>x[1]-y[1]).map(x=>x[0])}};
 
 /* ---------- Gongetabellen ----------
    S.gt: «3x7» (minste først) → 1–3. 2 og 3 reknar vi som at barnet kan det. */

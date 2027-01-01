@@ -117,14 +117,19 @@ const akt=id=>{const m=/^(v-(?:flagg|land|by))(?:-(alle|eu|as|af|na|sa|oc))?$/.e
    S.rep: «trinn|aktivitet|verdiar» → [dag, steg]. Ei oppgåve barnet bomma på, kjem att neste dag.
    Går ho bra då, kjem ho att etter to veker, og går ho bra igjen, er ho lært. */
 const day=()=>{const d=new Date;return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5};
-const nivaa=k=>NIV.av(S.niv[k]);
+/* Oppgåvesetta har berre seks oppgåver kvar, så dei deler nivå med resten av faget på trinnet: «5|fag-norsk» */
+const nivKey=(tr,id)=>{const s=(tr==S.tr?sets:LASTA[tr])?.find(x=>x.id==id);return tr+'|'+(s?'fag-'+s.fag:id)};
+const nivaa=k=>NIV.av(S.niv[k]),nivaFor=(tr,id)=>nivaa(nivKey(tr,id));
+/* Passar ikkje oppgåva for nivået til barnet? Då kan ei frå eit anna sett i same fag ta plassen. */
+const passar=(n,l)=>!n||Math.abs(n-NIV.midt[l])<=1;
+const bytte=(id,l,har)=>{const s=sets.find(x=>x.id==id);return mix(sets.filter(x=>x!=s&&x.fag==s.fag).flatMap(x=>usable(x).filter(q=>q.niva&&Math.abs(q.niva-NIV.midt[l])<=.5).map(q=>[x.id,q.id]))).filter(x=>!har.has([S.tr,...x].join('|')))};
 const make=(id,args)=>{
  const a=akt(id);if(!a)return null;
  if(a.t)return{...leik.lag(a.t,args),key:['0',a.t,...args].join('|'),fag:a.fag,name:a.name};
  if(a.m){const q=verdQ(a.m,args[0]);return q&&{...q,key:['0',a.m,args[0]].join('|'),fag:a.fag,name:a.name}}
- const set=sets.find(s=>s.id==id),raw=set&&usable(set).find(q=>q.id==args[0]),q=set?raw&&{...fromFile({...raw,hjelp:raw.hjelp||set.hjelp},nivaa(S.tr+'|'+id)),n:raw.niva}:{...ONE[id](S.tr-1,...args),h:HJELP.spel(S.sp,id,args,W(args[0])||'')};
+ const set=sets.find(s=>s.id==id),raw=set&&usable(set).find(q=>q.id==args[0]),q=set?raw&&{...fromFile({...raw,hjelp:raw.hjelp||set.hjelp},nivaFor(S.tr,id)),n:raw.niva}:{...ONE[id](S.tr-1,...args),h:HJELP.spel(S.sp,id,args,W(args[0])||'')};
  return q?{...q,key:[S.tr,id,...args].join('|'),fag:a.fag,name:a.name}:null};
-const fresh=id=>{const set=sets.find(s=>s.id==id);const n=nivaa(S.tr+'|'+id);return set?NIV.sorter(usable(set),n).map(q=>[q.id]):GEN[id]?.(S.tr-1,n)||[]};
+const fresh=id=>{const set=sets.find(s=>s.id==id);const n=nivaFor(S.tr,id);return set?NIV.sorter(usable(set),n).map(q=>[q.id]):GEN[id]?.(S.tr-1,n)||[]};
 const due=id=>Object.entries(S.rep).filter(([k,r])=>{const[t,i]=k.split('|');return r[0]<=day()&&(t==S.tr||t=='0')&&(!id||i==id)})
  .sort((a,b)=>a[1][0]-b[1][0]).map(([k])=>{const[,i,...a]=k.split('|'),q=make(i,a);return q&&{...q,rep:1}}).filter(Boolean);
 /* Ein runde: opptil tre oppgåver til repetisjon, resten nye */
@@ -135,10 +140,14 @@ const verdRunde=a=>{const alle=iReg(a.r,a.m),rang=x=>LAND.findIndex(y=>y[1]==x[1
  return mix([...d,...[...g1,...nye].slice(0,n).map(x=>make(a.m,[x[0]]))])};
 /* Øv på feila: det barnet har svart feil på og ikkje klart sidan */
 const ovRunde=()=>mix(Object.entries(S.feil).filter(([k,f])=>!f[1]&&(k[0]==S.tr||k[0]=='0')).sort((a,b)=>b[1][0]-a[1][0]).slice(0,12).map(([k])=>{const[,i,...a]=k.split('|');return make(i,a)}).filter(Boolean)).slice(0,N);
+/* Eit sett: opptil to oppgåver som er for lette eller for vanskelege, blir bytte ut */
+const settRunde=(id,nye)=>{const l=nivaFor(S.tr,id),har=new Set(nye.map(q=>q.key)),b=bytte(id,l,har);let n=0;
+ return nye.map(q=>{if(n>1||!b.length||passar(q.n,l))return q;n++;const[i,...a]=b.pop();return make(i,a)||q})};
 const round=(id,all)=>{if(id=='ov')return ovRunde();const a=akt(id);if(a.m)return verdRunde(a);
  if(a.t){const x=leik.runde(a,due);return mix([...x.d,...x.nye.map(y=>make(a.t,y))])}
  const d=due(all?'':id).slice(0,3),has=d.map(q=>q.key);
- return mix([...d,...fresh(id).map(a=>make(id,a)).filter(q=>q&&!has.includes(q.key)).slice(0,N-d.length)])};
+ const nye=fresh(id).map(a=>make(id,a)).filter(q=>q&&!has.includes(q.key)).slice(0,N-d.length);
+ return mix([...d,...sets.some(s=>s.id==id)?settRunde(id,nye):nye])};
 const learn=(k,ok)=>{const r=S.rep[k];
  if(!ok)S.rep[k]=[day()+1,0];else if(r&&r[0]<=day()){if(r[1])delete S.rep[k];else S.rep[k]=[day()+14,1]}};
 /* ---------- Kva barnet svarar ----------
@@ -146,7 +155,7 @@ const learn=(k,ok)=>{const r=S.rep[k];
    S.svar: «trinn|aktivitet» → [rundar, rette på første forsøk, oppgåver]. */
 const loggFeil=(k,x)=>{S.feil[k]=[(S.feil[k]?.[0]||0)+1,0,day(),String(x||'').slice(0,40)];
  const a=Object.entries(S.feil);if(a.length>300)delete S.feil[a.sort((p,q)=>q[1][1]-p[1][1]||p[1][2]-q[1][2])[0][0]];save()};
-const loggSvar=(q,ok)=>{S.sist=day();if(q.k!='ror'){const k=q.key.split('|',2).join('|'),v=S.svar[k]??=[0,0,0];v[1]+=ok?1:0;v[2]++;S.niv[k]=NIV.steg(S.niv[k],ok);leik.svar(q.key,ok)}
+const loggSvar=(q,ok)=>{S.sist=day();if(q.k!='ror'){const k=q.key.split('|',2).join('|'),v=S.svar[k]??=[0,0,0];v[1]+=ok?1:0;v[2]++;const nk=nivKey(...q.key.split('|'));S.niv[nk]=NIV.steg(S.niv[nk],ok);leik.svar(q.key,ok)}
  if(ok&&S.feil[q.key])S.feil[q.key][1]=1;
  const[t,m,k]=q.key.split('|');if(t=='0'&&SPEL.includes(m)){const n=(S.kan[k]||0)&~bit(m)|(ok?bit(m):0);if(n)S.kan[k]=n;else delete S.kan[k]}};
 
@@ -306,7 +315,7 @@ const vis=key=>{const[tr,id,...a]=key.split('|'),o=S,os=sets;
   return{tr:+tr,id,fag:q.fag,name:q.name,t:q.t+' '+x,flagg:v.k=='flagg'?v.c:q.img?q.a:'',a:q.vis??(Array.isArray(q.a)?q.a.map(p=>Array.isArray(p)?p.join(' – '):p).join(q.k=='par'?', ':' → '):q.a)}}catch{return null}finally{S=o;sets=os}};
 const settNamn=(tr,id)=>{if(tr=='0'){const a=leik.akt(id);return SPEL.includes(id)?{fag:'verda',name:T()[id]}:a&&{fag:a.fag,name:T()[id]}}const m=GAMES.find(x=>x[0]==id);if(m)return{fag:m[1],name:T()[id]};const s=LASTA[tr]?.find(x=>x.id==id);return s&&{fag:s.fag,name:tx(s.tittel)}};
 const pst=(a,b)=>Math.round(100*a/b);
-const perFag=d=>{const r={};for(const[k,v]of Object.entries(d?.svar||{})){const[tr,id]=k.split('|'),n=settNamn(tr,id);if(!n||!v[2])continue;const f=r[n.fag]??={ok:0,n:0,s:[]};f.ok+=+v[1];f.n+=+v[2];f.s.push([n.name,tr,+v[0],pst(v[1],v[2]),d.niv?.[k]==null||id=='g'||+v[2]<6?'':T().nivaa[NIV.av(+d.niv[k])]])}return Object.keys(FORM).filter(f=>r[f]).map(f=>[f,r[f]])};
+const perFag=d=>{const r={};for(const[k,v]of Object.entries(d?.svar||{})){const[tr,id]=k.split('|'),n=settNamn(tr,id);if(!n||!v[2])continue;const f=r[n.fag]??={ok:0,n:0,s:[]};f.ok+=+v[1];f.n+=+v[2];f.s.push([n.name,tr,+v[0],pst(v[1],v[2]),d.niv?.[nivKey(tr,id)]==null||id=='g'||+v[2]<6?'':T().nivaa[NIV.av(+d.niv[nivKey(tr,id)])]])}return Object.keys(FORM).filter(f=>r[f]).map(f=>[f,r[f]])};
 const naar=d=>{const n=day()-d;return!d?T().aldri:n<=0?T().iDag:n==1?T().iGaar:T().dagar(n)};
 const oppg=(x,ekstra='')=>`<li>${x.flagg?flagg(x.flagg):''}<div><small>${T()[x.fag]} · ${esc(x.name)}${x.tr?` · ${x.tr}. trinn`:''}</small><b>${esc(x.t)}</b><span>${T().rett}: <b>${esc(x.a)}</b>${ekstra}</span></div></li>`;
 function syn(d){
@@ -385,15 +394,34 @@ function nyKlasse(){
 }
 async function klasseKode(s){const k=KODE(s);if(ALLE.kl.some(c=>c.k==k))return'';if(k.length!=16)return apiFeil(404);
  try{const r=await api('GET','klasse',k);if(r.s!=200)return apiFeil(r.s);ALLE.kl.push({k,namn:T().klasse+' '+(ALLE.kl.length+1),e:{}});skriv();return''}catch{return apiFeil(0)}}
+/* ---------- Kompetansemål ----------
+   innhald/maal.json har måla i kvar læreplan; kvart sett har koden til måla det øver på i kompetansemaal.km */
+let MAAL=null,maalL;
+const maala=()=>maalL??=fetch('innhald/maal.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>MAAL=d).catch(()=>{maalL=null});
+const maalSteg=f=>MAAL?.sett.filter(x=>x.fag==f&&x.etter>=S.tr).sort((a,b)=>a.etter-b.etter)[0];
+const kmFor=a=>sets.find(s=>s.id==a.id)?.kompetansemaal?.km||MAAL?.spel[a.id]?.[maalSteg(a.fag)?.etter]||[];
+const maalFor=a=>maalSteg(a.fag)?.maal.filter(m=>kmFor(a).includes(m.km))||[];
+const maalVis=a=>{const m=maalFor(a);return m.length?`<details><summary>${T().maalN(m.length)}</summary><ul>${m.map(x=>`<li>${esc(tx(x))}</li>`).join('')}</ul></details>`:''};
+function maalPage(){
+ const ut=Object.keys(FAG).map(f=>{const p=maalSteg(f);if(!p)return'';const as=inFag(f).map(a=>[a,kmFor(a)]),med=[],utan=[];
+  for(const m of p.maal){const x=as.filter(a=>a[1].includes(m.km)).map(a=>a[0]);x.length?med.push([m,x]):utan.push(m)}
+  return`<h2>${T()[f]}</h2><p>${T().maalEtter(p.plan,p.etter)} <a href="https://www.udir.no/lk20/${p.plan.toLowerCase()}/kompetansemaal-og-vurdering/${p.kv.toLowerCase()}" target="_blank" rel="noopener">${T().maalUdir}</a></p>
+  <ul class="maal">${med.map(([m,x])=>`<li><b>${esc(tx(m))}</b><span class="btns">${x.map(a=>`<button class="btn" data-id="${esc(a.id)}" aria-label="${T().link}: ${esc(a.name)}">${esc(a.name)}</button>`).join('')}</span></li>`).join('')}</ul>
+  ${utan.length?`<details><summary>${T().maalUtan(utan.length)}</summary><ul>${utan.map(m=>`<li>${esc(tx(m))}</li>`).join('')}</ul></details>`:''}`}).join('');
+ app.innerHTML=kort(1,T().maalH,MAAL?`<p>${T().maalT}</p>${trs(S.tr)}${ut}`:`<p>${T().maalFeil}</p>`);
+ $('#bk').onclick=()=>go('laerar');spraak(maalPage);
+ app.querySelectorAll('.trs button').forEach((b,i)=>b.onclick=async()=>{S.tr=ltr=i+1;const s=S,d=await load(i+1);if(S!=s||S.tr!=i+1||location.hash!='#maal')return;sets=d;maalPage();app.querySelectorAll('.trs button')[i].focus()});
+ app.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>share(b.dataset.id));
+}
 /* ---------- For lærarar: lenkje rett til eitt oppgåvesett, utan konto ---------- */
 const linkTo=(id,tr)=>location.href.split('#')[0]+`#o-${tr}-${S.sp}-${id}`;
 function teacher(){
  const knapp=(id,n,x=n)=>`<button class="btn" data-id="${esc(id)}" aria-label="${T().link}: ${esc(n)}">${x==n?T().link:x}</button>`;
  app.innerHTML=kort(1,T().teach,`<h2>${T().klassar}</h2><p>${T().klassarT}</p><div class="btns v">${ALLE.kl.map((c,i)=>`<button class="btn" data-k="${i}">${esc(c.namn)}</button>`).join('')}<button class="btn ${ALLE.kl.length?'alt':''}" id="nk">${T().nyKlasse}</button><button class="btn alt" id="hk">${T().harLaerarkode}</button><button class="btn alt" id="do">${T().dome}</button></div>
- <h2>${T().lenkjer}</h2><p>${T().teachT}</p>${trs(S.tr)}${Object.keys(FAG).filter(f=>inFag(f).length).map(f=>`<h3>${T()[f]}</h3><ul>${inFag(f).map(a=>`<li><span>${esc(a.name)}</span>${knapp(a.id,a.name)}</li>`).join('')}</ul>`).join('')}
+ <h2>${T().lenkjer}</h2><p>${T().teachT}</p><div class="btns v"><button class="btn alt" id="ma">${T().maalH}</button></div>${trs(S.tr)}${Object.keys(FAG).filter(f=>inFag(f).length).map(f=>`<h3>${T()[f]}</h3><ul>${inFag(f).map(a=>`<li><div><span>${esc(a.name)}</span>${maalVis(a)}</div>${knapp(a.id,a.name)}</li>`).join('')}</ul>`).join('')}
  <h3>${T().verda}</h3><ul>${['alle',...REG].map(r=>`<li class="tre"><span>${T().reg[r]}</span><span class="btns">${SPEL.map(m=>knapp(m+'-'+r,T()[m]+', '+T().reg[r],T()[m])).join('')}</span></li>`).join('')}</ul>
  <h3>${T().trening}</h3><ul>${[...['bl',2,3,4,5,6,7,8,9,10].map(x=>'g-'+x),...HR.typar].map(x=>{const a=akt(x),n=x=='g-bl'?T().g:a.name;return`<li><span>${n}</span>${knapp(x,n)}</li>`}).join('')}</ul>`);
- $('#bk').onclick=()=>go('');spraak(teacher);
+ $('#bk').onclick=()=>go('');$('#ma').onclick=()=>go('maal');spraak(teacher);
  app.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>go('klasse-'+b.dataset.k));$('#nk').onclick=nyKlasse;$('#do').onclick=()=>go('klasse-dome');
  $('#hk').onclick=()=>kodeForm(T().harLaerarkode,T().laerarkodeInn,klasseKode,()=>{dlg.close();teacher()});
  app.querySelectorAll('.trs button').forEach((b,i)=>b.onclick=async()=>{S.tr=ltr=i+1;const s=S,d=await load(i+1);if(S!=s||S.tr!=i+1||location.hash!='#laerar')return;sets=d;teacher();app.querySelectorAll('.trs button')[i].focus()});
@@ -516,10 +544,10 @@ addEventListener('keydown',e=>{if(!document.getElementById('num')||dlg.open||e.c
  if(n){e.preventDefault();key(n)}});
 /* Byt ut neste oppgåve når nivået har endra seg undervegs i runden. Repetisjon blir aldri bytt. */
 function tilpass(){
- const q=g.qs[g.i],a=akt(g.id),l=nivaa(a?.t?'0|'+a.t:g.tr+'|'+g.id);if(!a||a.m||a.t=='g'||q.rep||l==g.niv)return;
- const set=sets.find(s=>s.id==g.id);if(set&&!q.n)return;
- const har=new Set(g.qs.map(x=>x.key)),ny=(a.t?leik.runde(a,()=>[]).nye:fresh(g.id)).map(x=>make(a.t||g.id,x)).filter(x=>x&&!har.has(x.key)),m=1+l/2,best=set?ny.sort((x,y)=>Math.abs((x.n||2)-m)-Math.abs((y.n||2)-m))[0]:ny[0];
- if(best&&(!set||Math.abs((best.n||2)-m)<Math.abs(q.n-m)))g.qs[g.i]=best;
+ const q=g.qs[g.i],a=akt(g.id);if(!a||a.m||a.t=='g'||q.rep)return;
+ const set=sets.some(s=>s.id==g.id),l=a.t?nivaa('0|'+a.t):nivaFor(g.tr,g.id),har=new Set(g.qs.map(x=>x.key));if(set?passar(q.n,l):l==g.niv)return;
+ const ny=set?bytte(g.id,l,har):(a.t?leik.runde(a,()=>[]).nye:fresh(g.id)).map(x=>[a.t||g.id,...x]),best=ny.map(([i,...x])=>make(i,x)).find(x=>x&&!har.has(x.key));
+ if(best)g.qs[g.i]=best;
 }
 function next(){
  clearTimeout(timer);g.i++;g.pos=g.miss=g.lock=g.hj=g.lett=g.vist=0;
@@ -538,12 +566,12 @@ function end(){
 function start(id,dag=0){
  clearTimeout(timer);const a=akt(id),qs=a||id=='ov'?round(id,dag):[];
  if(!qs.length){go('');return}
- g={h:location.hash,id,dag,fag:a?.fag||qs[0].fag,tr:S.tr,qs,i:0,pos:0,miss:0,err:0,lock:0,hj:0,lett:0,vist:0,niv:nivaa(a?.t?'0|'+a.t:S.tr+'|'+id)};play()}
+ g={h:location.hash,id,dag,fag:a?.fag||qs[0].fag,tr:S.tr,qs,i:0,pos:0,miss:0,err:0,lock:0,hj:0,lett:0,vist:0,niv:a?.t?nivaa('0|'+a.t):nivaFor(S.tr,id)};play()}
 function daily(){const p=plan();if(!p||p.n>2){go('');return}
  const a=acts();start(a.some(x=>x.id==p.p[p.n])?p.p[p.n]:a[0]?.id,p.n+1)}
 /* Set S ut frå adressa: gjest på lærarsida og i lærarlenkjer (#o-trinn-målform-sett), elles barnet som spelar */
 const enter=()=>{const h=location.hash.slice(1),m=/^o-([1-7])-(nn|nb)-([a-z0-9-]+)$/.exec(h);
- if(m)S=barn({tr:+m[1],sp:m[2],gjest:1});else if(/^(laerar$|klasse-)/.test(h)){const o=me();S=barn({tr:ltr||o.tr,sp:lsp||o.sp,gjest:1})}else{me();ltr=lsp=0}
+ if(m)S=barn({tr:+m[1],sp:m[2],gjest:1});else if(/^(laerar$|maal$|klasse-)/.test(h)){const o=me();S=barn({tr:ltr||o.tr,sp:lsp||o.sp,gjest:1})}else{me();ltr=lsp=0}
  setLang();return m?m[3]:h};
 async function route(){
  clearTimeout(timer);if(dlg.open)dlg.close();g=null;
@@ -552,8 +580,8 @@ async function route(){
   if(x){dlg.innerHTML=`<h2 id="ah">${T().harKode}</h2><p>${x}</p><div class="btns"><button class="btn" id="cl">${T().close}</button></div>`;dlg.querySelector('#cl').onclick=()=>dlg.close();dlg.showModal()}else if(!S.sist)who();return}
  const h=location.hash,id=enter(),s=S,tr=S.tr,[d]=await Promise.all([load(tr),landa()]);if(s!=S||tr!=S.tr||h!=location.hash)return;
  sets=d;const f=id.slice(4),kl=/^klasse-(\d+|dome)(?:-(\d+|kodar))?$/.exec(id);
- if(kl)await hentKlasse(kl[1]);if(kl||id=='framgang')await lastFor(kl?klD?.elevar?.map(e=>e.data)||[]:[S]);if(s!=S||h!=location.hash)return;if(!S.gjest)hent(S);
- swap(()=>{if(h!=location.hash)return;scrollTo(0,0);if(!id)home();else if(id=='dagens')daily();else if(id=='laerar')teacher();else if(kl)klassePage(kl[1],kl[2]);else if(id=='framgang')framgang();else if(Object.hasOwn(leik.sider,id))leik.sider[id]();else if(id=='verda'||/^verda-(alle|eu|as|af|na|sa|oc)$/.test(id)&&LAND.length)verdPage(id.slice(6));else if(id.startsWith('fag-')&&Object.hasOwn(FAG,f)&&inFag(f).length)fagPage(f);else start(id)})}
+ if(id=='laerar'||id=='maal')await maala();if(kl)await hentKlasse(kl[1]);if(kl||id=='framgang')await lastFor(kl?klD?.elevar?.map(e=>e.data)||[]:[S]);if(s!=S||h!=location.hash)return;if(!S.gjest)hent(S);
+ swap(()=>{if(h!=location.hash)return;scrollTo(0,0);if(!id)home();else if(id=='dagens')daily();else if(id=='laerar')teacher();else if(id=='maal')maalPage();else if(kl)klassePage(kl[1],kl[2]);else if(id=='framgang')framgang();else if(Object.hasOwn(leik.sider,id))leik.sider[id]();else if(id=='verda'||/^verda-(alle|eu|as|af|na|sa|oc)$/.test(id)&&LAND.length)verdPage(id.slice(6));else if(id.startsWith('fag-')&&Object.hasOwn(FAG,f)&&inFag(f).length)fagPage(f);else start(id)})}
 const leik=LEIK({S:()=>S,T,tx,app,dlg,live,$,go,esc,I,shape,pic,rain,tone,save,sikker,size,young,mix,day,mine:h=>location.hash.slice(1)==h});
 addEventListener('hashchange',route);
 const hot=window.claude?.hot;
