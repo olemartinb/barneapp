@@ -12,6 +12,8 @@ Vanleg nettapp utan byggjesteg, reklame eller sporing. Alt blir lagra på eining
 - **Spel saman:** fire små oppgåver eitt barn og ein vaksen løyser i lag.
 - **Dagens tre:** tre korte rundar i ulike fag, så er barnet ferdig for i dag.
 - **Kroppsøving:** rørsler barnet gjer sjølv, med nedteljing, og oppgåver om tryggleik, reglar og friluftsliv.
+- **Lesetekstar:** fire tekstar med spørsmål på kvart trinn, forteljingar og sakprosa. Barnet kan opne teksten att frå kvart spørsmål.
+- **KRLE, musikk, mat og helse, kunst og handverk** på alle trinna, bygd på gjeldande læreplanar.
 - **Verda:** flagg, land og hovudstader for 196 land, delt i seks verdsdelar. Dei mest kjende landa kjem først.
 - **Framgang:** kva barnet får til i kvart fag, og kva det har svart feil på, med knapp for å øve på feila.
 - **Lagring på nett:** valfritt, med ein kode i staden for konto.
@@ -26,7 +28,8 @@ Vanleg nettapp utan byggjesteg, reklame eller sporing. Alt blir lagra på eining
 - `public/tekst.js`: all tekst i appen, på begge målformer
 - `public/innhald/trinn-1.json` til `trinn-7.json`: oppgåvene for kvart trinn
 - `public/hjelp.js`: hjelp til spela appen lagar sjølv. Test: `node test/hjelp.mjs`
-- `public/innhald/maal.json`: kompetansemåla i læreplanane, med korte omskrivingar og kodane til Udir. Kvart oppgåvesett har kodane det øver på i `kompetansemaal.km`
+- `public/innhald/fag-1.json` til `fag-7.json`: lesetekstane (sett med feltet `tekst`) og KRLE, musikk, mat og helse, kunst og handverk
+- `public/innhald/maal.json` og `maal-fag.json`: kompetansemåla i læreplanane, med korte omskrivingar og kodane til Udir. Kvart oppgåvesett har kodane det øver på i `kompetansemaal.km`
 - `public/innhald/land.json` og `public/flagg/`: land og flagg
 - `src/worker.js`: lagringa på nett, `/api/`
 - `public/stil.css`: utsjånad, med fargane øvst

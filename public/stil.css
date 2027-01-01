@@ -13,6 +13,10 @@
 .samfunnsfag{--c:var(--green);--cf:#fff;--on:var(--pink);--lys:#FFA9D0}
 .naturfag{--c:var(--red);--cf:#fff;--on:#2C2340;--lys:#36CC95}
 .kroppsoving{--c:#FF9A2E;--cf:var(--ink);--on:#6A35D9;--lys:#B79BFF}
+.krle{--c:#6B3FA0;--cf:#fff;--on:#FFE08A;--lys:#EE7BFF}
+.musikk{--c:#7FE3DF;--cf:var(--ink);--on:#0B4A8F;--lys:#2FD6D6}
+.mathelse{--c:#C4E85A;--cf:var(--ink);--on:#C2410C;--lys:#B7E34B}
+.kunst{--c:#F3E3C3;--cf:var(--ink);--on:#D6276F;--lys:#F3E3C3}
 .verda{--c:#0B4A75;--cf:#fff;--on:#5CC3FF;--lys:#5CC3FF}
 .fig{--on:var(--lys)}
 .liten.fagbg{--bg:var(--c);--fg:var(--cf)}
@@ -75,7 +79,7 @@ div.go:active{transform:none}
 .dagrad{width:100%;max-width:1180px;margin:0 auto;padding:0 12px 10px}.dagrad .go{width:100%;min-height:76px;border-radius:28px;padding:12px 20px;flex-direction:row;align-items:center;gap:12px;font-size:23px;color:#fff;background:var(--ink)}.dagrad .go .bl i{background:#ffffff40}.dagrad .go .bl .on{background:var(--yellow)}
 @media(min-width:700px) and (orientation:landscape){.bento{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;padding:0 18px}
  .liten .hero{grid-column:span 3}.liten .ft:nth-of-type(1){grid-column:span 3}.liten .ft{grid-column:span 3;font-size:30px}.liten .ft:nth-of-type(n+2){grid-column:span 2}.liten .ft:nth-of-type(n+5){grid-column:span 3}.liten .ft .shape,.liten .ft:nth-of-type(1) .shape{width:auto;height:112%;max-width:62%;bottom:-22px;right:4%}
- .stor .ft{grid-column:span 2;font-size:24px}.dagrad{padding:0 18px 14px}.stor .ft .shape{width:104px}.stor .ft .bl{max-width:calc(100% - 118px)}.hero p{font-size:26px}}
+ .stor .ft{grid-column:span 2;font-size:24px}.stor .ft:nth-of-type(n+7){grid-column:span 3}.dagrad{padding:0 18px 14px}.stor .ft .shape{width:104px}.stor .ft .bl{max-width:calc(100% - 118px)}.hero p{font-size:26px}}
 
 /* fagside */
 .in{width:100%;max-width:900px;margin:0 auto;padding:0 16px}
@@ -141,6 +145,11 @@ output{min-width:140px;min-height:66px;padding:6px 16px;border-radius:20px;backg
 /* Klossregn ved rett svar */
 .rain{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:5}.rain i{position:absolute;top:-40px;left:var(--x);width:var(--s);height:var(--s);border-radius:28%;background:var(--f);box-shadow:inset 0 3px 0 #ffffff66,inset 0 -4px 0 #0003;animation:rain var(--t) cubic-bezier(.3,.1,.7,1) var(--w) both}.rain .o{border-radius:50%}
 @keyframes rain{to{transform:translateY(110vh) rotate(var(--v))}}
+
+/* Lesetekstar */
+.fagbg .in>h2{font-size:28px;margin:4px 4px 16px}
+.les{max-width:760px;padding-bottom:32px;display:flex;flex-direction:column;align-items:center;gap:22px}.les h1{font-size:clamp(28px,6vw,42px);text-align:center;outline:0}
+.lt{width:100%;text-align:left;font-size:22px;line-height:1.65}.lt p{margin:0 0 .75em}.lt p:last-child{margin:0}.les .lt{background:#fff;color:var(--ink);border-radius:var(--R);padding:26px clamp(20px,5vw,44px)}.liten .les .lt{font-size:26px}dialog .lt{margin-top:14px;font-size:20px}
 
 /* ferdig */
 .end{align-items:center;justify-content:center;text-align:center;gap:20px;padding:24px 14px}
