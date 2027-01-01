@@ -1,0 +1,1621 @@
+{
+"sett": [
+{
+"kv": "KV1021",
+"plan": "MAT01-06",
+"fag": "matematikk",
+"etter": 2,
+"maal": [
+{
+"km": "KM13228",
+"nn": "Gruppere tal og mengder etter eigenskapar",
+"nb": "Gruppere tall og mengder etter egenskaper"
+},
+{
+"km": "KM13229",
+"nn": "Utforske tal, mengder og teljing i leik og kvardag",
+"nb": "Utforske tall, mengder og telling i lek og hverdag"
+},
+{
+"km": "KM13241",
+"nn": "Vise tal på ulike måtar",
+"nb": "Vise tall på ulike måter"
+},
+{
+"km": "KM13230",
+"nn": "Telje framlengs og baklengs",
+"nb": "Telle forlengs og baklengs"
+},
+{
+"km": "KM13231",
+"nn": "Utforske partal og oddetal",
+"nb": "Utforske partall og oddetall"
+},
+{
+"km": "KM13232",
+"nn": "Utforske plassverdisystemet med tiarar og einarar",
+"nb": "Utforske plassverdisystemet med tiere og enere"
+},
+{
+"km": "KM13233",
+"nn": "Plassere tal på tallinja",
+"nb": "Plassere tall på tallinja"
+},
+{
+"km": "KM13234",
+"nn": "Lage og løyse pluss- og minusoppgåver frå leik og kvardag",
+"nb": "Lage og løse pluss- og minusoppgaver fra lek og hverdag"
+},
+{
+"km": "KM13235",
+"nn": "Utforske at ein kan byte om og gruppere når ein legg saman",
+"nb": "Utforske at en kan byte om og gruppere når en legger sammen"
+},
+{
+"km": "KM13242",
+"nn": "Bruke likskapsteiknet som «like mykje som»",
+"nb": "Bruke likhetstegnet som «like mye som»"
+},
+{
+"km": "KM13236",
+"nn": "Kjenne att og lage mønster",
+"nb": "Kjenne igjen og lage mønstre"
+},
+{
+"km": "KM13237",
+"nn": "Utforske og beskrive geometriske figurar",
+"nb": "Utforske og beskrive geometriske figurer"
+},
+{
+"km": "KM13240",
+"nn": "Måle og samanlikne lengd og masse",
+"nb": "Måle og sammenligne lengde og masse"
+},
+{
+"km": "KM13238",
+"nn": "Fortelje om tid med klokke og kalender",
+"nb": "Fortelle om tid med klokke og kalender"
+},
+{
+"km": "KM13239",
+"nn": "Lage og følgje reglar og instruksjonar steg for steg",
+"nb": "Lage og følge regler og instruksjoner steg for steg"
+}
+]
+},
+{
+"kv": "KV1022",
+"plan": "MAT01-06",
+"fag": "matematikk",
+"etter": 3,
+"maal": [
+{
+"km": "KM13243",
+"nn": "Lage og løyse pluss- og minusoppgåver med eigna strategiar",
+"nb": "Lage og løse pluss- og minusoppgaver med egnede strategier"
+},
+{
+"km": "KM13244",
+"nn": "Utforske samanhengen mellom pluss og minus",
+"nb": "Utforske sammenhengen mellom pluss og minus"
+},
+{
+"km": "KM13245",
+"nn": "Utforske gonging ved å telje og gruppere",
+"nb": "Utforske ganging ved å telle og gruppere"
+},
+{
+"km": "KM13254",
+"nn": "Bruke dobling og halvering",
+"nb": "Bruke dobling og halvering"
+},
+{
+"km": "KM13246",
+"nn": "Lage og løyse gonge- og deleoppgåver frå kvardagen",
+"nb": "Lage og løse gange- og deleoppgaver fra hverdagen"
+},
+{
+"km": "KM13247",
+"nn": "Vise gonging på ulike måtar",
+"nb": "Vise ganging på ulike måter"
+},
+{
+"km": "KM13248",
+"nn": "Bruke reknereglane for gonging",
+"nb": "Bruke regnereglene for ganging"
+},
+{
+"km": "KM13249",
+"nn": "Samanlikne med likskapsteikn og ulikskapsteikn",
+"nb": "Sammenligne med likhetstegn og ulikhetstegn"
+},
+{
+"km": "KM13250",
+"nn": "Utforske likevekt og vise henne på ulike måtar",
+"nb": "Utforske likevekt og vise den på ulike måter"
+},
+{
+"km": "KM13253",
+"nn": "Måle areal med ulike einingar",
+"nb": "Måle areal med ulike enheter"
+},
+{
+"km": "KM13251",
+"nn": "Finne og setje punkt i eit koordinatsystem",
+"nb": "Finne og sette punkter i et koordinatsystem"
+},
+{
+"km": "KM13252",
+"nn": "Lage og følgje instruksjonar i eit koordinatsystem",
+"nb": "Lage og følge instruksjoner i et koordinatsystem"
+}
+]
+},
+{
+"kv": "KV1023",
+"plan": "MAT01-06",
+"fag": "matematikk",
+"etter": 4,
+"maal": [
+{
+"km": "KM13255",
+"nn": "Utforske deling som måling og deling i like grupper",
+"nb": "Utforske deling som måling og deling i like grupper"
+},
+{
+"km": "KM13256",
+"nn": "Vise deling med tal, tekst og teikning",
+"nb": "Vise deling med tall, tekst og tegning"
+},
+{
+"km": "KM13257",
+"nn": "Bruke og forklare strategiar for deling",
+"nb": "Bruke og forklare strategier for deling"
+},
+{
+"km": "KM13258",
+"nn": "Utforske samanhengen mellom dei fire rekneartane",
+"nb": "Utforske sammenhengen mellom de fire regneartene"
+},
+{
+"km": "KM13259",
+"nn": "Gjere overslag og vurdere om svar er rimelege",
+"nb": "Gjøre overslag og vurdere om svar er rimelige"
+},
+{
+"km": "KM13260",
+"nn": "Lage reknestykke til situasjonar, og omvendt",
+"nb": "Lage regnestykker til situasjoner, og omvendt"
+},
+{
+"km": "KM13261",
+"nn": "Utforske figurar med vinklar, kantar, hjørne og flater",
+"nb": "Utforske figurer med vinkler, kanter, hjørner og flater"
+},
+{
+"km": "KM13264",
+"nn": "Måle volum i praktiske situasjonar",
+"nb": "Måle volum i praktiske situasjoner"
+},
+{
+"km": "KM13262",
+"nn": "Utforske strukturar og mønster i spel og leik",
+"nb": "Utforske strukturer og mønstre i spill og lek"
+},
+{
+"km": "KM13263",
+"nn": "Lage algoritmar med variablar, vilkår og lykkjer",
+"nb": "Lage algoritmer med variabler, vilkår og løkker"
+}
+]
+},
+{
+"kv": "KV1024",
+"plan": "MAT01-06",
+"fag": "matematikk",
+"etter": 5,
+"maal": [
+{
+"km": "KM13265",
+"nn": "Utforske samanhengen mellom brøk, desimaltal og prosent",
+"nb": "Utforske sammenhengen mellom brøk, desimaltall og prosent"
+},
+{
+"km": "KM13266",
+"nn": "Forklare brøk som del av heil, del av mengd, deling og tal på tallinja",
+"nb": "Forklare brøk som del av hel, del av mengde, deling og tall på tallinja"
+},
+{
+"km": "KM13267",
+"nn": "Vise brøk på ulike måtar",
+"nb": "Vise brøk på ulike måter"
+},
+{
+"km": "KM13268",
+"nn": "Rekne med brøk og positive tal, og forklare korleis",
+"nb": "Regne med brøk og positive tall, og forklare hvordan"
+},
+{
+"km": "KM13269",
+"nn": "Lage og løyse oppgåver med brøk",
+"nb": "Lage og løse oppgaver med brøk"
+},
+{
+"km": "KM13270",
+"nn": "Utforske sannsyn og tilfeldigheit i spel og kvardag",
+"nb": "Utforske sannsynlighet og tilfeldighet i spill og hverdag"
+},
+{
+"km": "KM13274",
+"nn": "Løyse likningar og forklare løysinga",
+"nb": "Løse likninger og forklare løsningen"
+},
+{
+"km": "KM13271",
+"nn": "Lage og løyse oppgåver om personleg økonomi i rekneark",
+"nb": "Lage og løse oppgaver om personlig økonomi i regneark"
+},
+{
+"km": "KM13273",
+"nn": "Lage og løyse oppgåver om tid",
+"nb": "Lage og løse oppgaver om tid"
+},
+{
+"km": "KM13272",
+"nn": "Programmere algoritmar med variablar, vilkår og lykkjer",
+"nb": "Programmere algoritmer med variabler, vilkår og løkker"
+}
+]
+},
+{
+"kv": "KV1025",
+"plan": "MAT01-06",
+"fag": "matematikk",
+"etter": 6,
+"maal": [
+{
+"km": "KM13275",
+"nn": "Samanlikne desimaltal og plassere dei på tallinja",
+"nb": "Sammenligne desimaltall og plassere dem på tallinja"
+},
+{
+"km": "KM13276",
+"nn": "Bruke strategiar for å rekne med desimaltal",
+"nb": "Bruke strategier for å regne med desimaltall"
+},
+{
+"km": "KM13277",
+"nn": "Lage og løyse oppgåver med desimaltal, brøk og prosent",
+"nb": "Lage og løse oppgaver med desimaltall, brøk og prosent"
+},
+{
+"km": "KM13278",
+"nn": "Utforske eigenskapar ved to- og tredimensjonale figurar",
+"nb": "Utforske egenskaper ved to- og tredimensjonale figurer"
+},
+{
+"km": "KM13283",
+"nn": "Utforske symmetri i mønster",
+"nb": "Utforske symmetri i mønstre"
+},
+{
+"km": "KM13284",
+"nn": "Spegle, rotere og flytte figurar",
+"nb": "Speile, rotere og flytte figurer"
+},
+{
+"km": "KM13279",
+"nn": "Måle radius, diameter og omkrins i sirklar",
+"nb": "Måle radius, diameter og omkrets i sirkler"
+},
+{
+"km": "KM13280",
+"nn": "Utforske areal og volum med eigna måleeiningar",
+"nb": "Utforske areal og volum med egnede måleenheter"
+},
+{
+"km": "KM13285",
+"nn": "Løyse arealoppgåver ved å dele opp figurar",
+"nb": "Løse arealoppgaver ved å dele opp figurer"
+},
+{
+"km": "KM13281",
+"nn": "Bruke strategiar for å rekne ut areal og omkrins",
+"nb": "Bruke strategier for å regne ut areal og omkrets"
+},
+{
+"km": "KM13282",
+"nn": "Programmere geometriske figurar og mønster",
+"nb": "Programmere geometriske figurer og mønstre"
+}
+]
+},
+{
+"kv": "KV1026",
+"plan": "MAT01-06",
+"fag": "matematikk",
+"etter": 7,
+"maal": [
+{
+"km": "KM13286",
+"nn": "Vise prosent og gjere om mellom brøk, desimaltal og prosent",
+"nb": "Vise prosent og gjøre om mellom brøk, desimaltall og prosent"
+},
+{
+"km": "KM13288",
+"nn": "Rekne med brøk, desimaltal og prosent, og forklare strategiane",
+"nb": "Regne med brøk, desimaltall og prosent, og forklare strategiene"
+},
+{
+"km": "KM13292",
+"nn": "Bruke negative tal",
+"nb": "Bruke negative tall"
+},
+{
+"km": "KM13287",
+"nn": "Bruke reglane for reknerekkjefølgje",
+"nb": "Bruke reglene for regnerekkefølge"
+},
+{
+"km": "KM13291",
+"nn": "Løyse likningar og sjekke løysinga",
+"nb": "Løse likninger og sjekke løsningen"
+},
+{
+"km": "KM13294",
+"nn": "Lage og løyse oppgåver med likningar",
+"nb": "Lage og løse oppgaver med likninger"
+},
+{
+"km": "KM13296",
+"nn": "Løyse ulikskapar",
+"nb": "Løse ulikheter"
+},
+{
+"km": "KM13289",
+"nn": "Finne sentralmål i datasett og velje eit som passar",
+"nb": "Finne sentralmål i datasett og velge et som passer"
+},
+{
+"km": "KM13290",
+"nn": "Samle, sortere, lese og vise data i tabellar og diagram",
+"nb": "Samle, sortere, lese og vise data i tabeller og diagrammer"
+},
+{
+"km": "KM13295",
+"nn": "Gjere overslag og vurdere løysingar i økonomiske situasjonar",
+"nb": "Gjøre overslag og vurdere løsninger i økonomiske situasjoner"
+},
+{
+"km": "KM13293",
+"nn": "Utforske data med programmering",
+"nb": "Utforske data med programmering"
+}
+]
+},
+{
+"kv": "KV1107",
+"plan": "NOR01-08",
+"fag": "norsk",
+"etter": 2,
+"maal": [
+{
+"km": "KM14139",
+"nn": "Lytte til og samtale om tekstar på bokmål og nynorsk",
+"nb": "Lytte til og samtale om tekster på bokmål og nynorsk"
+},
+{
+"km": "KM14151",
+"nn": "Låne og lese bøker frå biblioteket",
+"nb": "Låne og lese bøker fra biblioteket"
+},
+{
+"km": "KM14141",
+"nn": "Uttrykkje tekstopplevingar kreativt",
+"nb": "Uttrykke tekstopplevelser kreativt"
+},
+{
+"km": "KM14149",
+"nn": "Samtale om korleis ord verkar på andre",
+"nb": "Samtale om hvordan ord virker på andre"
+},
+{
+"km": "KM14145",
+"nn": "Leike med rim og lytte ut språklydar og stavingar",
+"nb": "Leke med rim og lytte ut språklyder og stavelser"
+},
+{
+"km": "KM14146",
+"nn": "Trekkje saman lydar til ord",
+"nb": "Trekke sammen lyder til ord"
+},
+{
+"km": "KM14140",
+"nn": "Lese med samanheng og forståing",
+"nb": "Lese med sammenheng og forståelse"
+},
+{
+"km": "KM14142",
+"nn": "Lytte, ta ordet etter tur og grunngi meiningar",
+"nb": "Lytte, ta ordet etter tur og begrunne meninger"
+},
+{
+"km": "KM14143",
+"nn": "Beskrive og fortelje munnleg og skriftleg",
+"nb": "Beskrive og fortelle muntlig og skriftlig"
+},
+{
+"km": "KM14147",
+"nn": "Skrive for hand og på tastatur",
+"nb": "Skrive for hånd og på tastatur"
+},
+{
+"km": "KM14144",
+"nn": "Bruke store og små bokstavar og teikn i setningar",
+"nb": "Bruke store og små bokstaver og tegn i setninger"
+},
+{
+"km": "KM14152",
+"nn": "Lage tekstar med skrift og bilete",
+"nb": "Lage tekster med skrift og bilder"
+},
+{
+"km": "KM14148",
+"nn": "Utforske korleis ord er bygde opp, og kva dei tyder",
+"nb": "Utforske hvordan ord er bygd opp, og hva de betyr"
+},
+{
+"km": "KM14150",
+"nn": "Utforske talespråk og skriftspråk",
+"nb": "Utforske talespråk og skriftspråk"
+}
+]
+},
+{
+"kv": "KV1108",
+"plan": "NOR01-08",
+"fag": "norsk",
+"etter": 4,
+"maal": [
+{
+"km": "KM14153",
+"nn": "Lese og lytte til ulike tekstar og samtale om kva dei tyder",
+"nb": "Lese og lytte til ulike tekster og samtale om hva de betyr"
+},
+{
+"km": "KM14166",
+"nn": "Velje bøker frå biblioteket",
+"nb": "Velge bøker fra biblioteket"
+},
+{
+"km": "KM14164",
+"nn": "Lese med flyt og forståing, og bruke lesestrategiar",
+"nb": "Lese med flyt og forståelse, og bruke lesestrategier"
+},
+{
+"km": "KM14158",
+"nn": "Utforske og formidle tekstar på ulike måtar",
+"nb": "Utforske og formidle tekster på ulike måter"
+},
+{
+"km": "KM14163",
+"nn": "Skilje mellom meiningar og fakta",
+"nb": "Skille mellom meninger og fakta"
+},
+{
+"km": "KM14154",
+"nn": "Halde munnlege presentasjonar",
+"nb": "Holde muntlige presentasjoner"
+},
+{
+"km": "KM14155",
+"nn": "Lage samansette tekstar",
+"nb": "Lage sammensatte tekster"
+},
+{
+"km": "KM14167",
+"nn": "Følgje opp innspel og stille spørsmål i samtalar",
+"nb": "Følge opp innspill og stille spørsmål i samtaler"
+},
+{
+"km": "KM14162",
+"nn": "Beskrive, fortelje og argumentere, og bruke språket kreativt",
+"nb": "Beskrive, fortelle og argumentere, og bruke språket kreativt"
+},
+{
+"km": "KM14156",
+"nn": "Skrive med god handskrift og på tastatur",
+"nb": "Skrive med god håndskrift og på tastatur"
+},
+{
+"km": "KM14157",
+"nn": "Bruke komma og andre skiljeteikn",
+"nb": "Bruke komma og andre skilletegn"
+},
+{
+"km": "KM14159",
+"nn": "Bruke fagspråk om setningar og bøying av ord",
+"nb": "Bruke fagspråk om setninger og bøying av ord"
+},
+{
+"km": "KM14160",
+"nn": "Tenkje over korleis vi bruker språk overfor andre",
+"nb": "Tenke over hvordan vi bruker språk overfor andre"
+},
+{
+"km": "KM14168",
+"nn": "Samanlikne ord på norsk og andre språk",
+"nb": "Sammenligne ord på norsk og andre språk"
+},
+{
+"km": "KM14165",
+"nn": "Utforske språkleg mangfald der ein bur",
+"nb": "Utforske språklig mangfold der en bor"
+},
+{
+"km": "KM14161",
+"nn": "Utforske likskapar og skilnader mellom hovudmål og sidemål",
+"nb": "Utforske likheter og forskjeller mellom hovedmål og sidemål"
+}
+]
+},
+{
+"kv": "KV1109",
+"plan": "NOR01-08",
+"fag": "norsk",
+"etter": 7,
+"maal": [
+{
+"km": "KM14176",
+"nn": "Lese tekstar på norsk, svensk og dansk, og samtale om form og innhald",
+"nb": "Lese tekster på norsk, svensk og dansk, og samtale om form og innhold"
+},
+{
+"km": "KM14184",
+"nn": "Lese samiske tekstar på norsk og uttale samiske namn",
+"nb": "Lese samiske tekster på norsk og uttale samiske navn"
+},
+{
+"km": "KM14173",
+"nn": "Finne kjelder, vurdere dei og vise til dei",
+"nb": "Finne kilder, vurdere dem og vise til dem"
+},
+{
+"km": "KM14185",
+"nn": "Bruke lesestrategiar som passar til formålet",
+"nb": "Bruke lesestrategier som passer til formålet"
+},
+{
+"km": "KM14180",
+"nn": "Skrive leseleg for hand og med flyt på tastatur",
+"nb": "Skrive leselig for hånd og med flyt på tastatur"
+},
+{
+"km": "KM14169",
+"nn": "Lytte, byggje vidare på innspel og grunngi eigne syn",
+"nb": "Lytte, bygge videre på innspill og begrunne egne syn"
+},
+{
+"km": "KM14182",
+"nn": "Tenkje over korleis ein framstiller seg sjølv og andre på nett",
+"nb": "Tenke over hvordan en framstiller seg selv og andre på nett"
+},
+{
+"km": "KM14170",
+"nn": "Presentere faglege emne munnleg",
+"nb": "Presentere faglige emner muntlig"
+},
+{
+"km": "KM14171",
+"nn": "Leike med språket og prøve ulike verkemiddel",
+"nb": "Leke med språket og prøve ulike virkemidler"
+},
+{
+"km": "KM14181",
+"nn": "Beskrive, fortelje, argumentere og reflektere i ulike sjangrar",
+"nb": "Beskrive, fortelle, argumentere og reflektere i ulike sjangre"
+},
+{
+"km": "KM14172",
+"nn": "Skrive med klar struktur, og meistre rettskriving, bøying og teiknsetjing",
+"nb": "Skrive med klar struktur, og mestre rettskriving, bøying og tegnsetting"
+},
+{
+"km": "KM14174",
+"nn": "Gi og bruke tilbakemeldingar på tekstar",
+"nb": "Gi og bruke tilbakemeldinger på tekster"
+},
+{
+"km": "KM14177",
+"nn": "Bruke fagspråk om ordklassar og setningsbygning",
+"nb": "Bruke fagspråk om ordklasser og setningsbygning"
+},
+{
+"km": "KM14183",
+"nn": "Utforske samspelet mellom skrift, bilete og andre uttrykk",
+"nb": "Utforske samspillet mellom skrift, bilder og andre uttrykk"
+},
+{
+"km": "KM14175",
+"nn": "Prøve å skrive på sidemål",
+"nb": "Prøve å skrive på sidemål"
+},
+{
+"km": "KM14178",
+"nn": "Samanlikne talespråk i Noreg og nabospråk",
+"nb": "Sammenligne talespråk i Norge og nabospråk"
+},
+{
+"km": "KM14179",
+"nn": "Utforske samanhengen mellom språk og identitet",
+"nb": "Utforske sammenhengen mellom språk og identitet"
+}
+]
+},
+{
+"kv": "KV1030",
+"plan": "ENG01-06",
+"fag": "engelsk",
+"etter": 2,
+"maal": [
+{
+"km": "KM13338",
+"nn": "Bruke digitale ressursar for å møte språket",
+"nb": "Bruke digitale ressurser for å møte språket"
+},
+{
+"km": "KM13329",
+"nn": "Kjenne att språklydar og stavingar",
+"nb": "Kjenne igjen språklyder og stavelser"
+},
+{
+"km": "KM13330",
+"nn": "Knyte lydar til bokstavar og trekkje dei saman til ord",
+"nb": "Knytte lyder til bokstaver og trekke dem sammen til ord"
+},
+{
+"km": "KM13331",
+"nn": "Utforske alfabetet og uttale gjennom leik og song",
+"nb": "Utforske alfabetet og uttale gjennom lek og sang"
+},
+{
+"km": "KM13334",
+"nn": "Oppdage vanlege ord og uttrykk i tekstar",
+"nb": "Oppdage vanlige ord og uttrykk i tekster"
+},
+{
+"km": "KM13332",
+"nn": "Spørje, svare, følgje enkle instruksjonar og bruke høflege uttrykk",
+"nb": "Spørre, svare, følge enkle instruksjoner og bruke høflige uttrykk"
+},
+{
+"km": "KM13333",
+"nn": "Delta i samtalar om behov, kjensler, kvardag og interesser",
+"nb": "Delta i samtaler om behov, følelser, hverdag og interesser"
+},
+{
+"km": "KM13335",
+"nn": "Finne ord som liknar på ord i andre språk",
+"nb": "Finne ord som ligner på ord i andre språk"
+},
+{
+"km": "KM13336",
+"nn": "Lytte til, lese og samtale om enkle tekstar",
+"nb": "Lytte til, lese og samtale om enkle tekster"
+},
+{
+"km": "KM13339",
+"nn": "Lese og prøve å skrive kjende ord og enkle setningar",
+"nb": "Lese og prøve å skrive kjente ord og enkle setninger"
+},
+{
+"km": "KM13337",
+"nn": "Lære ord og kultur gjennom barnelitteratur og barnekultur",
+"nb": "Lære ord og kultur gjennom barnelitteratur og barnekultur"
+}
+]
+},
+{
+"kv": "KV1031",
+"plan": "ENG01-06",
+"fag": "engelsk",
+"etter": 4,
+"maal": [
+{
+"km": "KM13343",
+"nn": "Utforske ordbøker",
+"nb": "Utforske ordbøker"
+},
+{
+"km": "KM13351",
+"nn": "Bruke digitale ressursar i språklæringa",
+"nb": "Bruke digitale ressurser i språklæringen"
+},
+{
+"km": "KM13340",
+"nn": "Bruke alfabetet og uttalemønster",
+"nb": "Bruke alfabetet og uttalemønstre"
+},
+{
+"km": "KM13354",
+"nn": "Lytte til og forstå ord og uttrykk",
+"nb": "Lytte til og forstå ord og uttrykk"
+},
+{
+"km": "KM13341",
+"nn": "Bruke småord, høflege uttrykk og enkle frasar",
+"nb": "Bruke småord, høflige uttrykk og enkle fraser"
+},
+{
+"km": "KM13342",
+"nn": "Samtale om behov, kjensler, kvardag og interesser",
+"nb": "Samtale om behov, følelser, hverdag og interesser"
+},
+{
+"km": "KM13346",
+"nn": "Finne ord som engelsk har felles med andre språk",
+"nb": "Finne ord som engelsk har felles med andre språk"
+},
+{
+"km": "KM13344",
+"nn": "Kjenne att ordklassar",
+"nb": "Kjenne igjen ordklasser"
+},
+{
+"km": "KM13345",
+"nn": "Følgje enkle reglar for rettskriving og setningsbygning",
+"nb": "Følge enkle regler for rettskriving og setningsbygning"
+},
+{
+"km": "KM13347",
+"nn": "Lese tekstar med kjende og ukjende ord",
+"nb": "Lese tekster med kjente og ukjente ord"
+},
+{
+"km": "KM13348",
+"nn": "Forstå ord ut frå samanhengen",
+"nb": "Forstå ord ut fra sammenhengen"
+},
+{
+"km": "KM13349",
+"nn": "Lese og samtale om ulike tekstar",
+"nb": "Lese og samtale om ulike tekster"
+},
+{
+"km": "KM13352",
+"nn": "Skrive enkle tekstar med tankar og meiningar",
+"nb": "Skrive enkle tekster med tanker og meninger"
+},
+{
+"km": "KM13353",
+"nn": "Samtale om levemåtar og tradisjonar i engelskspråklege land og Noreg",
+"nb": "Samtale om levemåter og tradisjoner i engelskspråklige land og Norge"
+},
+{
+"km": "KM13350",
+"nn": "Lære ord og kultur gjennom litteratur på engelsk",
+"nb": "Lære ord og kultur gjennom litteratur på engelsk"
+}
+]
+},
+{
+"kv": "KV1032",
+"plan": "ENG01-06",
+"fag": "engelsk",
+"etter": 7,
+"maal": [
+{
+"km": "KM13359",
+"nn": "Bruke enkle strategiar for å lære språk",
+"nb": "Bruke enkle strategier for å lære språk"
+},
+{
+"km": "KM13364",
+"nn": "Bruke ordbøker og digitale ressursar",
+"nb": "Bruke ordbøker og digitale ressurser"
+},
+{
+"km": "KM13355",
+"nn": "Utforske uttale, ord og uttrykk",
+"nb": "Utforske uttale, ord og uttrykk"
+},
+{
+"km": "KM13356",
+"nn": "Lytte til og forstå ord og uttrykk",
+"nb": "Lytte til og forstå ord og uttrykk"
+},
+{
+"km": "KM13357",
+"nn": "Uttrykkje seg tydeleg og høfleg, tilpassa situasjonen",
+"nb": "Uttrykke seg tydelig og høflig, tilpasset situasjonen"
+},
+{
+"km": "KM13358",
+"nn": "Starte, halde i gang og avslutte samtalar",
+"nb": "Starte, holde i gang og avslutte samtaler"
+},
+{
+"km": "KM13361",
+"nn": "Bruke likskapar mellom engelsk og andre språk",
+"nb": "Bruke likheter mellom engelsk og andre språk"
+},
+{
+"km": "KM13370",
+"nn": "Kjenne att setningsledd og bøye verb, substantiv og adjektiv",
+"nb": "Kjenne igjen setningsledd og bøye verb, substantiv og adjektiv"
+},
+{
+"km": "KM13360",
+"nn": "Følgje reglar for rettskriving, bøying og setningsbygning",
+"nb": "Følge regler for rettskriving, bøying og setningsbygning"
+},
+{
+"km": "KM13362",
+"nn": "Lese og gjengi innhald frå ulike tekstar",
+"nb": "Lese og gjengi innhold fra ulike tekster"
+},
+{
+"km": "KM13363",
+"nn": "Lese engelsk fag- og skjønnlitteratur, og skrive og samtale om han",
+"nb": "Lese engelsk fag- og skjønnlitteratur, og skrive og samtale om den"
+},
+{
+"km": "KM13365",
+"nn": "Vurdere kor pålitelege kjelder er",
+"nb": "Vurdere hvor pålitelige kilder er"
+},
+{
+"km": "KM13366",
+"nn": "Skrive samanhengande tekstar",
+"nb": "Skrive sammenhengende tekster"
+},
+{
+"km": "KM13367",
+"nn": "Forbetre eigne tekstar etter tilbakemelding",
+"nb": "Forbedre egne tekster etter tilbakemelding"
+},
+{
+"km": "KM13368",
+"nn": "Tenkje over kva engelsk betyr i eige liv",
+"nb": "Tenke over hva engelsk betyr i eget liv"
+},
+{
+"km": "KM13369",
+"nn": "Utforske levemåtar og tradisjonar i engelskspråklege samfunn",
+"nb": "Utforske levemåter og tradisjoner i engelskspråklige samfunn"
+}
+]
+},
+{
+"kv": "KV1152",
+"plan": "SAF01-05",
+"fag": "samfunnsfag",
+"etter": 2,
+"maal": [
+{
+"km": "KM14717",
+"nn": "Lage og vise fram samfunnsfaglege spørsmål",
+"nb": "Lage og vise fram samfunnsfaglige spørsmål"
+},
+{
+"km": "KM14718",
+"nn": "Samtale om kva kart og andre kjelder kan fortelje",
+"nb": "Samtale om hva kart og andre kilder kan fortelle"
+},
+{
+"km": "KM14719",
+"nn": "Utforske kultur og landskap i nærmiljøet",
+"nb": "Utforske kultur og landskap i nærmiljøet"
+},
+{
+"km": "KM14720",
+"nn": "Utforske korleis folk levde for éin til to generasjonar sidan",
+"nb": "Utforske hvordan folk levde for én til to generasjoner siden"
+},
+{
+"km": "KM14721",
+"nn": "Tenkje over kvifor folk meiner og vel ulikt",
+"nb": "Tenke over hvorfor folk mener og velger ulikt"
+},
+{
+"km": "KM14722",
+"nn": "Samtale om vennskap og tilhøyrsle",
+"nb": "Samtale om vennskap og tilhørighet"
+},
+{
+"km": "KM14728",
+"nn": "Gi døme på mangfald, familieformer og folkegrupper, også samane",
+"nb": "Gi eksempler på mangfold, familieformer og folkegrupper, også samene"
+},
+{
+"km": "KM14723",
+"nn": "Utforske korleis menneske påverkar klima og miljø",
+"nb": "Utforske hvordan mennesker påvirker klima og miljø"
+},
+{
+"km": "KM14724",
+"nn": "Gi døme på rettane til barn",
+"nb": "Gi eksempler på rettighetene til barn"
+},
+{
+"km": "KM14725",
+"nn": "Utforske korleis barn kan vere med og bestemme",
+"nb": "Utforske hvordan barn kan være med og bestemme"
+},
+{
+"km": "KM14726",
+"nn": "Samtale om å vere saman på nett",
+"nb": "Samtale om å være sammen på nett"
+},
+{
+"km": "KM14727",
+"nn": "Samtale om kjensler, kropp og grenser",
+"nb": "Samtale om følelser, kropp og grenser"
+},
+{
+"km": "KM14729",
+"nn": "Utforske korleis folk i verda påverkar kvarandre",
+"nb": "Utforske hvordan folk i verden påvirker hverandre"
+}
+]
+},
+{
+"kv": "KV1149",
+"plan": "SAF01-05",
+"fag": "samfunnsfag",
+"etter": 4,
+"maal": [
+{
+"km": "KM14673",
+"nn": "Utforske spørsmål, finne informasjon i kjelder og vurdere kor nyttig han er",
+"nb": "Utforske spørsmål, finne informasjon i kilder og vurdere hvor nyttig den er"
+},
+{
+"km": "KM14669",
+"nn": "Utforske kulturarv og livet før, og samanlikne med i dag",
+"nb": "Utforske kulturarv og livet før, og sammenligne med i dag"
+},
+{
+"km": "KM14672",
+"nn": "Beskrive landskap i Noreg ved hjelp av kart og andre kjelder",
+"nb": "Beskrive landskap i Norge ved hjelp av kart og andre kilder"
+},
+{
+"km": "KM14674",
+"nn": "Samtale om konfliktar og finne gode løysingar",
+"nb": "Samtale om konflikter og finne gode løsninger"
+},
+{
+"km": "KM14670",
+"nn": "Presentere menneskerettar og barnerettar",
+"nb": "Presentere menneskerettigheter og barnerettigheter"
+},
+{
+"km": "KM14671",
+"nn": "Gjere greie for samane som urfolk, og samisk kultur",
+"nb": "Gjøre greie for samene som urfolk, og samisk kultur"
+},
+{
+"km": "KM14679",
+"nn": "Gi døme på berekraftig utvikling",
+"nb": "Gi eksempler på bærekraftig utvikling"
+},
+{
+"km": "KM14680",
+"nn": "Tenkje over personleg økonomi og forbruk",
+"nb": "Tenke over personlig økonomi og forbruk"
+},
+{
+"km": "KM14668",
+"nn": "Samtale om identitet, mangfald og fellesskap",
+"nb": "Samtale om identitet, mangfold og fellesskap"
+},
+{
+"km": "KM14675",
+"nn": "Samtale om personvern, deling og nettvett",
+"nb": "Samtale om personvern, deling og nettvett"
+},
+{
+"km": "KM14676",
+"nn": "Samtale om grenser, vald og overgrep, og kvar ein får hjelp",
+"nb": "Samtale om grenser, vold og overgrep, og hvor en får hjelp"
+},
+{
+"km": "KM14677",
+"nn": "Tenkje over makt og demokrati, og foreslå korleis ein kan påverke",
+"nb": "Tenke over makt og demokrati, og foreslå hvordan en kan påvirke"
+},
+{
+"km": "KM14678",
+"nn": "Samtale om viktige offentlege institusjonar",
+"nb": "Samtale om viktige offentlige institusjoner"
+}
+]
+},
+{
+"kv": "KV1150",
+"plan": "SAF01-05",
+"fag": "samfunnsfag",
+"etter": 7,
+"maal": [
+{
+"km": "KM14681",
+"nn": "Gjennomføre ei samfunnsfagleg undersøking",
+"nb": "Gjennomføre en samfunnsfaglig undersøkelse"
+},
+{
+"km": "KM14687",
+"nn": "Skilje mellom fakta, meiningar og reklame i media",
+"nb": "Skille mellom fakta, meninger og reklame i media"
+},
+{
+"km": "KM14686",
+"nn": "Samanlikne kjelder og sjå korleis dei kan påverke",
+"nb": "Sammenligne kilder og se hvordan de kan påvirke"
+},
+{
+"km": "KM14685",
+"nn": "Utforske korleis arbeid og teknologi har endra liv og busetjing",
+"nb": "Utforske hvordan arbeid og teknologi har endret liv og bosetting"
+},
+{
+"km": "KM14688",
+"nn": "Beskrive geografiske hovudtrekk i verda",
+"nb": "Beskrive geografiske hovedtrekk i verden"
+},
+{
+"km": "KM14682",
+"nn": "Samtale om kvifor konfliktar oppstår og korleis dei kan løysast",
+"nb": "Samtale om hvorfor konflikter oppstår og hvordan de kan løses"
+},
+{
+"km": "KM14683",
+"nn": "Utforske mangfald i Noreg og behovet for å høyre til",
+"nb": "Utforske mangfold i Norge og behovet for å høre til"
+},
+{
+"km": "KM14684",
+"nn": "Samtale om likeverd og tiltak mot fordommar og rasisme",
+"nb": "Samtale om likeverd og tiltak mot fordommer og rasisme"
+},
+{
+"km": "KM14689",
+"nn": "Samtale om menneskeverd og samanlikne menneskerettar i ulike land",
+"nb": "Samtale om menneskeverd og sammenligne menneskerettigheter i ulike land"
+},
+{
+"km": "KM14690",
+"nn": "Utforske historia og rettane til samar og nasjonale minoritetar",
+"nb": "Utforske historien og rettighetene til samer og nasjonale minoriteter"
+},
+{
+"km": "KM14691",
+"nn": "Tenkje over korleis reklame påverkar forbruk og sjølvbilete",
+"nb": "Tenke over hvordan reklame påvirker forbruk og selvbilde"
+},
+{
+"km": "KM14692",
+"nn": "Utforske ei global utfordring for berekraft",
+"nb": "Utforske en global utfordring for bærekraft"
+},
+{
+"km": "KM14693",
+"nn": "Tenkje over samspel på nett, reglar og grenser",
+"nb": "Tenke over samspill på nett, regler og grenser"
+},
+{
+"km": "KM14694",
+"nn": "Samtale om identitet, kropp, kjønn og grenser",
+"nb": "Samtale om identitet, kropp, kjønn og grenser"
+},
+{
+"km": "KM14695",
+"nn": "Gjere greie for hendingar som førte til demokratiet, og ulike styreformer",
+"nb": "Gjøre greie for hendelser som førte til demokratiet, og ulike styreformer"
+},
+{
+"km": "KM14696",
+"nn": "Gi døme på lover, reglar og normer, og kva som skjer når dei blir brotne",
+"nb": "Gi eksempler på lover, regler og normer, og hva som skjer når de blir brutt"
+},
+{
+"km": "KM14697",
+"nn": "Tenkje over korleis møte mellom menneske har endra samfunn",
+"nb": "Tenke over hvordan møter mellom mennesker har endret samfunn"
+}
+]
+},
+{
+"kv": "KV1075",
+"plan": "NAT01-05",
+"fag": "naturfag",
+"etter": 2,
+"maal": [
+{
+"km": "KM13806",
+"nn": "Undre seg, utforske og lage spørsmål",
+"nb": "Undre seg, utforske og lage spørsmål"
+},
+{
+"km": "KM13807",
+"nn": "Presentere funn og fortelje korleis ein fann dei",
+"nb": "Presentere funn og fortelle hvordan en fant dem"
+},
+{
+"km": "KM13808",
+"nn": "Vise fram eigne idear til oppfinningar",
+"nb": "Vise fram egne ideer til oppfinnelser"
+},
+{
+"km": "KM13809",
+"nn": "Utforske og sortere gjenstandar og stoff etter eigenskapar",
+"nb": "Utforske og sortere gjenstander og stoffer etter egenskaper"
+},
+{
+"km": "KM13815",
+"nn": "Samtale om miljøvennlege val",
+"nb": "Samtale om miljøvennlige valg"
+},
+{
+"km": "KM13810",
+"nn": "Utforske naturen i nærmiljøet og korleis artar er tilpassa",
+"nb": "Utforske naturen i nærmiljøet og hvordan arter er tilpasset"
+},
+{
+"km": "KM13811",
+"nn": "Oppleve årstidene og beskrive korleis naturen endrar seg",
+"nb": "Oppleve årstidene og beskrive hvordan naturen endrer seg"
+},
+{
+"km": "KM13812",
+"nn": "Undersøkje vêr og det vi ser på himmelen",
+"nb": "Undersøke vær og det vi ser på himmelen"
+},
+{
+"km": "KM13813",
+"nn": "Utforske sansane",
+"nb": "Utforske sansene"
+},
+{
+"km": "KM13814",
+"nn": "Gi døme på vanlege sjukdommar og korleis vi vernar kroppen",
+"nb": "Gi eksempler på vanlige sykdommer og hvordan vi beskytter kroppen"
+}
+]
+},
+{
+"kv": "KV1076",
+"plan": "NAT01-05",
+"fag": "naturfag",
+"etter": 4,
+"maal": [
+{
+"km": "KM13816",
+"nn": "Stille spørsmål, lage hypotesar og utforske dei",
+"nb": "Stille spørsmål, lage hypoteser og utforske dem"
+},
+{
+"km": "KM13817",
+"nn": "Bruke tabellar og figurar, og presentere funn",
+"nb": "Bruke tabeller og figurer, og presentere funn"
+},
+{
+"km": "KM13818",
+"nn": "Samanlikne modellar med observasjonar",
+"nb": "Sammenligne modeller med observasjoner"
+},
+{
+"km": "KM13820",
+"nn": "Utforske teknologiske system og korleis delane verkar saman",
+"nb": "Utforske teknologiske systemer og hvordan delene virker sammen"
+},
+{
+"km": "KM13821",
+"nn": "Designe og lage eit produkt",
+"nb": "Designe og lage et produkt"
+},
+{
+"km": "KM13822",
+"nn": "Utforske kva som skjer når stoff blir blanda",
+"nb": "Utforske hva som skjer når stoffer blir blandet"
+},
+{
+"km": "KM13823",
+"nn": "Utforske fart og temperatur, og knyte dei til energi",
+"nb": "Utforske fart og temperatur, og knytte dem til energi"
+},
+{
+"km": "KM13824",
+"nn": "Samtale om energi og utforske energikjeder",
+"nb": "Samtale om energi og utforske energikjeder"
+},
+{
+"km": "KM13819",
+"nn": "Utforske eit naturområde og berekraftig bruk av det",
+"nb": "Utforske et naturområde og bærekraftig bruk av det"
+},
+{
+"km": "KM13825",
+"nn": "Samanlikne tilpassingar hos dyr og plantar, og drøfte kvifor artar døyr ut",
+"nb": "Sammenligne tilpasninger hos dyr og planter, og drøfte hvorfor arter dør ut"
+},
+{
+"km": "KM13827",
+"nn": "Hauste og bruke naturressursar på ein berekraftig måte",
+"nb": "Høste og bruke naturressurser på en bærekraftig måte"
+},
+{
+"km": "KM13826",
+"nn": "Gi døme på god dyrevelferd",
+"nb": "Gi eksempler på god dyrevelferd"
+},
+{
+"km": "KM13828",
+"nn": "Beskrive krinsløpet til vatnet",
+"nb": "Beskrive kretsløpet til vannet"
+},
+{
+"km": "KM13832",
+"nn": "Samtale om fysisk og psykisk helse",
+"nb": "Samtale om fysisk og psykisk helse"
+},
+{
+"km": "KM13829",
+"nn": "Samtale om kjønn og korleis menneske får barn",
+"nb": "Samtale om kjønn og hvordan mennesker får barn"
+},
+{
+"km": "KM13831",
+"nn": "Beskrive korleis musklar og skjelett verkar",
+"nb": "Beskrive hvordan muskler og skjelett virker"
+},
+{
+"km": "KM13830",
+"nn": "Beskrive det ytre forsvaret til kroppen",
+"nb": "Beskrive det ytre forsvaret til kroppen"
+}
+]
+},
+{
+"kv": "KV1077",
+"plan": "NAT01-05",
+"fag": "naturfag",
+"etter": 7,
+"maal": [
+{
+"km": "KM13833",
+"nn": "Stille spørsmål, lage hypotesar, finne variablar og samle data",
+"nb": "Stille spørsmål, lage hypoteser, finne variabler og samle data"
+},
+{
+"km": "KM13834",
+"nn": "Skilje mellom observasjonar og slutningar, og vurdere feilkjelder",
+"nb": "Skille mellom observasjoner og slutninger, og vurdere feilkilder"
+},
+{
+"km": "KM13835",
+"nn": "Bruke og vurdere modellar",
+"nb": "Bruke og vurdere modeller"
+},
+{
+"km": "KM13836",
+"nn": "Lese og forstå faremerking",
+"nb": "Lese og forstå faremerking"
+},
+{
+"km": "KM13837",
+"nn": "Gi døme på korleis kunnskap i naturvitskap blir til",
+"nb": "Gi eksempler på hvordan kunnskap i naturvitenskap blir til"
+},
+{
+"km": "KM13851",
+"nn": "Gi døme på korleis tradisjonell kunnskap har bidrege",
+"nb": "Gi eksempler på hvordan tradisjonell kunnskap har bidratt"
+},
+{
+"km": "KM13838",
+"nn": "Utforske, lage og programmere teknologiske system",
+"nb": "Utforske, lage og programmere teknologiske systemer"
+},
+{
+"km": "KM13839",
+"nn": "Designe og lage eit produkt ut frå det brukarar treng",
+"nb": "Designe og lage et produkt ut fra det brukere trenger"
+},
+{
+"km": "KM13840",
+"nn": "Tenkje over kva teknologi kan løyse, og kva dilemma han gir",
+"nb": "Tenke over hva teknologi kan løse, og hvilke dilemmaer den gir"
+},
+{
+"km": "KM13841",
+"nn": "Utforske faseovergangar og kjemiske reaksjonar",
+"nb": "Utforske faseoverganger og kjemiske reaksjoner"
+},
+{
+"km": "KM13852",
+"nn": "Bruke partikkelmodellen til å forklare fast stoff, væske og gass",
+"nb": "Bruke partikkelmodellen til å forklare fast stoff, væske og gass"
+},
+{
+"km": "KM13842",
+"nn": "Utforske elektriske og magnetiske krefter",
+"nb": "Utforske elektriske og magnetiske krefter"
+},
+{
+"km": "KM13843",
+"nn": "Dele organismar inn i hovudgrupper",
+"nb": "Dele organismer inn i hovedgrupper"
+},
+{
+"km": "KM13853",
+"nn": "Gjere greie for biologisk mangfald og ta vare på det",
+"nb": "Gjøre greie for biologisk mangfold og ta vare på det"
+},
+{
+"km": "KM13844",
+"nn": "Foreslå tiltak for naturmangfaldet i nord",
+"nb": "Foreslå tiltak for naturmangfoldet i nord"
+},
+{
+"km": "KM13845",
+"nn": "Utforske næringsnett og samspel i naturen",
+"nb": "Utforske næringsnett og samspill i naturen"
+},
+{
+"km": "KM13846",
+"nn": "Beskrive korleis døgn, månefasar og årstider oppstår",
+"nb": "Beskrive hvordan døgn, månefaser og årstider oppstår"
+},
+{
+"km": "KM13847",
+"nn": "Gjere greie for kvifor det er liv på jorda, og samanlikne med andre himmellekamar",
+"nb": "Gjøre greie for hvorfor det er liv på jorda, og sammenligne med andre himmellegemer"
+},
+{
+"km": "KM13848",
+"nn": "Gjere greie for korleis landskap blir forma, og platetektonikk",
+"nb": "Gjøre greie for hvordan landskap blir formet, og platetektonikk"
+},
+{
+"km": "KM13849",
+"nn": "Gjere greie for puberteten",
+"nb": "Gjøre greie for puberteten"
+},
+{
+"km": "KM13850",
+"nn": "Gjere greie for organsystem i kroppen",
+"nb": "Gjøre greie for organsystemer i kroppen"
+}
+]
+},
+{
+"kv": "KV1046",
+"plan": "KRO01-06",
+"fag": "kroppsoving",
+"etter": 2,
+"maal": [
+{
+"km": "KM13556",
+"nn": "Utforske eigne rørsler i leik, åleine og saman med andre",
+"nb": "Utforske egne bevegelser i lek, alene og sammen med andre"
+},
+{
+"km": "KM13557",
+"nn": "Utforske grunnleggjande rørsler som å krype, gå, springe, hoppe og rulle",
+"nb": "Utforske grunnleggende bevegelser som å krype, gå, løpe, hoppe og rulle"
+},
+{
+"km": "KM13558",
+"nn": "Øve på å kaste, ta imot og leike med ball",
+"nb": "Øve på å kaste, ta imot og leke med ball"
+},
+{
+"km": "KM13559",
+"nn": "Leike og delta saman med andre",
+"nb": "Leke og delta sammen med andre"
+},
+{
+"km": "KM13560",
+"nn": "Leike og gjere øvingar i vatn",
+"nb": "Leke og gjøre øvelser i vann"
+},
+{
+"km": "KM13561",
+"nn": "Forstå og øve på enkle reglar for samspel",
+"nb": "Forstå og øve på enkle regler for samspill"
+},
+{
+"km": "KM13562",
+"nn": "Utforske naturen i nærmiljøet til ulike årstider",
+"nb": "Utforske naturen i nærmiljøet til ulike årstider"
+},
+{
+"km": "KM13563",
+"nn": "Øve på turreglar og kle seg etter vêret",
+"nb": "Øve på turregler og kle seg etter været"
+},
+{
+"km": "KM13564",
+"nn": "Øve på trygg ferdsel i trafikken",
+"nb": "Øve på trygg ferdsel i trafikken"
+},
+{
+"km": "KM13565",
+"nn": "Øve på trygg ferdsel ved vatn, og kunne varsle hjelp",
+"nb": "Øve på trygg ferdsel ved vann, og kunne varsle hjelp"
+}
+]
+},
+{
+"kv": "KV1047",
+"plan": "KRO01-06",
+"fag": "kroppsoving",
+"etter": 4,
+"maal": [
+{
+"km": "KM13566",
+"nn": "Utforske leik, idrett, dans og andre rørsleaktivitetar",
+"nb": "Utforske lek, idrett, dans og andre bevegelsesaktiviteter"
+},
+{
+"km": "KM13567",
+"nn": "Bruke kroppen til å utvikle grunnleggjande rørsler",
+"nb": "Bruke kroppen til å utvikle grunnleggende bevegelser"
+},
+{
+"km": "KM13568",
+"nn": "Føre, kaste, sprette, sparke og ta imot ball",
+"nb": "Føre, kaste, sprette, sparke og ta imot ball"
+},
+{
+"km": "KM13569",
+"nn": "Vere symjedyktig",
+"nb": "Være svømmedyktig"
+},
+{
+"km": "KM13570",
+"nn": "Forstå og bruke reglar for samspel",
+"nb": "Forstå og bruke regler for samspill"
+},
+{
+"km": "KM13571",
+"nn": "Forstå at kroppar er ulike, og inkludere andre",
+"nb": "Forstå at kropper er ulike, og inkludere andre"
+},
+{
+"km": "KM13572",
+"nn": "Utforske aktivitetar ute til ulike årstider",
+"nb": "Utforske aktiviteter ute til ulike årstider"
+},
+{
+"km": "KM13573",
+"nn": "Lage og bruke kart i kjent terreng",
+"nb": "Lage og bruke kart i kjent terreng"
+},
+{
+"km": "KM13574",
+"nn": "Øve på trygg og sporlaus ferdsel i naturen",
+"nb": "Øve på trygg og sporløs ferdsel i naturen"
+},
+{
+"km": "KM13575",
+"nn": "Forstå og følgje trafikkreglar",
+"nb": "Forstå og følge trafikkregler"
+}
+]
+},
+{
+"kv": "KV1048",
+"plan": "KRO01-06",
+"fag": "kroppsoving",
+"etter": 7,
+"maal": [
+{
+"km": "KM13576",
+"nn": "Utforske og leike ulike aktivitetar saman med andre",
+"nb": "Utforske og leke ulike aktiviteter sammen med andre"
+},
+{
+"km": "KM13577",
+"nn": "Øve på samansette rørsler, åleine og saman med andre",
+"nb": "Øve på sammensatte bevegelser, alene og sammen med andre"
+},
+{
+"km": "KM13578",
+"nn": "Gjennomføre aktivitetar ut frå eigne interesser og føresetnader",
+"nb": "Gjennomføre aktiviteter ut fra egne interesser og forutsetninger"
+},
+{
+"km": "KM13579",
+"nn": "Orientere seg med kart, digitale verktøy og teikn i naturen",
+"nb": "Orientere seg med kart, digitale verktøy og tegn i naturen"
+},
+{
+"km": "KM13580",
+"nn": "Følgje reglar i spel og respektere resultatet",
+"nb": "Følge regler i spill og respektere resultatet"
+},
+{
+"km": "KM13581",
+"nn": "Forstå at vi er ulike, og delta slik at alle kan vere med",
+"nb": "Forstå at vi er ulike, og delta slik at alle kan være med"
+},
+{
+"km": "KM13582",
+"nn": "Symje på magen, på ryggen og under vatn",
+"nb": "Svømme på magen, på ryggen og under vann"
+},
+{
+"km": "KM13583",
+"nn": "Vurdere tryggleik ute, og berge seg sjølv i vatn",
+"nb": "Vurdere sikkerhet ute, og redde seg selv i vann"
+},
+{
+"km": "KM13584",
+"nn": "Bruke nærmiljøet og utforske lokal friluftskultur",
+"nb": "Bruke nærmiljøet og utforske lokal friluftskultur"
+},
+{
+"km": "KM13585",
+"nn": "Gjere greie for allemannsretten",
+"nb": "Gjøre greie for allemannsretten"
+},
+{
+"km": "KM13586",
+"nn": "Gjennomføre ei overnattingstur og tenkje over naturopplevingar",
+"nb": "Gjennomføre en overnattingstur og tenke over naturopplevelser"
+}
+]
+}
+],
+"spel": {
+"tel": {
+"2": [
+"KM13229",
+"KM13241"
+]
+},
+"sum": {
+"2": [
+"KM13234"
+],
+"3": [
+"KM13243"
+],
+"4": [
+"KM13258"
+]
+},
+"max": {
+"2": [
+"KM13228",
+"KM13233"
+]
+},
+"gonge": {
+"3": [
+"KM13245"
+],
+"4": [
+"KM13258"
+]
+},
+"first": {
+"2": [
+"KM14145"
+]
+},
+"build": {
+"2": [
+"KM14146"
+]
+},
+"read": {
+"2": [
+"KM14146",
+"KM14140"
+]
+}
+}
+}
