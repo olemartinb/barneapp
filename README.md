@@ -5,6 +5,7 @@ Vanleg nettapp utan byggjesteg, reklame eller sporing. Alt blir lagra på eining
 
 - **Fleire barn:** opptil seks barn på same eining, kvart med sitt trinn og slott.
 - **Repetisjon:** oppgåver barnet bommar på, kjem att neste dag og igjen etter to veker.
+- **Hjelp steg for steg:** «Hjelp» viser eitt steg om gongen. Så blir oppgåva gjort lettare, og til slutt kan barnet få sjå svaret. Stega er gratis. Ei oppgåve der svaret er vist, kjem att neste dag.
 - **Dagens tre:** tre korte rundar i ulike fag, så er barnet ferdig for i dag.
 - **Kroppsøving:** rørsler barnet gjer sjølv, med nedteljing, og oppgåver om tryggleik, reglar og friluftsliv.
 - **Verda:** flagg, land og hovudstader for 196 land, delt i seks verdsdelar. Dei mest kjende landa kjem først.
@@ -16,6 +17,7 @@ Vanleg nettapp utan byggjesteg, reklame eller sporing. Alt blir lagra på eining
 
 - `public/tekst.js`: all tekst i appen, på begge målformer
 - `public/innhald/trinn-1.json` til `trinn-7.json`: oppgåvene for kvart trinn
+- `public/hjelp.js`: hjelp til spela appen lagar sjølv. Test: `node test/hjelp.mjs`
 - `public/innhald/land.json` og `public/flagg/`: land og flagg
 - `src/worker.js`: lagringa på nett, `/api/`
 - `public/stil.css`: utsjånad, med fargane øvst

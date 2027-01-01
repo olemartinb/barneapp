@@ -82,6 +82,7 @@ div.go:active{transform:none}
 .acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;padding-bottom:28px}
 .act{--k:#fff;color:var(--ink);border-radius:28px;min-height:108px;padding:14px 18px;display:flex;align-items:center;gap:16px;text-align:left}
 .act .ic{flex:none;width:72px;height:72px;border-radius:22px;background:#EFEFF6;display:grid;place-items:center;font-size:23px;font-weight:700;color:var(--blue)}.act .ic svg{width:54px;height:54px}
+.act .em{font-size:40px;line-height:1}.hero p small{display:block;font-size:16px;font-weight:400}
 .act b{display:block;font-size:21px;line-height:1.2;margin-bottom:9px}.act .bl i{background:var(--grey)}.act .bl .on{background:var(--green)}
 .act{animation:up .5s var(--spring) backwards;animation-delay:calc(var(--i)*50ms)}@keyframes up{from{opacity:0;translate:0 40px}}
 
@@ -108,6 +109,11 @@ div.go:active{transform:none}
 .slots{display:flex;gap:7px}.slots span{width:clamp(44px,13vw,76px);aspect-ratio:1;border-radius:18px;display:grid;place-items:center;font-size:clamp(28px,8vw,46px);line-height:1;font-weight:700;background:color-mix(in srgb,var(--fg) 14%,transparent)}
 .slots .f{background:var(--ink);color:#fff}.slots .now{box-shadow:inset 0 0 0 4px var(--fg)}
 .panel{position:relative;background:var(--panel);color:var(--panelfg);border-radius:var(--R) var(--R) 0 0;padding:24px 16px 24px;display:flex;flex-direction:column;align-items:center;gap:16px}
+/* Hjelp */
+.hjelp{display:grid;justify-items:center;gap:12px;width:100%;max-width:560px}.hjelp>ol{margin:0;padding:14px 18px 14px 40px;width:100%;background:#fff;color:var(--ink);border-radius:24px;text-align:left;font-size:19px;line-height:1.4}
+.hjelp li+li{margin-top:8px}.hjelp ol>li:last-child{font-weight:700}.hjelp ul{list-style:none;margin:6px 0 0;padding:0}.hjelp ul li+li{margin-top:3px}
+.hb{min-height:48px;padding:6px 20px;border-radius:24px;font-size:18px;font-weight:700;background:color-mix(in srgb,var(--fg) 14%,transparent)}.hb:active{transform:scale(.96)}
+.opt.vis{outline:6px solid var(--ok);outline-offset:3px}.flaggv .vis{outline-color:var(--panelfg)}
 /* Figuren sit bak kanten på panelet og følgjer med */
 .peek{position:absolute;z-index:-1;left:50%;bottom:calc(100% - 26px);width:104px;margin-left:-52px;transition:translate .5s var(--spring)}.liten.fagbg{isolation:isolate}.liten .panel{isolation:auto}.peek .shape{width:100%;height:auto;view-transition-name:fagform}
 .peek.yay{animation:yay .9s var(--spring)}@keyframes yay{30%{translate:0 -46px;rotate:-10deg}55%{translate:0 0;rotate:6deg}}
