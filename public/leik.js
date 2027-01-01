@@ -101,7 +101,7 @@ const SAMTAL=tr=>{const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),gong=tr>3,
   maal=gong?a*b:a+b,sider=[a,b].map(x=>{const s=new Set([x]),m=gong?12:tr==1?9:tr==2?15:70;while(s.size<6)s.add(r(gong?2:1,m));return[...s].sort((p,q)=>p-q)});
  return{gong,maal,sider}};
 
-const LEIK=({S,T,tx,app,dlg,live,$,go,esc,I,shape,pic,rain,tone,save,sikker,meny,size,young,mix,day,mine})=>{
+const LEIK=({S,T,tx,app,dlg,live,$,go,esc,I,shape,pic,rain,tone,save,sikker,meny,faner,fanerPaa,FANE,size,young,mix,day,mine})=>{
  const topp='<header class="top"><button class="ib" id="bk" aria-label="'+'%">'+I.back+'</button>',hovud=(x='')=>topp.replace('%',T().back)+x+'</header>';
  const sei=s=>{const m=$('.msg');if(m)m.textContent=s;live.textContent=s};
  const vent=()=>S().tent??=BV.start(S()),att=()=>Math.max(0,vent()-BV.brukt(S().verd));
@@ -125,12 +125,12 @@ const LEIK=({S,T,tx,app,dlg,live,$,go,esc,I,shape,pic,rain,tone,save,sikker,meny
  const visual=v=>`<div class="sum${v.txt.length>9?' lang':''}">${v.txt.replace('__','<span class="hol"></span>')}</div>${v.rute?rute(v.rute):''}`;
  const svar=(k,ok)=>{const[,t,x,op,y]=k.split('|');if(t=='g')GT.svar(S().gt,GT.av(+x,op,+y),ok)};
  function trening(){
-  const knapp=(id,x,c='')=>`<button class="opt ${c}" data-h="${id}">${x}</button>`,g=S().gt,n=GT.kan(g);
-  app.innerHTML=`<div class="page fagbg ${size()} matematikk tren">${hovud(`<div class="fh">${shape('matematikk',young())}<h1>${T().trening}</h1></div>`)}<main class="in"><p class="ing">${T().treningT}</p>
-  ${S().tr>2?`<h2>${T().tabellar}</h2><div class="tab">${[1,2,3,4,5,6,7,8,9,10].map(x=>`<button class="opt" data-h="g-${x}" aria-label="${T().tabell(x)}">${x}</button>`).join('')}${knapp('g-bl',T().blanda,'brei')}</div>`:''}
-  <h2>${T().hovud}</h2><div class="hr">${HR.typar.map(t=>knapp(t,namn(t))).join('')}</div>
-  ${S().tr>2?`<h2>${T().kart}</h2><p>${T().kartT}</p><div class="gkart" role="img" aria-label="${T().kartN(n)}">${Array.from({length:100},(_,i)=>{const a=Math.floor(i/10)+1,b=i%10+1,s=g[GT.nokkel(a,b)]||0;return`<i class="s${s}">${a*b}</i>`}).join('')}</div><p>${T().kartN(n)}</p>`:''}</main></div>`;
-  meny('trening');$('#bk').onclick=()=>go('');app.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>go(b.dataset.h))}
+  const knapp=(id,x,c='')=>`<button class="opt ${c}" data-h="${id}">${x}</button>`,g=S().gt,n=GT.kan(g),stor=S().tr>2,kart=stor&&FANE.trening;
+  app.innerHTML=`<div class="page fagbg ${size()} matematikk tren">${hovud(`<div class="fh">${shape('matematikk',young())}<h1>${T().trening}</h1></div>`)}<main class="in">${stor?faner('trening',[T().ovingar,T().kart]):''}${kart?'':`<p class="ing">${T().treningT}</p>
+  ${stor?`<h2>${T().tabellar}</h2><div class="tab">${[1,2,3,4,5,6,7,8,9,10].map(x=>`<button class="opt" data-h="g-${x}" aria-label="${T().tabell(x)}">${x}</button>`).join('')}${knapp('g-bl',T().blanda,'brei')}</div>`:''}
+  <h2>${T().hovud}</h2><div class="hr">${HR.typar.map(t=>knapp(t,namn(t))).join('')}</div>`}
+  ${kart?`<p>${T().kartT}</p><div class="gkart" role="img" aria-label="${T().kartN(n)}">${Array.from({length:100},(_,i)=>{const a=Math.floor(i/10)+1,b=i%10+1,s=g[GT.nokkel(a,b)]||0;return`<i class="s${s}">${a*b}</i>`}).join('')}</div><p>${T().kartN(n)}</p>`:''}</main></div>`;
+  meny('trening');fanerPaa('trening',trening);$('#bk').onclick=()=>go('');app.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>go(b.dataset.h))}
 
  /* ---------- Byggjeverda ---------- */
  const val={plass:0,f:'k',c:'0',visk:false};
