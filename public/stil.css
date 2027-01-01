@@ -2,7 +2,7 @@
 /* Klossar: kvart fag er ei form og ein farge. Fargane ligg her, og formene i FAG i app.js. */
 @font-face{font-family:Andika;font-weight:400;font-display:swap;src:url(skrift/andika-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:Andika;font-weight:700;font-display:swap;src:url(skrift/andika-latin-700-normal.woff2) format("woff2")}
-:root{color-scheme:light;--blue:#2F4BF2;--yellow:#FFC61A;--red:#DE3A1C;--green:#007A5A;--pink:#FFA9D0;--ink:#16161F;--grey:#D5D6E0;
+:root{color-scheme:light;--blue:#2F4BF2;--yellow:#FFC61A;--red:#D63616;--green:#007A5A;--pink:#FFA9D0;--ink:#16161F;--grey:#D5D6E0;
  --bg:#fff;--fg:var(--ink);--opt:var(--blue);--optfg:#fff;--ok:var(--green);--okfg:#fff;--no:var(--grey);--nofg:#5b5c6b;--panel:#fff;--panelfg:var(--ink);--empty:#fff;--soft:#EFEFF6;
  --r:24px;--R:36px;
  --spring:linear(0,.009,.035 2.1%,.141,.281 6.7%,.723 12.9%,.938 16.7%,1.017,1.077,1.121,1.149 24.3%,1.159,1.163,1.161,1.154 29.9%,1.129 32.8%,1.051 39.6%,1.017 43.1%,.991,.977 51%,.974 53.8%,.975 57.1%,.997 69.8%,1.003 76.9%,1.004 83.8%,1)}
@@ -273,3 +273,4 @@ dialog h3{font-size:20px;margin-top:22px}dialog label{display:block;margin-top:1
 @media(max-width:600px){:is([data-tekst="1"],[data-tekst="2"]) .bento{grid-template-columns:repeat(2,minmax(0,1fr))}:is([data-tekst="1"],[data-tekst="2"]) .borg{height:auto;grid-template-rows:auto 150px auto}[data-tekst="2"] .meny span{font-size:13px}}
 .laerar details{margin-top:4px}.laerar summary{cursor:pointer;font-size:16px;padding:6px 0}.laerar details ul{margin:0 0 6px;padding-left:22px;list-style:disc}.laerar details li{display:list-item;border:0;padding:3px 0;font-size:16px}
 .laerar ul.maal>li{flex-direction:column;align-items:flex-start;gap:8px}.laerar .maal b{font-weight:400}.laerar .maal .btns{justify-content:flex-start;margin:0}.laerar .maal .btn{padding:6px 14px;font-size:16px}.laerar a{color:inherit}
+@media(max-width:345px){:is([data-tekst="1"],[data-tekst="2"]) .opts:not(.let,.text,.flaggv)>.opt{font-size:22px;padding:8px 4px;min-width:0}}
