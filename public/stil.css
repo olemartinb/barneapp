@@ -2,7 +2,7 @@
 /* Klossar: kvart fag er ei form og ein farge. Fargane ligg her, og formene i FAG i app.js. */
 @font-face{font-family:Andika;font-weight:400;font-display:swap;src:url(skrift/andika-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:Andika;font-weight:700;font-display:swap;src:url(skrift/andika-latin-700-normal.woff2) format("woff2")}
-:root{color-scheme:light;--blue:#2F4BF2;--yellow:#FFC61A;--red:#DE3A1C;--green:#007A5A;--pink:#FFA9D0;--ink:#16161F;--grey:#D5D6E0;
+:root{color-scheme:light;--blue:#2F4BF2;--yellow:#FFC61A;--red:#D63616;--green:#007A5A;--pink:#FFA9D0;--ink:#16161F;--grey:#D5D6E0;
  --bg:#fff;--fg:var(--ink);--opt:var(--blue);--optfg:#fff;--ok:var(--green);--okfg:#fff;--no:var(--grey);--nofg:#5b5c6b;--panel:#fff;--panelfg:var(--ink);--empty:#fff;--soft:#EFEFF6;
  --r:24px;--R:36px;
  --spring:linear(0,.009,.035 2.1%,.141,.281 6.7%,.723 12.9%,.938 16.7%,1.017,1.077,1.121,1.149 24.3%,1.159,1.163,1.161,1.154 29.9%,1.129 32.8%,1.051 39.6%,1.017 43.1%,.991,.977 51%,.974 53.8%,.975 57.1%,.997 69.8%,1.003 76.9%,1.004 83.8%,1)}
@@ -25,6 +25,8 @@
 
 *{box-sizing:border-box;min-width:0}
 html,body,#app{height:100%}
+/* Toppen og menyen ligg fast. Det som får fokus, skal ikkje hamne bak dei. */
+html{scroll-padding:calc(92px*var(--z,1)) 0 calc(96px*var(--z,1))}
 body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.45 Andika,"Trebuchet MS",sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
 h1,h2,h3{margin:0;font-weight:700;line-height:1.25;text-wrap:balance}p{margin:0}
 button{font:inherit;color:inherit;border:0;padding:0;background:none;cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none}
@@ -43,7 +45,7 @@ svg{display:block}
 .bl{display:flex;gap:4px}.bl i{width:24px;height:14px;border-radius:5px;background:var(--empty)}.bl .on{background:var(--on);box-shadow:inset 0 2px 0 #ffffff66,inset 0 -3px 0 #0003}
 
 /* Figurane */
-.shape{overflow:visible}.eyes{animation:blink 5s infinite;transform-box:fill-box;transform-origin:center}
+.shape{overflow:visible}.eyes{animation:blink 2.4s 2;transform-box:fill-box;transform-origin:center}
 .pu{transform:translate(var(--ex,1.5px),var(--ey,2px));transition:transform .25s var(--spring)}
 @keyframes blink{0%,94%,100%{scale:1 1}97%{scale:1 .08}}
 
@@ -56,7 +58,7 @@ svg{display:block}
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:12px 16px}
 .sp{display:flex;flex:none;padding:3px;border-radius:25px;background:var(--soft)}
 .sp button{height:44px;padding:0 13px;border-radius:22px;font-size:16px;font-weight:700}
-.sp [aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 2px 6px #0002}.stor .sp [aria-pressed=true]{background:var(--yellow)}dialog .sp{width:fit-content;margin-top:10px}dialog .sp button{padding:0 20px}
+.sp [aria-pressed=true]{background:var(--ink);color:#fff}.stor .sp [aria-pressed=true]{background:var(--yellow);color:var(--ink)}dialog .sp{width:fit-content;margin-top:10px}dialog .sp button{padding:0 20px}
 /* Slottet: dag for dei yngste, natt for dei eldste */
 .borg,.hero{--h1:#8FD08A;--h2:#49B06F;position:relative;overflow:hidden;border-radius:var(--R);background:linear-gradient(#6DB4FF,#CDE6FF 75%);color:var(--ink)}
 .stor :is(.borg,.hero){--h1:#35539A;--h2:#1F6B5A;background:linear-gradient(#15134A,#6A4DB8 85%);color:#fff}
@@ -91,6 +93,16 @@ button.go:active{transform:translateY(var(--d));box-shadow:inset 0 2px 0 #ffffff
 @media(min-width:640px) and (orientation:landscape) and (max-height:520px){.borg{min-height:0;height:calc(100dvh - 146px);padding:10px 12px 12px}.borg::before{width:36px;height:36px;top:14px;right:14px}.sky{display:none}.bt{font-size:18px}.hd{padding:4px var(--kant) 6px}.heim main{gap:16px}.heim main .go{font-size:19px;min-height:52px;padding:4px 14px}.go .bl i{width:18px;height:18px}
  .meny{width:100%;bottom:0;margin-bottom:0;border-radius:0;padding:4px 16px}.meny button{min-height:44px;grid-template-columns:auto auto;gap:8px;align-items:center;justify-content:center}.meny svg{width:22px;height:22px}.ft,.stor .ft:not(.verda){min-height:104px;border-radius:22px}.ft b{font-size:17px}.ft:not(.verda) .shape.shape{width:60px;height:52px}.ft.verda .shape{width:70px;height:72px}.bento{gap:14px 10px}}
 
+/* Framsida fyller skjermen utan rulling. Ikkje med større tekst, og ikkje i svært låge vindauge. */
+.faner{width:fit-content;max-width:100%;margin:0 0 12px}.faner button{padding:0 16px}.fagbg .faner{background:color-mix(in srgb,var(--bg) 84%,#000)}.liten.fagbg .faner [aria-pressed=true]{background:var(--fg);color:var(--bg)}.fagbg .faner [aria-pressed=false]{color:var(--fg)}.stor .faner{background:var(--soft)}
+@media(min-height:521px){html:not([data-tekst="1"],[data-tekst="2"]){
+ .heim{height:100dvh;min-height:600px}.heim main{min-height:0;max-height:820px;gap:12px;padding-bottom:10px;grid-template-rows:minmax(0,1fr) minmax(0,1.6fr);align-content:stretch}
+ .borg{height:auto;min-height:0;max-height:none}.faga{display:flex;flex-direction:column;min-height:0}.bento{flex:1;min-height:0;grid-auto-rows:minmax(0,1fr);gap:10px}
+ .ft.ft.ft{min-height:0;height:calc(100% - var(--d))}.ft:not(.verda){padding:8px 4px 7px;gap:3px}.ft.ft:not(.verda) .shape.shape{flex:1 1 0;min-height:0;width:84%;height:0;max-height:110px}.ft.verda .shape.shape{height:100%;max-height:96px;width:auto;flex:0 1 auto;aspect-ratio:100/110}.ft.verda{padding:6px 12px}.pr{height:7px}
+ @media(max-width:599px){.hd{padding:6px var(--kant)}.faga h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.ft b{font-size:clamp(14px,4vw,16px);line-height:1.1}.ft small{font-size:14px;line-height:1.2}.borg{padding:10px 12px 12px}.bt{font-size:18px}.bt small{font-size:15px}.go{min-height:54px;padding:5px 16px;font-size:20px}.go small{font-size:15px;margin:0}.borg .castle{margin-bottom:2px}}
+ @media(max-width:345px){.ft small{display:none}}
+ @media(min-width:640px) and (orientation:landscape){.heim{min-height:521px}.heim main{grid-template-rows:minmax(0,1fr)}}}}
+
 /* fagside */
 .in{width:100%;max-width:900px;margin:0 auto;padding:0 16px}
 /* Toppen på fagsidene blir ståande når barnet rullar */
@@ -105,11 +117,20 @@ button.go:active{transform:translateY(var(--d));box-shadow:inset 0 2px 0 #ffffff
 .stor .act{--k:#2D2E57;color:#fff;box-shadow:inset 0 2px 0 #ffffff1f,0 var(--d) 0 #0E0E24}.stor .act:active{box-shadow:none}.stor .act .ic{background:#3D3E6B;color:#fff}.stor .act .bl i{background:#54557F}.stor .act .bl .on{background:var(--on)}
 .act{animation:up .5s var(--spring) backwards;animation-delay:calc(var(--i)*50ms)}@keyframes up{from{opacity:0;translate:0 40px}}
 
+/* Mobil: to kort i breidda, med ikonet over teksten */
+@media(max-width:600px){html:not([data-tekst="1"],[data-tekst="2"]){.acts{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 10px;padding:2px 0 12px}.act{position:relative;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:7px;min-height:98px;padding:9px 11px;border-radius:20px;--d:5px}.act::after{display:none}.act>span:nth-child(2){flex:none;font-size:14px;line-height:1.25}
+ .act .ic{width:42px;height:42px;border-radius:13px;font-size:15px}.act .ic svg{width:32px;height:32px}.act .em{font-size:25px}.verda .act .ic img{width:34px}.act b{font-size:16px;line-height:1.15;margin:0;hyphens:auto;overflow-wrap:break-word}.act .bl{position:absolute;right:11px;top:22px;gap:3px}.act .bl i{width:16px;height:12px;border-radius:4px}.faner{margin-bottom:9px}.top:has(.fh){padding:7px 16px 8px}}}
+@media(min-width:601px) and (max-height:899px){.top:has(.fh){padding:8px 16px}.act{min-height:72px;padding:8px 14px}.act .ic{width:50px;height:50px}.acts{gap:10px;padding-bottom:12px}}
+
+/* Dialogane: tettare når skjermen er låg */
+@media(max-height:899px){html:not([data-tekst="1"],[data-tekst="2"]) dialog{padding-top:16px;padding-bottom:calc(16px + env(safe-area-inset-bottom));width:min(560px,100%)}html:not([data-tekst="1"],[data-tekst="2"]) dialog{h2{font-size:24px}h3{margin-top:12px;font-size:18px}p{margin:7px 0;font-size:16px;line-height:1.35}.btns{margin-top:12px}.btn{--d:5px;font-size:16px;line-height:1.15;min-height:46px;padding:5px 12px}.trs{grid-template-columns:repeat(auto-fit,minmax(40px,1fr));gap:7px;margin-top:9px}.trs button{--d:5px;aspect-ratio:auto;min-height:46px;font-size:24px;border-radius:14px}.kids{margin-top:8px;grid-template-columns:repeat(auto-fill,minmax(94px,1fr));gap:8px}.kid{padding:8px 4px}.kid .shape{width:50px;height:44px}.sp{margin-top:6px}.figs{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.figs button{padding:6px}.figs .shape{height:40px}}}
+
 /* oppgåve */
 .bar{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:14px 16px}
 .bar>div{flex:1;max-width:620px;margin:0 auto;text-align:center;display:grid;gap:6px}.bar .gap{display:none}.bar span{font-size:16px;font-weight:700;line-height:1.2}
 .pbs{display:flex;gap:5px}.pbs i{flex:1;min-width:10px;max-width:96px;height:20px;border-radius:7px;background:color-mix(in srgb,var(--fg) 20%,transparent)}
 .pbs .done{background:var(--on);box-shadow:inset 0 2px 0 #ffffff66,inset 0 -4px 0 #0003}.pbs .now{box-shadow:inset 0 0 0 4px var(--fg)}
+.liten.norsk .pbs .done{box-shadow:inset 0 0 0 2px var(--fg)}
 .pbs .new{animation:drop .7s var(--spring)}
 @keyframes drop{from{transform:translateY(-70px) rotate(-20deg)}}
 .q{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:8px 18px 20px;text-align:center;animation:q .45s var(--spring)}
@@ -126,12 +147,12 @@ button.go:active{transform:translateY(var(--d));box-shadow:inset 0 2px 0 #ffffff
 .grp{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-items:center;font-size:30px;font-weight:700}.grp svg{width:36px;height:36px}.grp .gone{opacity:.25}
 .hint{font-size:18px}.msg{min-height:30px;font-size:22px;font-weight:700}
 .slots{display:flex;gap:7px}.slots span{width:clamp(44px,13vw,76px);aspect-ratio:1;border-radius:18px;display:grid;place-items:center;font-size:clamp(28px,8vw,46px);line-height:1;font-weight:700;background:color-mix(in srgb,var(--fg) 14%,transparent)}
-.slots .f{background:var(--ink);color:#fff}.slots .now{box-shadow:inset 0 0 0 4px var(--fg)}
+.slots :not(.f,.now){box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--fg) 70%,transparent)}.slots .f{background:var(--ink);color:#fff}.stor .slots .f{background:#fff;color:var(--ink)}.slots .now{box-shadow:inset 0 0 0 4px var(--fg)}
 .panel{position:relative;background:var(--panel);color:var(--panelfg);border-radius:var(--R) var(--R) 0 0;padding:24px 16px 24px;display:flex;flex-direction:column;align-items:center;gap:16px}
 /* Hjelp */
 .hjelp{display:grid;justify-items:center;gap:12px;width:100%;max-width:560px}.hjelp>ol{margin:0;padding:14px 18px 14px 40px;width:100%;background:#fff;color:var(--ink);border-radius:24px;text-align:left;font-size:19px;line-height:1.4}
 .hjelp li+li{margin-top:8px}.hjelp ol>li:last-child{font-weight:700}.hjelp ul{list-style:none;margin:6px 0 0;padding:0}.hjelp ul li+li{margin-top:3px}
-.hb{min-height:48px;padding:6px 20px;border-radius:24px;font-size:18px;font-weight:700;background:color-mix(in srgb,var(--fg) 14%,transparent)}.hb:active{transform:scale(.96)}
+.hb,.rep{--flat:color-mix(in srgb,var(--bg) 84%,#000)}.stor :is(.hb,.rep){--flat:#33345E}.hb{min-height:48px;padding:6px 20px;border-radius:24px;font-size:18px;font-weight:700;background:var(--flat)}.hb:active{transform:scale(.96)}
 .opt.vis{outline:6px solid var(--ok);outline-offset:3px}.flaggv .vis{outline-color:var(--panelfg)}
 /* Figuren sit bak kanten på panelet og følgjer med */
 .peek{position:absolute;z-index:-1;left:50%;bottom:calc(100% - 26px);width:104px;margin-left:-52px;transition:translate .5s var(--spring)}.liten.fagbg{isolation:isolate}.liten .panel{isolation:auto}.peek .shape{width:100%;height:auto;view-transition-name:fagform}
@@ -164,7 +185,7 @@ output{min-width:140px;min-height:66px;padding:6px 16px;border-radius:20px;backg
 /* Lesetekstar */
 .fagbg .in>h2{font-size:28px;margin:4px 4px 16px}
 .les{max-width:760px;padding-bottom:32px;display:flex;flex-direction:column;align-items:center;gap:22px}.les h1{font-size:clamp(28px,6vw,42px);text-align:center;outline:0}
-.lt{width:100%;text-align:left;font-size:22px;line-height:1.65}.lt p{margin:0 0 .75em}.lt p:last-child{margin:0}.les .lt{background:#fff;color:var(--ink);border-radius:var(--R);padding:26px clamp(20px,5vw,44px)}.liten .les .lt{font-size:26px}dialog .lt{margin-top:14px;font-size:20px}
+.lt{width:100%;text-align:left;font-size:19px;line-height:1.55}.lt p{margin:0 0 .75em}.lt p:last-child{margin:0}.les .lt{background:#fff;color:var(--ink);border-radius:var(--R);padding:20px clamp(16px,5vw,40px)}.liten .les .lt{font-size:21px}dialog .lt{margin-top:14px;font-size:20px}
 
 /* ferdig */
 .end{align-items:center;justify-content:center;text-align:center;gap:20px;padding:24px 14px}
@@ -182,11 +203,18 @@ output{min-width:140px;min-height:66px;padding:6px 16px;border-radius:20px;backg
 
 /* Låge mobilar: alt til oppgåva skal synast utan å rulle */
 @media(max-width:600px) and (max-height:699px){.bar{padding:8px 12px}.bar .ib{width:48px;height:48px}.q{gap:8px;padding-bottom:62px}.liten .q{padding-bottom:66px}.hb#hj{bottom:8px}.msg{min-height:26px;font-size:19px}.sum{font-size:clamp(48px,15vw,64px)}.q h3{font-size:25px}.q h3.lg{font-size:21px}.panel{padding:14px 12px calc(12px + env(safe-area-inset-bottom));gap:10px}.num output{min-height:52px;line-height:40px;font-size:32px}.pad .opt{min-height:46px}.liten .peek{width:82px;bottom:calc(100% - 20px)}.opts{gap:10px}.opt{min-height:74px}.text .opt,.pairs .opt{min-height:52px}}
+/* Laptop: låg og brei skjerm */
+@media(min-width:601px) and (max-height:899px){.bar{padding:8px 16px}.q{gap:10px;padding:4px 18px 12px}.liten .q{padding-bottom:62px}.q h3{font-size:30px}.q h3.lg{font-size:24px}.sum{font-size:72px}.pic svg{width:clamp(100px,22vh,190px);height:clamp(100px,22vh,190px)}.panel{padding:16px 16px 14px;gap:10px}.opt{min-height:76px;font-size:34px}.stor .opt{min-height:76px}.text .opt,.stor .text .opt{min-height:52px}.num output{min-height:54px;line-height:42px;font-size:34px}.pad .opt,.stor .pad .opt{min-height:46px}.peek{width:84px;margin-left:-42px;bottom:calc(100% - 22px)}.end{gap:12px;padding-top:14px}.end h2{font-size:42px}}
+/* tett() i app.js set --tett når sida ikkje får plass */
+.q,.panel,.medm>.in,.end>:not(.meny,.top,.rain){zoom:var(--tett,1)}
+/* … men knappane er alltid minst 44 pikslar høge */
+.q .hb,.faner button,.panel .pad .opt{min-height:calc(46px/var(--tett,1))}
 /* Nettbrett: større oppgåve og større svar */
-@media(min-width:700px) and (min-height:700px){.sum{font-size:132px}.sum.lang{font-size:96px}.q{gap:24px}.q h3{font-size:42px}.q h3.lg{font-size:32px}.grp svg{width:54px;height:54px}.peek{width:150px;margin-left:-75px}.opts:not(.text,.flaggv){max-width:900px}.opts:not(.text,.let,.flaggv) .opt{max-width:280px;min-height:132px;font-size:52px}.let .opt{flex-basis:92px;min-height:96px}.text{max-width:680px}.text .opt{font-size:24px;min-height:76px}.panel{padding:32px 24px 36px}.hb{font-size:21px;min-height:54px}.liten .q{padding-bottom:110px}}
+@media(min-width:700px) and (min-height:900px){.sum{font-size:132px}.sum.lang{font-size:96px}.q{gap:24px}.q h3{font-size:42px}.q h3.lg{font-size:32px}.grp svg{width:54px;height:54px}.peek{width:150px;margin-left:-75px}.opts:not(.text,.flaggv){max-width:900px}.opts:not(.text,.let,.flaggv) .opt{max-width:280px;min-height:132px;font-size:52px}.let .opt{flex-basis:92px;min-height:96px}.text{max-width:680px}.text .opt{font-size:24px;min-height:76px}.panel{padding:32px 24px 36px}.hb{font-size:21px;min-height:54px}.liten .q{padding-bottom:110px}}
 
 dialog{border:0;border-radius:var(--R);background:#fff;color:var(--ink);padding:26px 22px;width:min(500px,100% - 24px)}dialog[open]{animation:dlg .5s var(--spring)}@keyframes dlg{from{opacity:0;translate:0 70px;scale:.94}}dialog::backdrop{background:#16161fa6;backdrop-filter:blur(6px)}
-@media(max-width:600px){dialog{width:100%;max-width:none;max-height:calc(92dvh/var(--z,1));margin:auto 0 0;border-radius:30px 30px 0 0;padding:24px 18px calc(24px + env(safe-area-inset-bottom))}dialog .btns{display:grid;grid-template-columns:minmax(0,1fr)}dialog .btn{width:100%}}
+@media(max-width:600px){dialog{width:100%;max-width:none;max-height:calc(92dvh/var(--z,1));margin:auto 0 0;border-radius:30px 30px 0 0;padding:24px 18px calc(24px + env(safe-area-inset-bottom))}dialog .btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}dialog .btns>:only-child{grid-column:1/-1}dialog .btn{width:100%}}
+.om summary{cursor:pointer;min-height:44px;display:list-item;padding:9px 0;font-weight:700}
 .dh{display:flex;align-items:center;justify-content:space-between;gap:12px}.lukk{flex:none;width:48px;height:48px;border-radius:50%;background:var(--soft);display:grid;place-items:center}.lukk svg{width:24px;height:24px}
 dialog h2{font-size:28px}dialog p{margin:12px 0}dialog .btns{margin-top:18px}dialog .btn{font-size:18px;min-height:50px;padding:8px 22px}dialog .btn.alt{--k:#EFEFF6}
 .trs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}.trs button{--k:var(--c);color:var(--cf);aspect-ratio:1;border-radius:24px;font-size:36px;font-weight:700}.trs [aria-pressed=true]{outline:4px solid var(--ink);outline-offset:4px}
@@ -195,9 +223,9 @@ dialog h3{font-size:20px;margin-top:22px}dialog label{display:block;margin-top:1
 .kids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}.kid{display:grid;justify-items:center;align-content:start;gap:4px;padding:12px 6px;border-radius:22px;background:var(--soft);line-height:1.2}.kid .shape{width:64px;height:60px}.kid b{max-width:100%;overflow-wrap:anywhere}.kid small{font-size:16px}
 .figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}.figs button{padding:8px;border-radius:18px;background:var(--soft)}.figs .shape{width:100%;height:52px}
 .kid[aria-pressed=true],.figs [aria-pressed=true]{box-shadow:inset 0 0 0 4px var(--ink)}
-.rep{font-size:18px;font-weight:700;padding:5px 16px;border-radius:20px;background:color-mix(in srgb,var(--fg) 14%,transparent)}
+.rep{font-size:18px;font-weight:700;padding:5px 16px;border-radius:20px;background:var(--flat)}
 .stor-fig{width:min(46vw,220px);height:auto}
-.laerar .in{padding-bottom:40px}.laerar h1{font-size:32px;margin:6px 0 10px}.laerar h2{font-size:22px;margin-top:28px}.laerar .trs{grid-template-columns:repeat(7,minmax(0,64px));gap:8px}.laerar .trs button{font-size:22px;border-radius:15px}
+.laerar .in{padding-bottom:40px}.laerar h1{font-size:32px;margin:6px 0 10px}.laerar h2{font-size:22px;margin-top:28px}.laerar .trs{grid-template-columns:repeat(auto-fit,minmax(40px,64px));gap:8px}.laerar .trs button{font-size:22px;border-radius:15px}
 .laerar ul{list-style:none;margin:6px 0 0;padding:0}.laerar li{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0;border-top:2px solid var(--soft)}.laerar li .btn{--d:4px;flex:none;min-height:48px;padding:6px 20px;font-size:18px}
 .qr{width:min(270px,100%);margin:10px auto}.qr svg{width:100%;height:auto}
 
@@ -235,9 +263,10 @@ dialog h3{font-size:20px;margin-top:22px}dialog label{display:block;margin-top:1
 .parkh{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:14px}.parkh>b:first-child{font-size:22px}
 .papir .pstrek{display:inline-block;width:120px;border-bottom:2px solid var(--ink);height:1.1em;vertical-align:baseline}.papir .pstrek.kort{width:70px}
 .papir ol{margin:0;padding-left:34px}.papir ol>li{display:list-item;border:0;padding:0 0 20px 4px;break-inside:avoid}.papir ol>li::marker{font-weight:700}
+.papir .lt{font-size:19px;line-height:1.5;margin-bottom:18px}
 .popp{columns:2;column-gap:34px}.papir ul{margin:4px 0 0}.papir ul li{display:flex;justify-content:flex-start;align-items:center;gap:10px;border:0;padding:3px 0}
 .papir p{margin:0 0 4px}.pt{font-weight:700}.ph{font-size:16px}.psum{font-size:24px}.pbok{font-size:22px;font-weight:700}
-.rute{flex:none;display:inline-block;width:22px;height:22px;border:2px solid var(--ink);border-radius:5px}.stor-r{width:38px;height:38px;margin-right:6px}
+.papir .rute{flex:none;display:inline-block;width:22px;height:22px;border:2px solid var(--ink);border-radius:5px}.papir .stor-r{width:38px;height:38px;margin-right:6px}
 .pbil svg{width:84px;height:84px}.ptel{display:flex;flex-wrap:wrap;gap:4px;max-width:220px;margin:6px 0 10px}.ptel svg{width:38px;height:38px}
 .pflagg .flagg{width:120px;margin:6px 0;border-radius:0}.pimg{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pimg>span{display:flex;align-items:center;gap:8px;font-weight:700}.pimg .flagg{width:76px;border-radius:0}
 .ppar{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;max-width:420px}.ppar ul{display:grid;grid-auto-rows:1fr}.ppar ul:first-child li{justify-content:flex-end;text-align:right}
@@ -248,3 +277,12 @@ dialog h3{font-size:20px;margin-top:22px}dialog label{display:block;margin-top:1
 @media(max-width:600px){:is([data-tekst="1"],[data-tekst="2"]) .bento{grid-template-columns:repeat(2,minmax(0,1fr))}:is([data-tekst="1"],[data-tekst="2"]) .borg{height:auto;grid-template-rows:auto 150px auto}[data-tekst="2"] .meny span{font-size:13px}}
 .laerar details{margin-top:4px}.laerar summary{cursor:pointer;font-size:16px;padding:6px 0}.laerar details ul{margin:0 0 6px;padding-left:22px;list-style:disc}.laerar details li{display:list-item;border:0;padding:3px 0;font-size:16px}
 .laerar ul.maal>li{flex-direction:column;align-items:flex-start;gap:8px}.laerar .maal b{font-weight:400}.laerar .maal .btns{justify-content:flex-start;margin:0}.laerar .maal .btn{padding:6px 14px;font-size:16px}.laerar a{color:inherit}
+@media(max-width:345px){:is([data-tekst="1"],[data-tekst="2"]) .opts:not(.let,.text,.flaggv)>.opt{font-size:22px;padding:8px 4px;min-width:0}}
+@media(max-width:345px){:is([data-tekst="1"],[data-tekst="2"]) .num{flex-wrap:wrap;justify-content:center;row-gap:2px}}
+/* Lange ord skal delast, aldri stikke ut av knappen eller skjermen */
+.q h2,.q h3,.les h1,.lt,.why,.hjelp li,.end h2,.ft b,.act b,.kid b,.btn,.opt:not(.let .opt),.landa b,.fh h1,.laerar h1,.laerar h2,.laerar li span{max-width:100%;overflow-wrap:break-word}
+@media(max-width:345px){html:not([data-tekst="1"],[data-tekst="2"]) .ft small{display:none}}
+@media(max-width:600px){:is([data-tekst="1"],[data-tekst="2"]) .borg::before{display:none}}
+@media(max-width:420px){[data-tekst="2"]{.acts{grid-template-columns:minmax(0,1fr)}.act{gap:10px;padding:10px}.act::after{display:none}.act .ic{width:48px;height:48px}.act b{font-size:18px;hyphens:auto}.kids{grid-template-columns:repeat(2,minmax(0,1fr))}.kid b{font-size:17px}dialog .btns{grid-template-columns:minmax(0,1fr)}.kasse .btns{flex-wrap:wrap}}}
+@media(max-width:600px){.opts.ord .opt{font-size:clamp(22px,7.4vw/var(--z,1),40px)}}
+.q h2,.q h3,.les h1,.end h2{max-width:min(100%,22em);hyphens:auto}

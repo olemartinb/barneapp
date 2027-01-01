@@ -2,7 +2,7 @@
    Nye filer i public/ må inn i FILER. «node test/valider.mjs» seier frå dersom ei manglar.
    Flagga blir henta frå land.json når appen har starta. Byt tal i FAST om eit flagg eller ei skrift blir endra. */
 const HER='klossar',FAST='klossar-fast-1';
-const FILER=['./','stil.css','tekst.js','app.js','skule.js','qr.js','hjelp.js','leik.js','leik.css','manifest.webmanifest','ikon-192.png','ikon-512.png',
+const FILER=['./','stil.css','tekst.js','app.js','skule.js','qr.js','hjelp.js','engelsk.js','leik.js','leik.css','manifest.webmanifest','ikon-192.png','ikon-512.png',
  'innhald/land.json','innhald/saman.json','innhald/maal.json','innhald/maal-fag.json',...[1,2,3,4,5,6,7].flatMap(n=>[`innhald/trinn-${n}.json`,`innhald/fag-${n}.json`]),'skrift/andika-latin-400-normal.woff2','skrift/andika-latin-700-normal.woff2'];
 const erFast=p=>/\/(flagg|skrift)\//.test(p),lager=p=>caches.open(erFast(p)?FAST:HER);
 const legg=async(u,o)=>{const r=await fetch(u,o);if(r.ok&&!r.redirected)await(await lager(new URL(u,location).pathname)).put(u,r);return r.ok};

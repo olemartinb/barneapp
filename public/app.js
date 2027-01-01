@@ -90,7 +90,7 @@ const GAMES=[['tel','matematikk',1,2,pic('eple')],['sum','matematikk',1,4,'<span
 const DATA={};
 const LASTA={};
 /* fag-N.json har lesetekstane og KRLE, musikk, mat og helse, kunst og handverk. Manglar éi fil, blir ho prøvd på nytt neste gong. */
-const load=n=>DATA[n]??=Promise.all(['trinn','fag'].map(f=>fetch(`innhald/${f}-${n}.json`).then(r=>r.ok?r.json():Promise.reject()).then(d=>d.sett||[]).catch(()=>{delete DATA[n];return[]}))).then(d=>LASTA[n]=d.flat());
+const load=n=>DATA[n]??=Promise.all(['trinn','fag'].map(f=>fetch(`innhald/${f}-${n}.json`).then(r=>r.ok?r.json():Promise.reject()).then(d=>ENGELSK.registrer(d.sett||[])).catch(()=>{delete DATA[n];return[]}))).then(d=>LASTA[n]=d.flat());
 const tx=x=>typeof x=='string'?x:x?.[S.sp]??x?.nn??'';
 const usable=s=>s.oppgaver.filter(q=>!q.maal||q.maal==S.sp);
 const fromFile=(q,l=2)=>{
@@ -224,6 +224,8 @@ async function medKode(kode){
  const b=barn(tom?o:{sp:ALLE.barn[ALLE.cur].sp});b.nett={k,v:r.v,klasse:r.klasse,d:r.data?0:1};if(r.data)ta(b,r.data);
  if(tom)ALLE.barn[0]=b;else ALLE.barn.push(b);ALLE.cur=ALLE.barn.indexOf(b);henta.set(b,Date.now());skriv();me();if(b.nett.d)seinare(b,0);return''}
 const app=document.getElementById('app'),live=document.getElementById('live'),dlg=document.getElementById('adult'),$=q=>app.querySelector(q);
+/* Les opp ei melding (HTML) for skjermlesaren. Meldingar som kjem tett, blir slått saman. I ein dialog må ho liggje inne i dialogen. */
+const sei=(()=>{let k=[],t;return s=>{k.push(s);clearTimeout(t);const e=()=>dlg.open&&dlg.querySelector('.dsei')||live;e().textContent='';t=setTimeout(()=>{e().innerHTML=k.join(' ');k=[]},90)}})();
 
 /* ---------- Lyd ---------- */
 let ac;
@@ -243,7 +245,7 @@ const go=h=>{if(location.hash.slice(1)==h)route();else location.hash=h};
 function home(){
  const all=acts(),fag=Object.keys(FAG).filter(f=>all.some(a=>a.fag==f));
  const n=built(),p=plan(),b=slott(n),ferdig=p?.n>2;
- const topp=`<header class="hd"><button class="kven" id="tr" aria-label="${T().who} ${esc(S.namn)} ${S.tr}. trinn">${shape(S.fig,1,S.fig+' fig')}<span><b>${esc(S.namn)||T().title}</b><small>${S.tr}. trinn</small></span>${ico('<path d="m6 9 6 6 6-6"/>')}</button><button class="vaks" id="ad">${T().adult}</button></header>`;
+ const topp=`<header class="hd"><button class="kven" id="tr">${shape(S.fig,1,S.fig+' fig')}<span><b>${esc(S.namn)||T().title}</b> <small>${S.tr}. trinn</small><span class="sr">. ${T().who}</span></span>${ico('<path d="m6 9 6 6 6-6"/>')}</button><button class="vaks" id="ad">${T().adult}</button></header>`;
  const dag=p?`<${ferdig?'div':'button'} class="go" id="go"><b>${ferdig?T().dagDone:T().dag}<small>${ferdig?T().dagBye:T().dagSub}</small></b><span class="bl" role="img" aria-label="${T().dagN(p.n)}">${[0,1,2].map(i=>`<i class="${i<p.n?'on':''}"></i>`).join('')}</span></${ferdig?'div':'button'}>`:'';
  const tile=f=>{const a=inFag(f),sum=a.reduce((m,x)=>m+x.st,0);
   return`<button class="ft ${f}" data-f="${f}">${shape(f,young()).replace('<svg','<svg'+(f==lastFag?' style="view-transition-name:fagform"':''))}<b>${{samfunnsfag:T().samfunn,kunst:'Kunst'}[f]||T()[f]}</b>${young()?'':`<span class="pr" role="img" aria-label="${T().blocks(sum,a.length*3)}"><i style="width:${Math.round(100*sum/(a.length*3))}%"></i></span>`}</button>`};
@@ -255,12 +257,17 @@ function home(){
 }
 /* Menyen nedst på sidene der barnet vel kva det vil gjere */
 const MENY=[['','<path d="M4 11l8-7 8 7v9h-5.500v-5a2.500 2.500 0 0 0-5 0v5H4z"/>'],['trening','<path d="M7 4v7M3.500 7.500h7M14 7.500h6.500M4.500 15l5 5M9.500 15l-5 5M14 15.800h6.500M14 19.500h6.500"/>'],['bygg','<path d="M3 13h8v7H3zM13 13h8v7h-8zM8 4h8v7H8z"/>'],['saman','<circle cx="8" cy="8" r="3.500"/><circle cx="17" cy="9.500" r="2.800"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M16.500 15c3 0 5 1.800 5 5"/>']];
-const meny=id=>{const p=app.querySelector('.page');p.classList.add('medm');p.insertAdjacentHTML('beforeend',`<nav class="meny" aria-label="${T().meny}">${MENY.map(([h,d],i)=>`<button data-m="${h}" aria-label="${h?T()[h].replace('\u00AD',''):T().menyN[0]}" ${h==id?'aria-current="page"':''}>${ico(d)}<span>${T().menyN[i]}</span></button>`).join('')}</nav>`);
+const meny=id=>{const p=app.querySelector('.page');p.classList.add('medm');p.insertAdjacentHTML('beforeend',`<nav class="meny" aria-label="${T().meny}">${MENY.map(([h,d],i)=>`<button data-m="${h}" ${h==id?'aria-current="page"':''}>${ico(d)}<span>${T().menyN[i]}</span></button>`).join('')}</nav>`);
  p.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>go(b.dataset.m))};
+/* Faner øvst på ei side, så kvar del får plass utan rulling. Valet blir hugsa til appen blir lukka. */
+const FANE={};
+const faner=(id,namn)=>`<div class="sp faner" role="group">${namn.map((x,i)=>`<button data-fane="${i}" aria-pressed="${i==(FANE[id]||0)}">${x}</button>`).join('')}</div>`;
+const fanerPaa=(id,vis)=>app.querySelectorAll('[data-fane]').forEach(b=>b.onclick=()=>{FANE[id]=+b.dataset.fane;vis();app.querySelector(`[data-fane="${FANE[id]}"]`).focus()});
 function fagPage(f){
+ const les=inFag(f).filter(a=>lesSett(a.id)),ov=inFag(f).filter(a=>!lesSett(a.id)),to=les.length&&ov.length;
  app.innerHTML=`<div class="page fagbg ${size()} ${f}"><header class="top"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button><div class="fh">${shape(f,young())}<h1>${T()[f]}</h1></div></header><main class="in">
- ${[inFag(f).filter(a=>!lesSett(a.id)),inFag(f).filter(a=>lesSett(a.id))].map((l,j)=>l.length?`${j?`<h2>${T().lesH}</h2>`:''}<div class="acts">${l.map((a,i)=>`<button class="act" style="--i:${i}" id="t-${esc(a.id)}"><span class="ic" aria-hidden="true">${a.ic||pic({matematikk:'ball',norsk:'bok',engelsk:'bil',samfunnsfag:'hus',naturfag:'tre',kroppsoving:'ball'}[f])}</span><span><b>${esc(a.name)}</b>${blocks(a.st)}</span></button>`).join('')}</div>`:'').join('')}</main></div>`;
- meny();$('#bk').onclick=()=>go('');app.querySelectorAll('.act').forEach(b=>b.onclick=()=>go(b.id.slice(2)));
+ ${to?faner('fag',[T().ovingar,T().lesH]):''}<div class="acts">${(to?FANE.fag?les:ov:inFag(f)).map((a,i)=>`<button class="act" style="--i:${i}" id="t-${esc(a.id)}"><span class="ic" aria-hidden="true">${a.ic||pic({matematikk:'ball',norsk:'bok',engelsk:'bil',samfunnsfag:'hus',naturfag:'tre',kroppsoving:'ball'}[f])}</span><span><b>${mk(a.name,a.fag)}</b>${blocks(a.st)}</span></button>`).join('')}</div></main></div>`;
+ meny();fanerPaa('fag',()=>fagPage(f));$('#bk').onclick=()=>go('');app.querySelectorAll('.act').forEach(b=>b.onclick=()=>go(b.id.slice(2)));
 }
 const TRF=['norsk','matematikk','engelsk','samfunnsfag','naturfag','norsk','matematikk'];
 const trs=n=>`<div class="trs">${TRF.map((f,i)=>`<button type="button" class="${f}" aria-label="${i+1}. trinn" aria-pressed="${n==i+1}">${i+1}</button>`).join('')}</div>`;
@@ -284,26 +291,28 @@ function kidForm(b){
  dlg.querySelector('form').onsubmit=e=>{e.preventDefault();k.namn=dlg.querySelector('#nm').value.trim();
   if(b){b.namn=k.namn;b.fig=k.fig}else ALLE.cur=ALLE.barn.push(k)-1;save();me();setLang();dlg.close();route()};
  dlg.querySelector('#cl').onclick=who;
- const rm=dlg.querySelector('#rm');if(rm)rm.onclick=()=>{if(!rm.dataset.ok){rm.dataset.ok=1;rm.textContent=b.nett?T().rmSureNett:T().rmSure;return}
+ const rm=dlg.querySelector('#rm');if(rm)rm.onclick=()=>{if(!rm.dataset.ok){rm.dataset.ok=1;rm.textContent=b.nett?T().rmSureNett:T().rmSure;sei(rm.textContent);return}
   send(b);
   ALLE.barn.splice(ALLE.barn.indexOf(b),1);ALLE.cur=0;save();me();setLang();dlg.close();route()};
 }
+/* Teksten som HTML. I engelskfaget er engelske ord merkte med lang="en" (engelsk.js). */
+const mk=ENGELSK.mk;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const setLang=()=>{document.documentElement.lang=S.sp;SK.vising()};
 function adult(){
- dlg.innerHTML=`<h2 id="ah">${T().adult}</h2>${T().adultT.map(x=>`<p>${x}</p>`).join('')}<div class="btns"><button class="btn" id="fr">${T().framgang}</button><button class="btn" id="la">${T().teach}</button><button class="btn alt" id="sn">${ALLE.snd?T().soundOn:T().soundOff}</button><button class="btn alt" id="rs">${T().reset}</button><button class="btn alt" id="cl">${T().close}</button></div>`;
- sikker(dlg.querySelector('#rs'),()=>{Object.assign(S,{st:{},rep:{},feil:{},svar:{},kan:{},dag:null,niv:{},gt:{},tent:null,verd:[]});save();dlg.querySelector('#rs').textContent=T().resetDone;home()});
+ dlg.innerHTML=`<h2 id="ah">${T().adult}</h2><details class="om"><summary>${T().om}</summary>${T().adultT.map(x=>`<p>${x}</p>`).join('')}</details><div class="btns"><button class="btn" id="fr">${T().framgang}</button><button class="btn" id="la">${T().teach}</button><button class="btn alt" id="sn">${ALLE.snd?T().soundOn:T().soundOff}</button><button class="btn alt" id="rs">${T().reset}</button><button class="btn alt" id="cl">${T().close}</button></div>`;
+ sikker(dlg.querySelector('#rs'),()=>{Object.assign(S,{st:{},rep:{},feil:{},svar:{},kan:{},dag:null,niv:{},gt:{},tent:null,verd:[]});save();dlg.querySelector('#rs').textContent=T().resetDone;sei(T().resetDone);home()});
  dlg.querySelector('#fr').onclick=()=>{dlg.close();go('framgang')};
  dlg.querySelector('#la').onclick=()=>{dlg.close();go('laerar')};
- dlg.querySelector('#sn').onclick=e=>{ALLE.snd=!ALLE.snd;skriv();e.target.textContent=ALLE.snd?T().soundOn:T().soundOff};
+ dlg.querySelector('#sn').onclick=e=>{ALLE.snd=!ALLE.snd;skriv();e.target.textContent=ALLE.snd?T().soundOn:T().soundOff;sei(e.target.textContent)};
  dlg.querySelector('#cl').onclick=()=>dlg.close();SK.vaksne();dlg.showModal();
 }
 /* To trykk for det som ikkje kan gjerast om */
-const sikker=(b,f)=>b.onclick=()=>{if(b.dataset.ok){delete b.dataset.ok;f()}else{b.dataset.ok=1;b.textContent=T().sikker}};
+const sikker=(b,f)=>b.onclick=()=>{if(b.dataset.ok){delete b.dataset.ok;f()}else{b.dataset.ok=1;b.textContent=T().sikker;sei(T().sikker)}};
 function kodeForm(h,t,f,etter){
- dlg.innerHTML=`<form><h2 id="ah">${h}</h2><p>${t}</p><label>${T().kode}<input id="kk" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24"></label><p class="feilm" role="alert"></p><div class="btns"><button class="btn">${T().opne}</button><button type="button" class="btn alt" id="cl">${T().cancel}</button></div></form>`;
+ dlg.innerHTML=`<form><h2 id="ah">${h}</h2><p>${t}</p><label>${T().kode}<input id="kk" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24" aria-describedby="kf"></label><p class="feilm" id="kf" role="alert"></p><div class="btns"><button class="btn">${T().opne}</button><button type="button" class="btn alt" id="cl">${T().cancel}</button></div></form>`;
  dlg.querySelector('#cl').onclick=()=>dlg.close();
- dlg.querySelector('form').onsubmit=async e=>{e.preventDefault();const b=e.submitter||dlg.querySelector('.btn'),m=dlg.querySelector('.feilm');b.disabled=true;m.textContent=T().ventar;const x=await f(dlg.querySelector('#kk').value);b.disabled=false;if(!m.isConnected)return;if(x)m.textContent=x;else etter()};
+ dlg.querySelector('form').onsubmit=async e=>{e.preventDefault();const b=e.submitter||dlg.querySelector('.btn'),m=dlg.querySelector('.feilm');b.disabled=true;m.textContent=T().ventar;const x=await f(dlg.querySelector('#kk').value);b.disabled=false;if(!m.isConnected)return;const kk=dlg.querySelector('#kk');if(x){m.textContent=x;kk.setAttribute('aria-invalid','true');kk.focus()}else etter()};
  if(!dlg.open)dlg.showModal();dlg.querySelector('#kk').focus();
 }
 
@@ -311,9 +320,9 @@ function kodeForm(h,t,f,etter){
 function verdPage(r){
  const i=r?SPEL.map((m,i)=>`<button class="act" style="--i:${i}" data-h="${m}-${r}"><span class="ic" aria-hidden="true">${m=='v-by'?pic('hus'):`<img src="flagg/${m=='v-land'?'jp':'no'}.svg" alt="">`}</span><span><b>${T()[m]}</b>${T().avN(kanTal(S,r,m),iReg(r,m).length)}</span></button>`)
   :['alle',...REG].map((x,i)=>`<button class="act" style="--i:${i}" data-h="verda-${x}"><span class="ic" aria-hidden="true">${iReg(x).length}</span><span><b>${T().reg[x]}</b>${T().kanN(kanTal(S,x,'v-flagg'),kanTal(S,x,'v-by'))}</span></button>`);
- app.innerHTML=`<div class="page fagbg ${size()} verda"><header class="top"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button><div class="fh">${shape('verda',young())}<h1>${r?T().reg[r]:T().verda}</h1></div></header><main class="in"><div class="acts">${i.join('')}</div>
- ${r?`<h2>${T().alleLand}</h2><p>${T().alleLandT}</p><div class="landa">${iReg(r).map(x=>[x,landNamn(x)]).sort((a,b)=>a[1].localeCompare(b[1],'nb')).map(([x,n])=>`<button data-k="${x[0]}">${flagg(x[0])}<b>${esc(n)}</b><small>${esc(x[4]||T().omstridd)}</small></button>`).join('')}</div>`:''}</main></div>`;
- meny();$('#bk').onclick=()=>go(r?'verda':'');app.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>go(b.dataset.h));
+ app.innerHTML=`<div class="page fagbg ${size()} verda"><header class="top"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button><div class="fh">${shape('verda',young())}<h1>${r?T().reg[r]:T().verda}</h1></div></header><main class="in">${r?faner('verda',[T().spela,T().alleLand]):''}${r&&FANE.verda?'':`<div class="acts">${i.join('')}</div>`}
+ ${r&&FANE.verda?`<p>${T().alleLandT}</p><div class="landa">${iReg(r).map(x=>[x,landNamn(x)]).sort((a,b)=>a[1].localeCompare(b[1],'nb')).map(([x,n])=>`<button data-k="${x[0]}">${flagg(x[0])}<b>${esc(n)}</b><small>${esc(x[4]||T().omstridd)}</small></button>`).join('')}</div>`:''}</main></div>`;
+ meny();fanerPaa('verda',()=>verdPage(r));$('#bk').onclick=()=>go(r?'verda':'');app.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>go(b.dataset.h));
  app.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{const x=LAND.find(y=>y[0]==b.dataset.k);
   dlg.innerHTML=`<div class="stortflagg">${flagg(x[0])}</div><h2 id="ah">${esc(landNamn(x))}</h2><p>${T().by}: <b>${esc(x[4]||T().omstridd)}</b><br>${T().verdsdel}: <b>${T().reg[x[1]]}</b></p><div class="btns"><button class="btn" id="cl">${T().close}</button></div>`;
   dlg.querySelector('#cl').onclick=()=>dlg.close();dlg.showModal()});
@@ -325,22 +334,22 @@ const lastFor=ds=>Promise.all([landa(),...new Set(ds.flatMap(d=>d?[...Object.key
 const vis=key=>{const[tr,id,...a]=key.split('|'),o=S,os=sets;
  try{S=barn({tr:+tr||o.tr,sp:o.sp,gjest:1});sets=LASTA[tr]||[];const q=make(id,a);if(!q)return null;
   const v=q.v,x=v.txt?v.txt:v.k=='sum'?`${v.a} ${v.op} ${v.b}`:v.k=='pic'?`(${W(v.p)})`:v.k=='flagg'?v.n||'':id=='max'?`(${q.o.join(', ')})`:'';
-  return{tr:+tr,id,fag:q.fag,name:q.name,t:q.t+' '+x,flagg:v.k=='flagg'?v.c:q.img?q.a:'',a:q.vis??(Array.isArray(q.a)?q.a.map(p=>Array.isArray(p)?p.join(' – '):p).join(q.k=='par'?', ':' → '):q.a)}}catch{return null}finally{S=o;sets=os}};
+  return{tr:+tr,id,fag:q.fag,name:q.name,t:(q.t+' '+x).trim(),ah:q.fag=='engelsk'?ENGELSK.del(q.a):'',flagg:v.k=='flagg'?v.c:q.img?q.a:'',a:q.vis??(Array.isArray(q.a)?q.a.map(p=>Array.isArray(p)?p.join(' – '):p).join(q.k=='par'?', ':' → '):q.a)}}catch{return null}finally{S=o;sets=os}};
 const settNamn=(tr,id)=>{if(tr=='0'){const a=leik.akt(id);return SPEL.includes(id)?{fag:'verda',name:T()[id]}:a&&{fag:a.fag,name:T()[id]}}const m=GAMES.find(x=>x[0]==id);if(m)return{fag:m[1],name:T()[id]};const s=LASTA[tr]?.find(x=>x.id==id);return s&&{fag:s.fag,name:tx(s.tittel)}};
 const pst=(a,b)=>Math.round(100*a/b);
-const perFag=d=>{const r={};for(const[k,v]of Object.entries(d?.svar||{})){const[tr,id]=k.split('|'),n=settNamn(tr,id);if(!n||!v[2])continue;const f=r[n.fag]??={ok:0,n:0,s:[]};f.ok+=+v[1];f.n+=+v[2];f.s.push([n.name,tr,+v[0],pst(v[1],v[2]),d.niv?.[nivKey(tr,id)]==null||id=='g'||+v[2]<6?'':T().nivaa[NIV.av(+d.niv[nivKey(tr,id)])]])}return Object.keys(FORM).filter(f=>r[f]).map(f=>[f,r[f]])};
+const perFag=d=>{const r={};for(const[k,v]of Object.entries(d?.svar||{})){const[tr,id]=k.split('|'),n=settNamn(tr,id);if(!n||!v[2])continue;const f=r[n.fag]??={ok:0,n:0,s:[]};f.ok+=+v[1];f.n+=+v[2];f.s.push([mk(n.name,n.fag),tr,+v[0],pst(v[1],v[2]),d.niv?.[nivKey(tr,id)]==null||id=='g'||+v[2]<6?'':T().nivaa[NIV.av(+d.niv[nivKey(tr,id)])]])}return Object.keys(FORM).filter(f=>r[f]).map(f=>[f,r[f]])};
 const naar=d=>{const n=day()-d;return!d?T().aldri:n<=0?T().iDag:n==1?T().iGaar:T().dagar(n)};
-const oppg=(x,ekstra='')=>`<li>${x.flagg?flagg(x.flagg):''}<div><small>${T()[x.fag]} · ${esc(x.name)}${x.tr?` · ${x.tr}. trinn`:''}</small><b>${esc(x.t)}</b><span>${T().rett}: <b>${esc(x.a)}</b>${ekstra}</span></div></li>`;
+const oppg=(x,ekstra='')=>`<li>${x.flagg?flagg(x.flagg):''}<div><small>${T()[x.fag]} · ${mk(x.name,x.fag)}${x.tr?` · ${x.tr}. trinn`:''}</small><b>${mk(x.t,x.fag)}</b><span>${T().rett}: <b>${x.ah||esc(x.a)}</b>${ekstra}</span></div></li>`;
 function syn(d){
  const f=perFag(d),e=Object.entries(d?.feil||{}).map(([k,v])=>[vis(k),v]).filter(x=>x[0]),att=e.filter(x=>!x[1][1]).sort((a,b)=>b[1][0]-a[1][0]||b[1][2]-a[1][2]),klart=e.length-att.length;
  if(!f.length&&!e.length)return`<p>${T().ingenting}</p>`;
- return`<h2>${T().forste}</h2>${f.map(([k,v])=>`<details class="fr ${k}"><summary><b>${T()[k]}</b><span class="strek" aria-hidden="true"><i style="width:${pst(v.ok,v.n)}%"></i></span><span>${pst(v.ok,v.n)} %</span></summary><ul>${v.s.map(s=>`<li><span>${esc(s[0])}${+s[1]?` (${+s[1]}. trinn)`:''}${s[4]?`<small class="niv">${T().nivN(s[4])}</small>`:''}</span><span>${s[3]} %</span></li>`).join('')}</ul></details>`).join('')}
+ return`<h2>${T().forste}</h2>${f.map(([k,v])=>`<details class="fr ${k}"><summary><b>${T()[k]}</b><span class="strek" aria-hidden="true"><i style="width:${pst(v.ok,v.n)}%"></i></span><span>${pst(v.ok,v.n)} %</span></summary><ul>${v.s.map(s=>`<li><span>${s[0]}${+s[1]?` (${+s[1]}. trinn)`:''}${s[4]?`<small class="niv">${T().nivN(s[4])}</small>`:''}</span><span>${s[3]} %</span></li>`).join('')}</ul></details>`).join('')}
  ${Object.keys(d.kan||{}).length?`<p>${T().verda}: ${T().kanN(kanTal(d,'alle','v-flagg'),kanTal(d,'alle','v-by'))}.</p>`:''}
- <h2>${T().ovMeir}</h2>${klart?`<p>${T().klartN(klart)}</p>`:''}${att.length?`<ul class="feil">${att.slice(0,30).map(([x,v])=>oppg(x,`${v[3]?`<br>${T().svarte}: ${esc(v[3])}`:''}<br>${T().gonger(+v[0]||1)}`)).join('')}</ul>`:`<p>${T().ingenFeil}</p>`}`;
+ <h2>${T().ovMeir}</h2>${klart?`<p>${T().klartN(klart)}</p>`:''}${att.length?`<ul class="feil">${att.slice(0,30).map(([x,v])=>oppg(x,`${v[3]?`<br>${T().svarte}: ${x.fag=='engelsk'?ENGELSK.del(v[3]):esc(v[3])}`:''}<br>${T().gonger(+v[0]||1)}`)).join('')}</ul>`:`<p>${T().ingenFeil}</p>`}`;
 }
 const kort=(l,h,x)=>`<div class="page laerar"><header class="top"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button>${l?`<div class="sp" role="group" aria-label="${T().lang}">${[['nn','Nynorsk'],['nb','Bokmål']].map(([k,x])=>`<button data-l="${k}" aria-pressed="${k==S.sp}">${x}</button>`).join('')}</div>`:''}</header><main class="in"><h1>${h}</h1>${x}</main></div>`;
 const kodeLenkje=k=>location.href.split('#')[0]+'#k-'+k;
-const qrInn=(box,u)=>loadQr().then(()=>{const q=qrcode(0,'M');q.addData(u);q.make();box.innerHTML=q.createSvgTag({scalable:true,margin:4})}).catch(()=>box.remove());
+const qrInn=(box,u)=>loadQr().then(()=>{const q=qrcode(0,'M');q.addData(u);q.make();box.innerHTML=q.createSvgTag({scalable:true,margin:4});box.firstChild.setAttribute('aria-hidden','true');box.setAttribute('role','img');box.setAttribute('aria-label',box.getAttribute('aria-label')||'QR')}).catch(()=>box.remove());
 function framgang(){
  const n=S.nett,ov=ovRunde().length;
  app.innerHTML=kort(0,`${T().framgang}${S.namn?': '+esc(S.namn):''}`,`${ov?`<div class="btns v"><button class="btn" id="ov">${T().ov}</button></div>`:''}${syn(S)}
@@ -419,7 +428,7 @@ function maalPage(){
  const ut=Object.keys(FAG).map(f=>{const p=maalSteg(f);if(!p)return'';const as=inFag(f).map(a=>[a,kmFor(a)]),med=[],utan=[];
   for(const m of p.maal){const x=as.filter(a=>a[1].includes(m.km)).map(a=>a[0]);x.length?med.push([m,x]):utan.push(m)}
   return`<h2>${T()[f]}</h2><p>${T().maalEtter(p.plan,p.etter)} <a href="https://www.udir.no/lk20/${p.plan.toLowerCase()}/kompetansemaal-og-vurdering/${p.kv.toLowerCase()}" target="_blank" rel="noopener">${T().maalUdir}</a></p>
-  <ul class="maal">${med.map(([m,x])=>`<li><b>${esc(tx(m))}</b><span class="btns">${x.map(a=>`<button class="btn" data-id="${esc(a.id)}" aria-label="${T().link}: ${esc(a.name)}">${esc(a.name)}</button>`).join('')}</span></li>`).join('')}</ul>
+  <ul class="maal">${med.map(([m,x])=>`<li><b>${esc(tx(m))}</b><span class="btns">${x.map(a=>`<button class="btn" data-id="${esc(a.id)}" aria-label="${T().link}: ${esc(a.name)}">${mk(a.name,a.fag)}</button>`).join('')}</span></li>`).join('')}</ul>
   ${utan.length?`<details><summary>${T().maalUtan(utan.length)}</summary><ul>${utan.map(m=>`<li>${esc(tx(m))}</li>`).join('')}</ul></details>`:''}`}).join('');
  app.innerHTML=kort(1,T().maalH,MAAL?`<p>${T().maalT}</p>${trs(S.tr)}${ut}`:`<p>${T().maalFeil}</p>`);
  $('#bk').onclick=()=>go('laerar');spraak(maalPage);
@@ -432,7 +441,7 @@ function teacher(){
  const knapp=(id,n,x=n)=>`<button class="btn" data-id="${esc(id)}" aria-label="${T().link}: ${esc(n)}">${x==n?T().link:x}</button>`;
  app.innerHTML=kort(1,T().teach,`<h2>${T().klassar}</h2><p>${T().klassarT}</p><div class="btns v">${ALLE.kl.map((c,i)=>`<button class="btn" data-k="${i}">${esc(c.namn)}</button>`).join('')}<button class="btn ${ALLE.kl.length?'alt':''}" id="nk">${T().nyKlasse}</button><button class="btn alt" id="hk">${T().harLaerarkode}</button><button class="btn alt" id="do">${T().dome}</button></div>
  <h2>${T().ark}</h2><p>${T().arkT}</p><div class="btns v"><button class="btn alt" id="ak">${T().ark}</button></div>
- <h2>${T().lenkjer}</h2><p>${T().teachT}</p><div class="btns v"><button class="btn alt" id="ma">${T().maalH}</button></div>${trs(S.tr)}${Object.keys(FAG).filter(f=>inFag(f).length).map(f=>`<h3>${T()[f]}</h3><ul>${inFag(f).map(a=>`<li><div><span>${esc(a.name)}</span>${maalVis(a)}</div>${knapp(a.id,a.name)}</li>`).join('')}</ul>`).join('')}
+ <h2>${T().lenkjer}</h2><p>${T().teachT}</p><div class="btns v"><button class="btn alt" id="ma">${T().maalH}</button></div>${trs(S.tr)}${Object.keys(FAG).filter(f=>inFag(f).length).map(f=>`<h3>${T()[f]}</h3><ul>${inFag(f).map(a=>`<li><div><span>${mk(a.name,a.fag)}</span>${maalVis(a)}</div>${knapp(a.id,a.name)}</li>`).join('')}</ul>`).join('')}
  <h3>${T().verda}</h3><ul>${['alle',...REG].map(r=>`<li class="tre"><span>${T().reg[r]}</span><span class="btns">${SPEL.map(m=>knapp(m+'-'+r,T()[m]+', '+T().reg[r],T()[m])).join('')}</span></li>`).join('')}</ul>
  <h3>${T().trening}</h3><ul>${[...['bl',2,3,4,5,6,7,8,9,10].map(x=>'g-'+x),...HR.typar].map(x=>{const a=akt(x),n=x=='g-bl'?T().g:a.name;return`<li><span>${n}</span>${knapp(x,n)}</li>`}).join('')}</ul>`);
  $('#bk').onclick=()=>go('');$('#ak').onclick=()=>go('ark');$('#ma').onclick=()=>go('maal');spraak(teacher);
@@ -449,15 +458,15 @@ const share=(id,tr=S.tr,a=akt(id))=>delKode(a.name,linkTo(id,tr),`${a.fag=='verd
 function delKode(h,u,t=''){
  dlg.innerHTML=`<h2 id="ah">${esc(h)}</h2><p>${t}</p><div class="qr" role="img" aria-label="${T().qr}"></div><input id="lk" readonly aria-label="${T().link}" value="${esc(u)}"><div class="btns"><button class="btn" id="cp">${T().copy}</button><button class="btn alt" id="cl">${T().close}</button></div>`;
  const inp=dlg.querySelector('#lk');qrInn(dlg.querySelector('.qr'),u);
- dlg.querySelector('#cp').onclick=async e=>{const b=e.currentTarget;let ok=true;try{await navigator.clipboard.writeText(u)}catch{inp.select();ok=document.execCommand('copy')}b.textContent=ok?T().copied:T().copyNo};
+ dlg.querySelector('#cp').onclick=async e=>{const b=e.currentTarget;let ok=true;try{await navigator.clipboard.writeText(u)}catch{inp.select();ok=document.execCommand('copy')}b.textContent=ok?T().copied:T().copyNo;sei(b.textContent)};
  dlg.querySelector('#cl').onclick=()=>dlg.close();dlg.showModal();
 }
 function visual(v){
  if(v.k=='rekn')return leik.visual(v);
- if(v.k=='pic')return`<div class="card pic">${pic(v.p)}</div>`;
+ if(v.k=='pic')return`<div class="card pic" role="img" aria-label="${esc(W(v.p))}">${pic(v.p)}</div>`;
  if(v.k=='ikon')return`<div class="card ikon" aria-hidden="true">${esc(v.i)}</div>`;
  if(v.k=='flagg')return`<div class="flaggk">${flagg(v.c,T().flaggAlt)}${v.n?`<b>${esc(v.n)}</b>`:''}</div>`;
- if(v.k=='items')return`<div class="card items">${range(1,v.n).map(i=>`<button class="${i>5&&i<11&&v.n>10?'ten':''}" aria-label="${i}">${pic(v.p)}</button>`).join('')}</div>`;
+ if(v.k=='items')return`<div class="card items">${range(1,v.n).map(i=>`<button class="${i>5&&i<11&&v.n>10?'ten':''}" aria-label="${esc(W(v.p))} ${i}" aria-pressed="false">${pic(v.p)}</button>`).join('')}</div>`;
  if(v.k=='sum')return`<div class="sum">${v.a} ${v.op} ${v.b}</div>${v.dots?`<div class="card grp" id="help" ${v.help?'':'hidden'} aria-hidden="true">${v.op!='+'?range(1,v.a).map(i=>`<span class="${i>v.a-v.b?'gone':''}">${pic('fisk')}</span>`).join(''):pic('fisk').repeat(v.a)+'<span>+</span>'+pic('fisk').repeat(v.b)}</div>`:''}`;
  return'';
 }
@@ -478,46 +487,49 @@ function lesDlg(id){
 const HINT={ror:'hRor',rekk:'hRekk',par:'hPar'};
 const ut=()=>g.dag||S.gjest?'':g.id=='ov'?'framgang':akt(g.id)?.t?'trening':g.fag=='verda'?'verda-'+akt(g.id).r:parent(g.fag);
 function play(){
- const q=g.qs[g.i],f=q.fag,btn=(x,c='')=>`<button class="opt ${c}">${esc(x)}</button>`,long=q.o?.some(x=>[...x].length>7);
- const body=q.k=='ror'?`${q.s?`<div class="klokke" role="timer"><b>${q.s}</b></div>`:''}<button class="btn" id="ror">${q.s?T().start:T().rorOk}</button>`:q.k=='tal'?`<div class="num"><output id="num"></output><span>${esc(q.e||'')}</span></div><div class="pad e${(/^−/.test(q.a)?1:0)+(/,/.test(q.a)||q.e?1:0)}">${[1,2,3,4,5,6,7,8,9,0,...(/^−/.test(q.a)?['−']:[]),...(/,/.test(q.a)||q.e?[',']:[])].map(x=>`<button class="opt" data-n="${x}">${x}</button>`).join('')}<button class="opt del ${/^−/.test(q.a)||/,/.test(q.a)||q.e?'':'w'}" data-n="del" aria-label="${T().del}">${I.del}</button><button class="opt ok" data-n="ok">OK</button></div>`
-  :q.k=='par'?`<div class="pairs"><div>${q.l.map(x=>btn(x,'L')).join('')}</div><div>${q.o.map(x=>btn(x,'R')).join('')}</div></div>`
+ const q=g.qs[g.i],f=q.fag,btn=(x,c='')=>`<button class="opt ${c}">${mk(x,f)}</button>`,long=q.o?.some(x=>[...x].length>7);
+ const body=q.k=='ror'?`${q.s?`<div class="klokke" role="timer"><b>${q.s}</b></div>`:''}<button class="btn" id="ror">${q.s?T().start:T().rorOk}</button>`:q.k=='tal'?`<div class="num"><output id="num" aria-label="${T().svaret}"></output><span>${esc(q.e||'')}</span></div><div class="pad e${(/^−/.test(q.a)?1:0)+(/,/.test(q.a)||q.e?1:0)}">${[1,2,3,4,5,6,7,8,9,0,...(/^−/.test(q.a)?['−']:[]),...(/,/.test(q.a)||q.e?[',']:[])].map(x=>`<button class="opt" data-n="${x}">${x}</button>`).join('')}<button class="opt del ${/^−/.test(q.a)||/,/.test(q.a)||q.e?'':'w'}" data-n="del" aria-label="${T().del}">${I.del}</button><button class="opt ok" data-n="ok">OK</button></div>`
+  :q.k=='par'?`<div class="pairs"><div role="group" aria-label="${T().kol[0]}">${q.l.map(x=>btn(x,'L')).join('')}</div><div role="group" aria-label="${T().kol[1]}">${q.o.map(x=>btn(x,'R')).join('')}</div></div>`
   :q.img?`<div class="opts flaggv">${q.o.map((x,i)=>`<button class="opt" data-v="${x}" aria-label="${T().flaggN(i+1)}">${flagg(x)}</button>`).join('')}</div>`
-  :`<div class="opts ${q.b?'let':q.k=='rekk'||long?'text':''}">${q.o.map(x=>btn(x)).join('')}</div>`;
- app.innerHTML=`<main class="page fagbg ${size()} ${f}"><header class="bar"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button><div>${young()?'':`<span>${esc(q.name)}</span>`}<div class="pbs" role="img" aria-label="${T().step(g.i+1,g.qs.length)}">${g.qs.map((_,i)=>`<i class="${i<g.i?'done':i==g.i?'now':''}"></i>`).join('')}</div></div><span class="ib gap"></span></header>
- <section class="q">${q.rep?`<p class="rep">${T().rep}</p>`:''}${visual(q.v)}${q.les?`<button class="hb" id="lt"><span aria-hidden="true">📖</span> ${T().lesSjaa}</button>`:''}<h3 role="heading" aria-level="1" tabindex="-1" class="${q.t.length>45?'lg':''}">${esc(q.t)}</h3>
+  :`<div class="opts ${q.b?'let':q.k=='rekk'||long?'text':q.o.some(x=>x.length>4)?'ord':''}">${q.o.map(x=>btn(x)).join('')}</div>`;
+ app.innerHTML=`<main class="page fagbg ${size()} ${f}"><header class="bar"><button class="ib" id="bk" aria-label="${T().back}">${I.back}</button><div>${young()?'':`<span>${mk(q.name,f)}</span>`}<div class="pbs" role="img" aria-label="${T().step(g.i+1,g.qs.length)}">${g.qs.map((_,i)=>`<i class="${i<g.i?'done':i==g.i?'now':''}"></i>`).join('')}</div></div><span class="ib gap"></span></header>
+ <section class="q">${q.rep?`<p class="rep">${T().rep}</p>`:''}${visual(q.v)}${q.les?`<button class="hb" id="lt"><span aria-hidden="true">📖</span> ${T().lesSjaa}</button>`:''}<h3 role="heading" aria-level="1" tabindex="-1" class="${q.t.length>45?'lg':''}">${mk(q.t,f)}</h3>
  ${HINT[q.k]?`<p class="hint">${T()[HINT[q.k]]}</p>`:''}${q.b?'<div class="slots"></div>':''}<p class="msg"></p>${q.k=='ror'?'':`<div class="hjelp"><ol hidden></ol><button class="hb" id="hj"><span aria-hidden="true">💡</span> ${T().hjelp}</button></div>`}</section>
  <section class="panel">${young()?`<div class="peek">${shape(f,1)}</div>`:''}${body}</section></main>`;
  $('#bk').onclick=()=>go(ut());
- app.querySelectorAll('.items button').forEach(b=>b.onclick=()=>b.classList.toggle('hit'));
+ app.querySelectorAll('.items button').forEach(b=>b.onclick=()=>b.setAttribute('aria-pressed',b.classList.toggle('hit')));
  app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>q.k=='tal'?key(b.dataset.n):q.k=='par'?match(b,q):answer(b,q));
  if(q.les)$('#lt').onclick=()=>lesDlg(q.les);
  if(q.k=='ror')$('#ror').onclick=()=>q.s?count(q):right(q);
  if(q.k!='ror')$('#hj').onclick=()=>hjelp(q);
  if(q.b)slots(q);
- scrollTo(0,0);$('.q h3').focus({preventScroll:true});
+ live.textContent='';scrollTo(0,0);$('.q h3').focus({preventScroll:true});
 }
-const slots=q=>$('.slots').innerHTML=[...q.a].map((c,i)=>`<span class="${i==g.pos?'now':i<g.pos?'f':''}">${i<g.pos?c:''}</span>`).join('');
-const tell=s=>{$('.msg').textContent=s;live.textContent=s};
+const slots=q=>{const e=$('.slots');e.setAttribute('role','img');e.setAttribute('aria-label',T().bokst(g.pos,q.a.length,q.a.slice(0,g.pos)));e.innerHTML=[...q.a].map((c,i)=>`<span class="${i==g.pos?'now':i<g.pos?'f':''}">${i<g.pos?c:''}</span>`).join('')};
+const tell=s=>{$('.msg').textContent=s;sei(s)};
 /* ---------- Hjelp steg for steg ----------
    Først stega i q.h. Så blir oppgåva gjort lettare: eitt feil svar bort, eitt par eller det neste i rekkja. Til slutt svaret.
    Stega er gratis. Viser vi svaret, tel det som feil på første forsøk, så oppgåva kjem att neste dag.
    g.hj: kor mange steg som er viste. g.lett: oppgåva er gjort lettare. g.vist: svaret er vist. */
+/* Set svar inn i ei hjelpesetning, med språkmerke på svara */
+const sett=(f,...a)=>{const q=g.qs[g.i];return esc(f(...a.map((_,i)=>`\u0001${i}\u0002`))).replace(/\u0001(\d)\u0002/g,(_,i)=>mk(a[i],q.fag))};
 const tipsAtt=q=>g.hj<(q.h?.length||0);
 const feilAtt=q=>[...app.querySelectorAll('.opts .opt:not(.no):not(.yes)')].filter(b=>(b.dataset.v||b.textContent)!=q.a);
-const steg=(s,x='')=>{const o=$('.hjelp ol');o.hidden=false;o.insertAdjacentHTML('beforeend',`<li>${esc(s)}${x}</li>`);live.textContent=s;o.lastChild.scrollIntoView({block:'nearest'})};
+/* s er tekst, og h er det same som HTML når noko av det er på engelsk */
+const steg=(s,x='',h=mk(s,g.qs[g.i].fag))=>{const o=$('.hjelp ol');o.hidden=false;o.insertAdjacentHTML('beforeend',`<li>${h}${x}</li>`);sei(h+x);o.lastChild.scrollIntoView({block:'nearest'})};
 const knapp=q=>{const b=$('#hj');if(!b)return;const seq=Array.isArray(q.a)||q.b,lett=!g.lett&&(q.k=='par'||seq?q.a.length-g.pos>1:q.k!='tal'&&feilAtt(q).length>1);
- b.hidden=!!(g.vist||g.lock);b.lastChild.textContent=' '+(!g.hj&&!g.lett&&(tipsAtt(q)||lett)?T().hjelp:tipsAtt(q)||lett?T().hjelpMeir:T().hjelpSvar);return lett};
+ b.hidden=!!(g.vist||g.lock);if(b.hidden&&!app.contains(document.activeElement)||b.hidden&&document.activeElement==b)$('.q h3').focus({preventScroll:true});b.lastChild.textContent=' '+(!g.hj&&!g.lett&&(tipsAtt(q)||lett)?T().hjelp:tipsAtt(q)||lett?T().hjelpMeir:T().hjelpSvar);return lett};
 function hjelp(q){
  if(g.lock||g.vist)return;const lett=knapp(q),seq=q.b||q.k=='rekk';
  if(tipsAtt(q))steg(q.h[g.hj++]);
  else if(lett){g.lett=1;
-  if(q.k=='par'){const p=q.a.find(p=>[...app.querySelectorAll('.pairs .L:not(.yes)')].some(b=>b.textContent==p[0]));steg(T().hPer(...p))}
-  else if(seq)steg(T().hNeste(q.a[g.pos]));
+  if(q.k=='par'){const p=q.a.find(p=>[...app.querySelectorAll('.pairs .L:not(.yes)')].some(b=>b.textContent==p[0]));steg('','',sett(T().hPer,...p))}
+  else if(seq)steg('','',sett(T().hNeste,q.a[g.pos]));
   else{const b=pick(feilAtt(q));b.classList.add('no');b.disabled=true;steg(T().hBort)}}
  else{g.vist=1;if(!g.miss){g.miss=1;g.err++;loggFeil(q.key,'')}
-  if(q.k=='par')steg(T().hSvarP,`<ul>${q.a.map(p=>`<li>${p.map(esc).join(' – ')}</li>`).join('')}</ul>`);
-  else if(q.k=='rekk')steg(T().hSvarR,`<ul>${q.a.map((x,i)=>`<li>${i+1}. ${esc(x)}</li>`).join('')}</ul>`);
-  else{for(const b of app.querySelectorAll('.opts .opt'))if(!q.b&&(b.dataset.v||b.textContent)==q.a)b.classList.add('vis');steg(q.img?T().hFlagg:T().hSvar(q.a+(q.e?' '+q.e:'')))}}
+  if(q.k=='par')steg(T().hSvarP,`<ul>${q.a.map(p=>`<li>${p.map(x=>mk(x,q.fag)).join(' – ')}</li>`).join('')}</ul>`);
+  else if(q.k=='rekk')steg(T().hSvarR,`<ul>${q.a.map((x,i)=>`<li>${i+1}. ${mk(x,q.fag)}</li>`).join('')}</ul>`);
+  else{for(const b of app.querySelectorAll('.opts .opt'))if(!q.b&&(b.dataset.v||b.textContent)==q.a)b.classList.add('vis');if(q.img)steg(T().hFlagg);else steg('','',sett(T().hSvar,q.a+(q.e?' '+q.e:'')))}}
  knapp(q);
 }
 /* Figuren reagerer, telefonen gir eit lite dunk der det går */
@@ -530,20 +542,23 @@ function wrong(b,x){
  const h=$('#help'),q=g.qs[g.i];if(h)h.hidden=false;tell(pick(T().no));if(tipsAtt(q))steg(q.h[g.hj++]);setTimeout(()=>{if(g?.qs[g.i]==q&&$('#hj'))knapp(q)});
 }
 function right(q,x){
+ if(g.lock)return;/* to raske trykk skal telje éin gong */
  learn(q.key,!g.miss);loggSvar(q,!g.miss);save();
  g.lock=1;knapp(q);tone([523,659,784]);tell(pick(q.k=='ror'?T().okRor:T().ok)+(q.w?' '+x+' – '+cs(W(q.w),S.tr-1):''));
  $('.pbs .now').className='done new';react('yay');const rask=akt(g.id)?.t;rain(rask?6:16);
  if(!q.f){timer=setTimeout(next,rask?900:1600);return}
- const e=document.createElement('p'),n=document.createElement('button');e.className='why';e.textContent=q.f;n.className='btn';n.id='nx';n.textContent=T().next;n.onclick=next;
+ const e=document.createElement('p'),n=document.createElement('button');e.className='why';e.innerHTML=mk(q.f,q.fag);sei(mk(q.f,q.fag));n.className='btn';n.id='nx';n.textContent=T().next;n.onclick=next;
  $('.panel').append(e,n);n.focus({preventScroll:true});n.scrollIntoView({block:'nearest'});
 }
+/* Knapp som er brukt rett: han kan ikkje trykkjast meir */
+const ferdigKnapp=(b,i)=>{b.classList.add('yes');b.setAttribute('aria-disabled','true');b.removeAttribute('aria-pressed');if(i)b.dataset.i=i};
 function answer(b,q){
  if(g.lock||b.classList.contains('no')||b.classList.contains('used')||b.classList.contains('yes'))return;
  const x=b.dataset.v||b.textContent,seq=q.b||q.k=='rekk';
- if(x!=(seq?q.a[g.pos]:q.a)){wrong(b,q.img?landNamn(LAND.find(y=>y[0]==x)):x);if(!seq)b.classList.add('no');return}
- if(seq){g.pos++;if(q.b){b.classList.add('used');slots(q)}else{b.classList.add('yes');b.dataset.i=g.pos}
-  if(g.pos<q.a.length){tone([440+g.pos*60]);return}}
- else b.classList.add('yes');
+ if(x!=(seq?q.a[g.pos]:q.a)){wrong(b,q.img?landNamn(LAND.find(y=>y[0]==x)):x);if(!seq){b.classList.add('no');b.setAttribute('aria-disabled','true')}return}
+ if(seq){g.pos++;const her=document.activeElement==b;if(q.b){b.classList.add('used');slots(q);/* Bokstaven blir borte, så fokus går til den neste */if(her)($('.opt:not(.used)')||$('.q h3')).focus({preventScroll:true})}else ferdigKnapp(b,g.pos)
+  if(g.pos<q.a.length){tone([440+g.pos*60]);sei(q.b?T().bokst(g.pos,q.a.length,q.a.slice(0,g.pos)):`${g.pos}. ${mk(x,q.fag)}`);return}}
+ else ferdigKnapp(b);
  right(q,x);
 }
 /* Nedteljing i kroppsøving. timer blir stoppa når barnet går vidare eller ut. */
@@ -560,8 +575,8 @@ function match(b,q){
  other.classList.remove('sel');other.removeAttribute('aria-pressed');
  const[l,r]=L?[b,other]:[other,b];
  if(!q.a.some(p=>p[0]==l.textContent&&p[1]==r.textContent)){wrong(b,l.textContent+' – '+r.textContent);return}
- g.pos++;for(const e of[l,r]){e.classList.add('yes');e.dataset.i=g.pos}
- if(g.pos<q.a.length)tone([440+g.pos*60]);else right(q);
+ g.pos++;for(const e of[l,r])ferdigKnapp(e,g.pos);
+ if(g.pos<q.a.length){tone([440+g.pos*60]);sei(T().par(g.pos,q.a.length)+': '+[l,r].map(e=>mk(e.textContent,q.fag)).join(' – '))}else right(q);
 }
 function key(n){
  const o=$('#num'),q=g?.qs[g.i];if(!o||g.lock)return;
@@ -616,16 +631,25 @@ async function route(){
  if(id=='laerar'||id=='maal')await maala();if(kl)await hentKlasse(kl[1]);if(kl||id=='framgang')await lastFor(kl?klD?.elevar?.map(e=>e.data)||[]:[S]);if(s!=S||h!=location.hash)return;if(!S.gjest)hent(S);
  swap(()=>{if(h!=location.hash)return;scrollTo(0,0);if(!id){home();/* Første gong: spør om trinn og målform */if(nyBrukar){nyBrukar=false;skriv();who()}}else if(id=='dagens')daily();else if(id=='laerar')teacher();else if(id=='maal')maalPage();else if(Object.hasOwn(leik.sider,id))leik.sider[id]();else if(Object.hasOwn(SK.sider,id))SK.sider[id]();else if(kl)klassePage(kl[1],kl[2]);else if(id=='framgang')framgang();else if(id=='verda'||/^verda-(alle|eu|as|af|na|sa|oc)$/.test(id)&&LAND.length)verdPage(id.slice(6));else if(id.startsWith('fag-')&&Object.hasOwn(FAG,f)&&inFag(f).length)fagPage(f);else start(id);
   /* Ny side: eigen tittel, og fokus på overskrifta for skjermlesar og tastatur */
-  const o=app.querySelector('h1,h2,h3');document.title=id&&o?o.textContent+' – '+T().title:T().title;if(h!=forrige&&forrige!=null&&!app.contains(document.activeElement)){o.tabIndex=-1;o.focus({preventScroll:true})}forrige=h})}
+  const o=app.querySelector('h1,h2,h3'),n=g&&akt(g.id)?.name||o?.textContent;document.title=id&&o?n+' – '+T().title:T().title;if(forrige!=null&&!app.contains(document.activeElement)){o.tabIndex=-1;o.focus({preventScroll:true})}forrige=h})}
 let forrige=null;
 addEventListener('hashchange',route);
 const hot=window.claude?.hot;
 hot?.snapshot?.(()=>({g}));
 const boot=async d=>{if(d?.g?.qs&&d.g.h==location.hash){enter();[sets]=await Promise.all([load(S.tr),landa()]);if(S.tr!=d.g.tr)return route();g=d.g;g.pos=g.hj=g.lett=g.vist=0;if(g.done)end();else if(g.lock)next();else play()}else route()};
 /* Oppgåveark, personvern, tilgjenge og skjermval ligg i skule.js */
-const SK=skule({T,get S(){return S},get ALLE(){return ALLE},app,dlg,esc,go,kort,spraak,trs,bytTrinn,skriv,make,fresh,akt,inFag,iReg,mix,pic,flagg,FAG,SPEL,REG});
-const leik=LEIK({S:()=>S,T,tx,app,dlg,live,$,go,esc,I,shape,pic,rain,tone,save,sikker,meny,size,young,mix,day,mine:h=>location.hash.slice(1)==h});
+const SK=skule({T,mk,get S(){return S},get ALLE(){return ALLE},app,dlg,esc,go,kort,spraak,trs,bytTrinn,skriv,make,fresh,akt,inFag,iReg,mix,pic,flagg,FAG,SPEL,REG,lesSett,lesTekst});
+const leik=LEIK({S:()=>S,T,tx,app,dlg,sei,$,go,esc,I,shape,pic,rain,tone,save,sikker,meny,faner,fanerPaa,FANE,size,young,mix,day,mine:h=>location.hash.slice(1)==h});
 new MutationObserver(()=>{const p=app.querySelector('.page');if(p)document.body.style.background=document.querySelector('[name=theme-color]').content=getComputedStyle(p).backgroundColor}).observe(app,{childList:true});
+/* Får ikkje sida plass på skjermen, blir innhaldet litt mindre, steg for steg. Går det ikkje likevel, rullar sida som vanleg.
+   Gjeld ikkje når barnet har valt større tekst, eller når vindauget er svært lågt, til dømes med forstørring i nettlesaren. */
+const tett=()=>{const p=app.querySelector('.page'),d=document.documentElement;if(!p)return;const set=z=>p.style.setProperty('--tett',z);set(1);
+ if(p.matches('.laerar,.bygg,.heim')||+d.dataset.tekst||d.clientHeight<480||p.querySelector('.les,.landa'))return;
+ for(const z of d.clientWidth<700?[1,.94,.88]:[1,.94,.88,.82]){set(z);if(d.scrollHeight<=d.clientHeight)return}set(.94)};
+new MutationObserver(tett).observe(app,{childList:true,subtree:true,characterData:true});addEventListener('resize',tett);document.fonts?.ready.then(tett);
+/* Når innhaldet i dialogen blir bytt ut, skal fokus bli verande i han, og det må finnast ein stad å lese opp meldingar */
+new MutationObserver(()=>{if(!dlg.querySelector('.dsei'))dlg.insertAdjacentHTML('beforeend','<div class="sr dsei" role="status"></div>');
+ if(dlg.open&&(!dlg.contains(document.activeElement)||document.activeElement==dlg)){const h=dlg.querySelector('#ah');if(h){h.tabIndex=-1;h.focus()}}}).observe(dlg,{childList:true});
 dlg.addEventListener('click',e=>{if(e.target==dlg&&!dlg.querySelector('form'))dlg.close()});
 setLang();
 hot?.ready?hot.ready(boot):boot(hot?.data);
